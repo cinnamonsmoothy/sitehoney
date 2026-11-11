@@ -1209,7 +1209,16 @@ footer{background:var(--ink)}
   .hero .hive-stage{width:calc(100% + 16px);max-width:none}
   .hero-actions .hero-cta{width:100%;min-width:0;padding-inline:28px}
 }
-</style><link rel="stylesheet" href="assets/page-loader.css"></head><body>
+
+#extra-services .service-card-link{display:flex;justify-content:space-between;gap:15px;margin-top:auto;padding-top:24px;font-size:13px;font-weight:800;text-decoration:underline;text-underline-offset:4px}
+#extra-services .feature:focus-visible{outline:3px solid var(--ink);outline-offset:6px}
+body:not(.service-page) h1,body:not(.service-page) h2,body:not(.service-page) h3{font-family:'Epilogue',sans-serif;font-weight:600;font-synthesis:none}
+body:not(.service-page) .hero h1{font-size:clamp(58px,6.5vw,110px);line-height:1.1;letter-spacing:-.078em;margin-bottom:26px}
+body:not(.service-page) .hero .hero-headline-hours{font-size:1em;line-height:inherit;letter-spacing:inherit}
+body:not(.service-page) .hero-desc{max-width:660px;margin-bottom:30px}
+@media(max-width:1050px) and (min-width:801px){body:not(.service-page) .hero h1{font-size:clamp(52px,6.5vw,70px)}}
+@media(max-width:800px){body:not(.service-page) .hero h1{font-size:clamp(42px,10.8vw,72px);line-height:1.1;margin-bottom:22px}body:not(.service-page) .hero-desc{font-size:16px;line-height:1.75;margin-bottom:25px}}
+</style><link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@600&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/page-loader.css"></head><body>
 <script src="assets/page-loader.js"></script>
 <svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true" focusable="false">
 <symbol id="bee" viewBox="0 0 96 78">
@@ -1524,12 +1533,12 @@ footer{background:var(--ink)}
   <div class="wrap">
     <div class="section-head reveal"><h2 id="extra-services-heading">A few more ways we can help.</h2><p>Go beyond your website with optional extras to help your business look the part, get found and serve your customers.</p></div>
     <div class="features">
-      <div class="feature"><div class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div><h3>Google Business Profile</h3><p>Help local customers find you with a Google Business Profile set up around your business.</p></div>
-      <div class="feature"><div class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 8 5-8 5-8-5 8-5ZM4 12l8 5 8-5M4 16l8 5 8-5"/></svg></div><h3>Logo &amp; Brand Design</h3><p>A distinctive logo, colours and visual style that give your business a consistent look.</p></div>
-      <div class="feature"><div class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6M7 12l3-4 3 2"/></svg></div><h3>SEO</h3><p>Search-friendly content and on-page improvements to help customers discover your website.</p></div>
-      <div class="feature"><div class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div><h3>Work Email Setup</h3><p>Professional email addresses using your own domain, with setup support to get you connected.</p></div>
-      <div class="feature"><div class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="13" rx="3"/><path d="M12 3v4M9 3h6M1 12v4M23 12v4M9 16h6"/><circle cx="8" cy="12" r=".8"/><circle cx="16" cy="12" r=".8"/></svg></div><h3>AI Chatbots</h3><p>Give visitors a helpful first point of contact for common questions and new enquiries.</p></div>
-      <div class="feature"><div class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4m5 0h3"/></svg></div><h3>Payment Integration</h3><p>Stripe setup and payment integration so customers can pay through your website.</p></div>
+      <a class="feature" href="google-business-profile/index.html"><div class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div><h3>Google Business Profile</h3><p>Help local customers find you with a Google Business Profile set up around your business.</p><span class="service-card-link">Explore this service <span aria-hidden="true">&#8599;</span></span></a>
+      <a class="feature" href="logo-brand-design/index.html"><div class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 8 5-8 5-8-5 8-5ZM4 12l8 5 8-5M4 16l8 5 8-5"/></svg></div><h3>Logo &amp; Brand Design</h3><p>A distinctive logo, colours and visual style that give your business a consistent look.</p><span class="service-card-link">Explore this service <span aria-hidden="true">&#8599;</span></span></a>
+      <a class="feature" href="seo/index.html"><div class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6M7 12l3-4 3 2"/></svg></div><h3>SEO</h3><p>Search-friendly content and on-page improvements to help customers discover your website.</p><span class="service-card-link">Explore this service <span aria-hidden="true">&#8599;</span></span></a>
+      <a class="feature" href="work-email-setup/index.html"><div class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div><h3>Work Email Setup</h3><p>Professional email addresses using your own domain, with setup support to get you connected.</p><span class="service-card-link">Explore this service <span aria-hidden="true">&#8599;</span></span></a>
+      <a class="feature" href="ai-chatbots/index.html"><div class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="13" rx="3"/><path d="M12 3v4M9 3h6M1 12v4M23 12v4M9 16h6"/><circle cx="8" cy="12" r=".8"/><circle cx="16" cy="12" r=".8"/></svg></div><h3>AI Chatbots</h3><p>Give visitors a helpful first point of contact for common questions and new enquiries.</p><span class="service-card-link">Explore this service <span aria-hidden="true">&#8599;</span></span></a>
+      <a class="feature" href="payment-integration/index.html"><div class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4m5 0h3"/></svg></div><h3>Shopify Store</h3><p>A Shopify store built and set up for your business, ready to start selling online.</p><span class="service-card-link">Explore this service <span aria-hidden="true">&#8599;</span></span></a>
     </div>
   </div>
 </section>
@@ -1924,16 +1933,12 @@ layoutStoryBee();updateStory();
 addEventListener('scroll',queueStory,{passive:true});
 addEventListener('resize',()=>{layoutStoryBee();queueStory()},{passive:true});
 if(document.fonts?.ready)document.fonts.ready.then(()=>{layoutStoryBee();queueStory()});
-</script><!-- Keep all three hero headline lines the same rendered width at every viewport size. -->
+</script><!-- Keep the hero headline within its column. -->
 <script>
 (() => {
   const title = document.querySelector('.hero h1');
   const copy = document.querySelector('.hero-copy');
-  const first = title?.querySelectorAll('.hero-headline-line')[0];
-  const second = title?.querySelectorAll('.hero-headline-line')[1];
-  const third = title?.querySelector('.hero-headline-hours');
-  const thirdText = third?.querySelector('span');
-  if (!title || !copy || !first || !second || !third || !thirdText) return;
+  if (!title || !copy) return;
 
   function renderedTextWidth(element) {
     const range = document.createRange();
@@ -1945,31 +1950,12 @@ if(document.fonts?.ready)document.fonts.ready.then(()=>{layoutStoryBee();queueSt
 
   function equaliseHeroLines() {
     title.style.fontSize = '';
-    [first, second, third].forEach(el => { el.style.fontSize = ''; el.style.lineHeight = ''; });
-    const lineHeight = matchMedia('(max-width:800px)').matches ? '1.02' : '1.09';
-
     const available = Math.max(100, copy.getBoundingClientRect().width - 3);
-    let reference = renderedTextWidth(first);
-    if (!reference) return;
-    // If the first line is wider than its column, bring the entire title down
-    // slightly before matching the other two lines, avoiding mobile overflow.
-    if (reference > available) {
+    const widest = Math.max(...[...title.children].map(renderedTextWidth));
+    if (widest > available) {
       const original = parseFloat(getComputedStyle(title).fontSize);
-      title.style.fontSize = (original * available / reference).toFixed(2) + 'px';
-      reference = renderedTextWidth(first);
+      title.style.fontSize = (original * available / widest).toFixed(2) + 'px';
     }
-
-    for (const [line, text] of [[second, second], [third, thirdText]]) {
-      // Multiple tiny corrections account for fixed letter spacing and kerning.
-      for (let pass = 0; pass < 3; pass++) {
-        const currentWidth = renderedTextWidth(text);
-        if (!currentWidth) break;
-        const fontSize = parseFloat(getComputedStyle(line).fontSize);
-        line.style.fontSize = (fontSize * reference / currentWidth).toFixed(2) + 'px';
-      }
-      line.style.lineHeight = lineHeight;
-    }
-    first.style.lineHeight = lineHeight;
   }
 
   let resizePending = false;
@@ -2011,5 +1997,4 @@ faqItems.forEach(item=>item.addEventListener('toggle',()=>{
   if(item.open) faqItems.forEach(other=>{if(other!==item) other.open=false});
 }));
 </script>
-
 </body></html>
