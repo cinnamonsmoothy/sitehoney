@@ -1,7 +1,21 @@
 (() => {
   const nav=document.getElementById('site-nav');
-  const updateHeader=()=>nav.classList.toggle('is-scrolled',scrollY>36);
-  addEventListener('scroll',updateHeader,{passive:true});updateHeader();
+  const headerProcessSection=document.body.classList.contains('shopify-page')?document.getElementById('how'):null;
+  const headerProcessSticky=headerProcessSection?.querySelector('.process-stick');
+  const updateHeader=()=>{
+    nav.classList.toggle('is-scrolled',scrollY>36);
+    if(!headerProcessSticky)return;
+    const stickyStyle=getComputedStyle(headerProcessSticky);
+    const bounds=headerProcessSection.getBoundingClientRect();
+    const stickyTop=parseFloat(stickyStyle.top)||0;
+    const pinned=stickyStyle.position==='sticky'&&bounds.top<=stickyTop&&bounds.bottom>stickyTop+headerProcessSticky.getBoundingClientRect().height;
+    nav.classList.toggle('is-process-hidden',pinned);
+    nav.inert=pinned;
+  };
+  addEventListener('scroll',updateHeader,{passive:true});
+  addEventListener('resize',updateHeader,{passive:true});
+  addEventListener('pageshow',updateHeader);
+  document.fonts?.ready.then(updateHeader);updateHeader();
   document.getElementById('year').textContent=new Date().getFullYear();
   const reduced=matchMedia('(prefers-reduced-motion:reduce)');
   const reveals=document.querySelectorAll('.reveal');

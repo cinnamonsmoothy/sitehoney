@@ -114,6 +114,8 @@ HEADER = re.search(r'<nav class="nav".*?</nav>', LANDING, re.S).group(0)
 DRIPS = ''.join(re.findall(r'<svg class="hero-honey-drip[^\"]*".*?</svg>', LANDING, re.S))
 FOOTER = re.search(r'<footer class="site-footer".*?</footer>', LANDING, re.S).group(0)
 PROCESS = re.search(r'<section class="process-section".*?</section>', LANDING, re.S).group(0)
+WORKSPACE = re.search(r'<div class="workspace-interlude">.*?(?=</main>)', LANDING, re.S).group(0)
+FAQ_WAVE = re.search(r'<svg class="faq-wave".*?</svg>', LANDING, re.S).group(0)
 
 COPY = {
     'google-business-profile': ('Google Business<br>Profile setup.', 'Help local customers find you on Google. We set up your business profile with the details they need to call, visit or get in touch.', 'Get my profile sorted', 'Your next customer could be searching nearby.', 'Give them the right information when they find you. We organise your profile so your services, opening hours and contact details are easy to find.', 'Everything your profile needs.<br>All in one place.'),
@@ -121,7 +123,7 @@ COPY = {
     'seo': ('SEO for your<br>business website.', 'Help people find your website when they search for what you do. We sort the content and on-page SEO basics, then explain what we’ve changed.', 'Let’s improve my SEO', 'A good website deserves to be found.', 'We look at what your customers search for and how well your pages answer their questions. Then we work through the improvements that make sense for your business.', 'The SEO essentials.<br>Taken care of.'),
     'work-email-setup': ('Work email.<br>Set up for you.', 'Get hello@yourbusiness.co.uk without figuring out the setup yourself. We create your business email and help you get it working on your devices.', 'Set up my work email', 'Your business email. Without the headache.', 'You could spend hours figuring out mailboxes, DNS, SPF, DKIM and DMARC. Or let us handle the setup, run the checks and help you open your new inbox.', 'Everything your work email needs.<br>We’ll handle it.'),
     'ai-chatbots': ('AI chatbots<br>for your website.', 'Help website visitors get answers, find the right service and contact your team. We set up a chatbot using your business information.', 'Let’s build my chatbot', 'Answer the questions your customers keep asking.', 'Give visitors a simple way to ask about your services, opening hours and how to get a quote. When they need a person, the chatbot points them to you.', 'A useful website chatbot.<br>Set up around you.'),
-    'payment-integration': ('Start selling<br>with Shopify.', 'You have something to sell. We’ll build and set up your Shopify store so customers can find your products, place an order and pay online.', 'Build my Shopify store', 'Your products deserve a place to sell.', 'Send us your products and tell us about your business. We’ll turn them into a Shopify store that looks the part and makes buying easy.', 'Your Shopify store.<br>Ready to sell.'),
+    'payment-integration': ('Start selling<br>with Shopify.', 'You have something to sell. We’ll build and set up your Shopify store so customers can find your products, place an order and pay online.', 'Build my Shopify store', 'Your products deserve a place to sell.', 'Send us your products and tell us about your business. We’ll turn them into a Shopify store that looks the part and makes buying easy.', 'Your Shopify store.<br>Done for you.'),
 }
 
 
@@ -143,7 +145,7 @@ SERVICE_DETAILS = {
         steps=[('Send us your services & FAQs','Tell us what customers ask and how they should contact your team.'),('We build and test your chatbot','We add your information and test the questions it needs to handle.'),('It goes live on your website','We install the chatbot and show you how to update its information.')]),
     'payment-integration': dict(
         cards=[('screen','Your store design','A Shopify storefront designed around your business and easy to use on mobile.'),('brand','Your products','Your agreed products, photos, descriptions and prices added to your store.'),('pay','Checkout & payments','Your checkout, payment and shipping settings set up and checked before launch.')],
-        steps=[('Tell us what you’re selling','Send us your product details, photos and a little about your business.'),('We build your store','We design your Shopify store, add your products and set up checkout.'),('You’re ready to sell','We check your store with you and show you how to manage it.')]),
+        steps=[('We chat.','Tell us what you want to sell. We agree the plan and price.'),('We build your store.','We design your store, add your products and set up payments.'),('You start selling. $$$','Your store goes live. Customers can order and pay you online.')]),
 }
 
 def bee(class_name):
@@ -172,10 +174,52 @@ def mockup(slug):
 
 def localise(markup):
     markup = markup.replace('src="assets/', 'src="../assets/')
+    markup = markup.replace('srcset="assets/', 'srcset="../assets/').replace(', assets/', ', ../assets/')
     markup = markup.replace('href="#home"', 'href="../index.html"')
     markup = markup.replace('href="#pricing"', 'href="../index.html#pricing"')
     markup = markup.replace('href="/terms/"', 'href="../terms/index.html"')
+    for service in SERVICES:
+        markup = markup.replace(f'href="{service["slug"]}/index.html"', f'href="../{service["slug"]}/index.html"')
     return markup
+
+def style_shopify(page, contact_url):
+    """Keep the Shopify hero and reuse the homepage's editorial components."""
+    page = page.replace('class="service-page service-payment-integration"', 'class="service-page service-payment-integration shopify-page"')
+    page = page.replace('<link rel="stylesheet" href="../assets/services.css">', '<link rel="stylesheet" href="../assets/services.css"><link rel="stylesheet" href="../assets/home-editorial.css"><link rel="stylesheet" href="../assets/shopify-colors.css">')
+    page = page.replace('You start selling. $$$</h3>', 'You start selling. <span class="shopify-money" aria-hidden="true">$$$</span></h3>')
+    intro = '''<section class="section intro-section" id="first-impression" aria-labelledby="shopify-start-heading">
+  <div class="wrap shopify-editorial-row shopify-intro">
+    <div class="shopify-editorial-copy reveal">
+      <h2 id="shopify-start-heading">Make your first<br>sale online.</h2>
+      <p>Give people somewhere to buy what you sell. Start with a few products, share your store, and build from there. We&rsquo;ll handle the Shopify setup so you can focus on finding your first customers.</p>
+      <a class="pill shopify-section-cta" href="#how">Start selling</a>
+    </div>
+    <figure class="shopify-spot-art shopify-spot-art--cafe reveal">
+      <div class="shopify-spot-frame"><img src="../assets/illustrations/neobrutalist-people/shopify-cafe-duo.webp" width="1774" height="887" alt="SiteHoney bees planning their next idea together over coffee." loading="lazy" decoding="async"></div>
+    </figure>
+  </div>
+</section>'''
+    page = re.sub(r'<section class="section intro-section".*?</section>', lambda _: intro, page, count=1, flags=re.S)
+    lifestyle = f'''<section class="section shopify-lifestyle" aria-labelledby="shopify-life-heading">
+  <div class="wrap shopify-editorial-row">
+    <figure class="shopify-spot-art shopify-spot-art--commuter reveal">
+      <div class="shopify-spot-frame"><img src="../assets/illustrations/neobrutalist-people/shopify-commuter.webp" width="1536" height="1024" alt="A solo SiteHoney bee checking their phone while commuting on a pink train." loading="lazy" decoding="async"></div>
+      <svg class="workspace-speech shopify-sale-bubble" viewBox="0 0 300 160" role="img" aria-label="Another sale!">
+        <path d="M51 3 H252 C278 3 294 17 294 39 C294 62 279 76 253 76 H135 L60 153 L85 76 C21 76 5 62 5 40 C5 17 22 3 51 3 Z"/>
+        <text x="151" y="47" text-anchor="middle">Another sale!</text>
+      </svg>
+    </figure>
+    <div class="shopify-editorial-copy reveal">
+      <h2 id="shopify-life-heading">Out and about.<br>Open for business.</h2>
+      <p>On the train, on your lunch break, or doing your own thing. Customers can browse and order from your store, while you keep an eye on things from your phone.</p>
+      <p class="shopify-small-note">You make the products. We&rsquo;ll make the shop.</p>
+      <a class="pill shopify-section-cta" href="{escape(contact_url, quote=True)}" target="_blank" rel="noopener noreferrer">Build my Shopify store</a>
+    </div>
+  </div>
+</section>'''
+    page = page.replace('<section class="section"><div class="wrap faq">', lifestyle + '\n<section class="section shopify-faq faq-section">' + FAQ_WAVE + '<div class="wrap faq">')
+    page = page.replace('</main>', localise(WORKSPACE) + '</main>')
+    return page
 
 def build(s):
     slug = s['slug']
@@ -201,18 +245,19 @@ def build(s):
         'payment-integration': 'Let’s build<br>your Shopify store.',
     }
     footer = localise(FOOTER).replace('5 minute phone call.<br>Website live tomorrow.', final_titles[slug]).replace("It's that simple. What are you waiting for?", 'Tell us what you need. We’ll explain the next steps and give you a quote.')
-    footer = re.sub(r'<a class="pill".*?</a>', cta('Let’s have a quick chat'), footer, count=1, flags=re.S)
+    footer_label = 'Start selling products online today' if slug == 'payment-integration' else 'Let’s have a quick chat'
+    footer = re.sub(r'<a class="pill".*?</a>', cta(footer_label), footer, count=1, flags=re.S)
     related = ''.join(f'<a href="../{other["slug"]}/index.html">{escape(other["name"])}</a>' for other in SERVICES if other['slug'] != slug)
     footer = footer.replace('<h3>Explore</h3>', '<h3>Services</h3>' + related)
     faq = ''.join(f'<details name="sitehoney-faq"><summary>{escape(q)}</summary><p>{escape(a)}</p></details>' for q,a in s['faqs'])
     page_bee = BEE.replace('#ffd23f', '#ffc901') if slug == 'payment-integration' else BEE
     page_drips = DRIPS.replace('#ffd23f', '#ffc901') if slug == 'payment-integration' else DRIPS
     theme_color = '#ffc901' if slug == 'payment-integration' else '#ffd23f'
-    display_font = '<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@600&display=swap" rel="stylesheet">' if slug == 'payment-integration' else ''
+    display_font = ''
     email_comparison = ''
     if slug == 'work-email-setup':
         email_comparison = '<div class="email-comparison"><div><h3>Do it yourself</h3><p>Choose a provider. Create mailboxes. Work out DNS records. Follow tutorials. Check it all works.</p></div><div><h3>Leave it with us</h3><p>Tell us the addresses you need. We set them up, check sending and receiving, and help you sign in.</p></div></div>'
-    return f'''<!doctype html>
+    page = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="{theme_color}">
 <title>{escape(s['name'])} | SiteHoney</title><meta name="description" content="{escape(s['description'],quote=True)}"><link rel="canonical" href="https://sitehoney.co.uk/{slug}/">
 <link rel="icon" href="../assets/logo/sitehoney-square.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../assets/logo/sitehoney-square.png">
@@ -225,6 +270,7 @@ def build(s):
 {process}
 <section class="section" id="included"><div class="wrap"><div class="section-head reveal"><h2>{features_title}</h2></div><div class="features">{cards}</div><p class="service-scope">{escape(s['scope'])}</p></div></section>
 <section class="section"><div class="wrap faq"><h2>Frequently Asked Questions</h2>{faq}</div></section></main>{footer}</body></html>'''
+    return style_shopify(page, url) if slug == 'payment-integration' else page
 
 if __name__ == '__main__':
     (ROOT / 'assets' / 'landing-system.css').write_text('/* Generated from index.html by scripts/build-services.py. */\n' + LANDING_CSS, encoding='utf-8')

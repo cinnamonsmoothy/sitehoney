@@ -40,7 +40,7 @@ html{scroll-padding-top:100px}.skip-link{position:fixed;top:-80px;left:20px;z-in
 /* The live notification feed is clipped to the supplied phone's screen. */
 .service-payment-integration .service-art{max-width:540px;aspect-ratio:810/1260}
 .payment-scene{display:block;width:100%;height:100%;overflow:hidden}
-.payment-screen{width:100%;height:100%;padding:80px 23px 28px;color:#000;font-family:'Epilogue',sans-serif;font-weight:600;font-synthesis:none;box-sizing:border-box;overflow:hidden;text-align:left}
+.payment-screen{width:100%;height:100%;padding:80px 23px 28px;color:#000;font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-synthesis:none;box-sizing:border-box;overflow:hidden;text-align:left}
 .payment-feed-viewport{height:100%;overflow:hidden;mask-image:linear-gradient(to bottom,transparent,#000 18px,#000 calc(100% - 10px),transparent)}
 .payment-screen .payment-notices{display:flex;flex-direction:column;gap:18px;padding:5px 4px 22px;transition:transform .55s ease;will-change:transform}
 .payment-screen .payment-notice{display:flex;align-items:center;gap:14px;padding:20px 17px;border:3px solid #000;border-radius:20px;background:#f9b5dc;box-shadow:none;color:#000;flex:none;transition:opacity .2s;transform:none}
@@ -48,17 +48,17 @@ html{scroll-padding-top:100px}.skip-link{position:fixed;top:-80px;left:20px;z-in
 .payment-screen .payment-notice>span{display:grid;place-items:center;width:46px;height:46px;flex:0 0 46px;border:3px solid #000;border-radius:50%;background:#c4cdfa}
 .payment-screen .payment-notice.is-lilac>span{background:#f9b5dc}
 .payment-screen .payment-notice>span svg{display:block;width:28px;height:28px;fill:none;stroke:#000;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
-.payment-screen .payment-notice strong{display:block;font:600 22px/1.2 'Epilogue',sans-serif;letter-spacing:-.025em;color:#000;white-space:nowrap}
-.payment-screen .payment-notice small{display:block;font:600 34px/1.1 'Epilogue',sans-serif;letter-spacing:-.035em;margin-top:5px;color:#000}
+.payment-screen .payment-notice strong{display:block;font:600 22px/1.2 'Plus Jakarta Sans',sans-serif;letter-spacing:-.025em;color:#000;white-space:nowrap}
+.payment-screen .payment-notice small{display:block;font:600 34px/1.1 'Plus Jakarta Sans',sans-serif;letter-spacing:-.035em;margin-top:5px;color:#000}
 @media(max-width:800px){.service-payment-integration .service-art{max-width:365px;aspect-ratio:810/1260}}
 @media(max-width:380px){.service-payment-integration .service-art{max-width:285px;aspect-ratio:810/1260}}
 @media(prefers-reduced-motion:reduce){.payment-screen .payment-notices{transition:none}.payment-screen .payment-notice{opacity:1;transition:none}}
 
 /* Payment integration page palette and display type. */
 .service-payment-integration{--yellow:#ffc901}
-.service-payment-integration h1,.service-payment-integration h2,.service-payment-integration h3{font-family:'Epilogue',sans-serif;font-weight:600;font-synthesis:none;color:#000}
+.service-payment-integration h1,.service-payment-integration h2,.service-payment-integration h3{font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-synthesis:none;color:#000}
 .service-payment-integration .hero{background:#ffc901}
-.service-payment-integration .hero-honey-drip path{fill:#ffc901}
+.service-payment-integration .hero-honey-drip>path:first-child{fill:#ffc901}
 .service-payment-integration .hero-cta,.service-payment-integration .pill{background:#000;color:#fff}
 .service-payment-integration .hero-cta:hover,.service-payment-integration .pill:hover{background:#000;color:#fff}
 .service-payment-integration .yellow-section{background:#ffc901}

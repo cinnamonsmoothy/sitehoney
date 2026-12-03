@@ -1,105 +1,88 @@
 (() => {
   'use strict';
+  const logoUrl = new URL('logo/sitehoney-wordmark-footer.svg', document.currentScript.src).href;
+  const artUrl = new URL('illustrations/neobrutalist-people/loader-designer.webp', document.currentScript.src).href;
+  // Deform only the fingers: opposite offsets make alternating keystrokes,
+  // while the wrist, laptop and the rest of the original artwork stay still.
+  const typingMap = 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640">
+    <defs>
+      <radialGradient id="down"><stop stop-color="#80ff80"/><stop offset="1" stop-color="#808080"/></radialGradient>
+      <radialGradient id="up"><stop stop-color="#800080"/><stop offset="1" stop-color="#808080"/></radialGradient>
+    </defs>
+    <path fill="#808080" d="M0 0h640v640H0z"/>
+    <ellipse cx="326" cy="330" rx="18" ry="17" fill="url(#down)"/>
+    <ellipse cx="304" cy="334" rx="15" ry="12" fill="url(#up)"/>
+  </svg>`);
   const loader = document.createElement('div');
   loader.className = 'honey-loader';
   loader.setAttribute('role', 'status');
   loader.setAttribute('aria-label', 'Loading SiteHoney');
   loader.innerHTML = `<div class="honey-loader-content" aria-hidden="true">
-    <div class="honey-loader-flight">
-      <svg class="honey-loader-trail" viewBox="0 0 240 150"><path class="honey-loader-route" stroke="none" d="M120 75C32-8 1 126 65 112C113 102 121 36 178 38C245 40 216 143 120 75Z"/><path class="honey-loader-wake"/></svg>
-      <svg class="honey-loader-bee" viewBox="0 0 96 78" fill="none" stroke="#201c13" stroke-width="2.7" stroke-linecap="round">
-  <g fill="#fffdf6" stroke="currentColor" stroke-width="2.7">
-    <g><path class="bee-wing bee-wing--left" d="M44 39 C36 35 26 33 21 25 C16 16 20 7 29 6 C39 5 45 17 46 28 C46 33 45 37 44 39 Z"/><animateTransform attributeName="transform" type="rotate" values="-13 44 39;14 44 39;-13 44 39" dur=".12s" repeatCount="indefinite"/></g>
-    <g><path class="bee-wing bee-wing--right" d="M52 39 C60 35 70 33 75 25 C80 16 76 7 67 6 C57 5 51 17 50 28 C50 33 51 37 52 39 Z"/><animateTransform attributeName="transform" type="rotate" values="13 52 39;-14 52 39;13 52 39" dur=".105s" begin="-.052s" repeatCount="indefinite"/></g>
-  </g>
-  <!-- A subtly domed oval capsule: fuller and softer than a straight pill. -->
-  <path d="M29 35 C18 35 11 43 11 53 C11 63 18 70 29 70 Q48 73 67 70 C78 70 85 63 85 53 C85 43 78 35 67 35 Q48 32 29 35 Z" fill="#ffd23f" stroke="currentColor" stroke-width="3"/>
-  <!-- Balanced stripes, symmetrically spaced around the body's true centre. -->
-  <path d="M41.5 35.2 Q40 52.5 41.5 69.6 M55.5 35.2 Q57 52.5 55.5 69.6" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/>
-</svg>
+    <img class="honey-loader-logo" src="${logoUrl}" alt="" width="168" height="44">
+    <div class="honey-loader-card">
+      <div class="honey-loader-chrome"><span></span><span></span><span></span><i></i></div>
+      <div class="honey-loader-scene">
+        <svg class="honey-loader-art" viewBox="0 0 640 640" width="640" height="640" aria-hidden="true" focusable="false">
+          <defs>
+            <filter id="honey-loader-typing" x="0" y="0" width="640" height="640" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+              <feImage href="${typingMap}" x="0" y="0" width="640" height="640" result="finger-map"/>
+              <feComponentTransfer in="finger-map" result="centred-map">
+                <feFuncR type="linear" intercept="-0.00196078431372549"/>
+                <feFuncG type="linear" intercept="-0.00196078431372549"/>
+              </feComponentTransfer>
+              <feDisplacementMap in="SourceGraphic" in2="centred-map" scale="0" xChannelSelector="R" yChannelSelector="G">
+                <animate attributeName="scale" values="0;12;0;-10;0;9;0;0" keyTimes="0;.14;.28;.42;.56;.7;.84;1" dur=".9s" repeatCount="indefinite"/>
+              </feDisplacementMap>
+            </filter>
+          </defs>
+          <image href="${artUrl}" width="640" height="640" filter="url(#honey-loader-typing)"/>
+        </svg>
+        <div class="honey-loader-track"><span></span><span></span><span></span><span></span></div>
+      </div>
     </div>
-    <p class="honey-loader-copy">A little buzz. Almost there.</p>
-    <div class="honey-loader-dots"><i></i><i></i><i></i></div>
   </div>`;
   document.body.appendChild(loader);
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const bee = loader.querySelector('.honey-loader-bee');
-  const path = loader.querySelector('.honey-loader-route');
-  const wake = loader.querySelector('.honey-loader-wake');
-  const pathLength = path.getTotalLength();
-  let flightFrame;
-  let flightStart = performance.now();
-  function fly(now) {
-    // Surge through the crossing, then ease around each loop without stopping.
-    const laps = (now - flightStart) / 1700;
-    const phase = laps % 1;
-    const progress = phase + .045 * Math.sin(4 * Math.PI * phase);
-    const distance = progress * pathLength;
-    const point = path.getPointAtLength(distance);
-    const behind = path.getPointAtLength((distance - 2 + pathLength) % pathLength);
-    const ahead = path.getPointAtLength((distance + 2) % pathLength);
-    // Bank into climbs and dives while keeping the landing page's bee upright.
-    const bank = Math.atan2(ahead.y - behind.y, Math.abs(ahead.x - behind.x)) * 180 / Math.PI * .42;
-    bee.style.transform = `translate(${point.x - 18}px, ${point.y - 14.625}px) rotate(${bank}deg)`;
-    // Draw only the most recent stretch of flight, leaving a gap beneath the bee.
-    const travelled = (Math.floor(laps) + progress) * pathLength;
-    const tailEnd = travelled - 17;
-    const tailStart = Math.max(0, tailEnd - 58);
-    const trail = [];
-    if (!reducedMotion.matches && tailEnd > tailStart) {
-      for (let d = tailStart; d < tailEnd; d += 2) {
-        const p = path.getPointAtLength(d % pathLength);
-        trail.push(`${trail.length ? 'L' : 'M'}${p.x},${p.y}`);
-      }
-      const end = path.getPointAtLength(tailEnd % pathLength);
-      trail.push(`L${end.x},${end.y}`);
-    }
-    wake.setAttribute('d', trail.join(' '));
-    if (!loader.hidden && !reducedMotion.matches) flightFrame = requestAnimationFrame(fly);
+  const artwork = loader.querySelector('.honey-loader-art');
+  function syncTypingMotion() {
+    if (reducedMotion.matches || loader.hidden) {
+      artwork.pauseAnimations();
+      artwork.setCurrentTime(0);
+    } else artwork.unpauseAnimations();
   }
-  function startFlight() {
-    cancelAnimationFrame(flightFrame);
-    flightStart = performance.now();
-    if (reducedMotion.matches) bee.pauseAnimations();
-    else bee.unpauseAnimations();
-    fly(flightStart);
-  }
-  startFlight();
-  let started = performance.now();
+  syncTypingMotion();
+  reducedMotion.addEventListener('change', syncTypingMotion);
+  const root = document.documentElement;
+  const previousOverflow = root.style.overflow;
+  root.style.overflow = 'hidden';
+  const started = performance.now();
+  let leaving = false;
   let timer;
   let fallback;
-  let previousOverflow;
-  function lock() {
-    previousOverflow = document.documentElement.style.overflow;
-    document.documentElement.style.overflow = 'hidden';
+  function finish() {
+    clearTimeout(timer);
+    clearTimeout(fallback);
+    loader.hidden = true;
+    artwork.pauseAnimations();
+    reducedMotion.removeEventListener('change', syncTypingMotion);
+    root.style.overflow = previousOverflow;
   }
   function reveal() {
+    if (leaving) return;
+    leaving = true;
     clearTimeout(fallback);
-    clearTimeout(timer);
     timer = setTimeout(() => {
       loader.classList.add('is-leaving');
-      document.documentElement.style.overflow = previousOverflow;
-      timer = setTimeout(() => {
-        loader.hidden = true;
-        cancelAnimationFrame(flightFrame);
-        bee.pauseAnimations();
-      }, reducedMotion.matches ? 20 : 900);
-    }, Math.max(0, (reducedMotion.matches ? 0 : 950) - (performance.now() - started)));
+      root.style.overflow = previousOverflow;
+      timer = setTimeout(finish, reducedMotion.matches ? 0 : 550);
+    }, Math.max(0, (reducedMotion.matches ? 0 : 850) - (performance.now() - started)));
   }
-  lock();
-  // A slow third-party resource must never leave the page covered indefinitely.
+  loader.addEventListener('transitionend', event => {
+    if (event.target === loader && loader.classList.contains('is-leaving')) finish();
+  });
+  // Loading external resources must never leave the site covered indefinitely.
   fallback = setTimeout(reveal, 4500);
   if (document.readyState === 'complete') reveal();
   else window.addEventListener('load', reveal, { once: true });
-  window.addEventListener('pageshow', (event) => {
-    if (!event.persisted) return;
-    clearTimeout(timer);
-    started = performance.now();
-    loader.hidden = false;
-    loader.classList.remove('is-leaving');
-    startFlight();
-    lock();
-    reveal();
-  });
-  reducedMotion.addEventListener('change', startFlight);
+  window.addEventListener('pageshow', event => { if (event.persisted) finish(); });
 })();

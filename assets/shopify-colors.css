@@ -1,0 +1,92 @@
+/* Shopify uses the homepage's editorial components, with its original hero. */
+.service-payment-integration { --ink: #000; }
+body.shopify-page { --cream: #fff; background: #fff; }
+.service-payment-integration .hero {
+  --cream: #fff;
+  --muted: #38352f;
+  --pink: #ff90e8;
+  --periwinkle: #90a8ed;
+  --teal: #229d91;
+}
+/* The hero keeps its palette; its CTA uses the shared pink hover shadow. */
+body.shopify-page .hero-actions .hero-cta { --cta-shadow: #f58acb; }
+.service-payment-integration .pill::after { content: none; }
+.service-payment-integration .nav.is-scrolled .nav-inner { background: #fff; }
+.service-payment-integration .honey-loader-chrome > span:first-child,
+.service-payment-integration .honey-loader-chrome > i { background: #fff; }
+.service-payment-integration :is(main, .site-footer) :is(h2, h3) { font-weight: 700; }
+.service-payment-integration .footer-column { gap: 15px; }
+.service-payment-integration .footer-navigation { gap: clamp(65px, 8vw, 135px); }
+.service-payment-integration #first-impression { background: #fff; padding: 160px 0 110px; }
+.shopify-editorial-row {
+  width: min(1160px, calc(100% - 72px));
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+  align-items: center;
+  gap: clamp(45px, 6vw, 90px);
+}
+.service-payment-integration .shopify-editorial-copy h2 {
+  font-size: clamp(36px, 3.8vw, 54px);
+  line-height: 1.14;
+  letter-spacing: -.055em;
+  margin: 0 0 24px;
+}
+.service-payment-integration .shopify-editorial-copy p { max-width: 510px; font-size: 16px; line-height: 1.8; margin: 0 0 25px; color: var(--ink); }
+.service-payment-integration .shopify-editorial-copy .shopify-small-note { font-size: 15px; font-weight: 700; margin-bottom: 24px; }
+.shopify-spot-art { position: relative; width: min(calc(100% - 20px), 360px); margin: 0 8px 8px 0; justify-self: center; }
+.shopify-spot-frame {
+  aspect-ratio: 1;
+  border: 3px solid var(--ink);
+  border-radius: 50%;
+  box-shadow: 6px 6px 0 var(--ink);
+  overflow: hidden;
+  background: var(--pink);
+  isolation: isolate;
+}
+.shopify-spot-frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.shopify-intro { width: min(1240px, calc(100% - 72px)); grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); gap: clamp(40px, 4.5vw, 65px); }
+.shopify-spot-art--cafe { width: calc(100% - 8px); max-width: 600px; }
+.shopify-spot-art--cafe .shopify-spot-frame { aspect-ratio: 1.65; border-radius: 32px 80px 32px 80px; }
+.shopify-spot-art--cafe img { object-position: 50% 50%; }
+.shopify-spot-art--commuter img { object-position: 44% 50%; }
+/* Reuse the footer bubble's exact type and stroke rules, without rotation blur. */
+.shopify-sale-bubble { width: clamp(175px, 18vw, 210px); right: -16px; top: -20px; transform: none; }
+.service-payment-integration .shopify-lifestyle { background: #fff; padding: 115px 0 145px; }
+.shopify-lifestyle .shopify-editorial-row { grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); }
+.shopify-section-cta { justify-content: center; border-radius: 999px; padding: 18px 26px; font-size: 14px; text-align: center; max-width: 100%; }
+.service-payment-integration .process-number { border-radius: 12px; }
+.shopify-money { display: inline-block; padding: .08em .4em; border: 2px solid var(--ink); border-radius: 999px; background: var(--pink); font-size: .8em; letter-spacing: .04em; white-space: nowrap; vertical-align: .05em; }
+.service-payment-integration #included { padding: 100px 0 110px; }
+.service-payment-integration #included .section-head { max-width: 800px; margin-bottom: 45px; }
+.service-payment-integration #included .features { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.service-payment-integration .service-scope { color: var(--muted); font-size: 14px; }
+.service-payment-integration .shopify-faq { padding: 130px 0 110px; }
+.service-payment-integration .shopify-faq .faq-wave-cutout { fill: #fff; }
+
+@media (max-width: 900px) {
+  .service-payment-integration #included .features { grid-template-columns: 1fr; }
+}
+@media (max-width: 800px) {
+  .service-payment-integration #first-impression { padding: 140px 0 80px; }
+  .shopify-editorial-row,
+  .shopify-lifestyle .shopify-editorial-row { width: calc(100% - 40px); max-width: 560px; grid-template-columns: minmax(0, 1fr); gap: 48px; text-align: center; }
+  .service-payment-integration .shopify-editorial-copy h2 { font-size: clamp(33px, 7.7vw, 48px); }
+  .service-payment-integration .shopify-editorial-copy p { margin-inline: auto; }
+  .shopify-spot-art { width: min(calc(100% - 20px), 300px); }
+  .shopify-spot-art--cafe { width: calc(100% - 8px); max-width: 540px; }
+  .service-payment-integration .shopify-lifestyle { padding: 85px 0 100px; }
+  .service-payment-integration #included { padding: 75px 0 90px; }
+  .service-payment-integration .shopify-faq { padding: 100px 0 80px; }
+  .service-payment-integration .site-footer .footer-wrap { width: calc(100% - 40px); }
+  .service-payment-integration .footer-navigation { gap: 40px; }
+}
+@media (max-width: 560px) {
+  .service-payment-integration .footer-navigation { gap: 34px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .service-payment-integration .process-section { padding: 90px 0 !important; }
+  .service-payment-integration .process-stick { height: auto; min-height: 0; position: relative; }
+  .service-payment-integration .process-container { height: auto; padding: 0; }
+  .service-payment-integration .process-timeline { height: auto; gap: 36px; }
+  .service-payment-integration .process-step, .service-payment-integration .process-step:last-child { min-height: 100px; }
+}
