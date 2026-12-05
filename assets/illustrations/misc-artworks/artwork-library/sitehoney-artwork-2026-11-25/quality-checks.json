@@ -1,0 +1,6485 @@
+{
+  "method": "Read-only spot checks on low-contrast interior patches. Boundary antialiasing is filtered approximately; this is not full visual certification.",
+  "images": [
+    {
+      "file": "01-walking-coffee.png",
+      "width": 1254,
+      "height": 1254,
+      "native_4k": false,
+      "near_uniform_interior_samples": 624,
+      "off_palette_samples": 514,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            255,
+            254,
+            255
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            254,
+            253,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 0
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 400,
+          "y": 16,
+          "rgb": [
+            255,
+            254,
+            255
+          ],
+          "local_channel_spread": 2
+        }
+      ]
+    },
+    {
+      "file": "02-checking-phone.png",
+      "width": 1254,
+      "height": 1254,
+      "native_4k": false,
+      "near_uniform_interior_samples": 598,
+      "off_palette_samples": 535,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            253,
+            253,
+            253
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 0
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 448,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 0
+        },
+        {
+          "x": 496,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "03-carrying-tote.png",
+      "width": 1254,
+      "height": 1254,
+      "native_4k": false,
+      "near_uniform_interior_samples": 629,
+      "off_palette_samples": 568,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            255,
+            254,
+            255
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            254,
+            253,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 0
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 448,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 0
+        }
+      ]
+    },
+    {
+      "file": "04-reading-book.png",
+      "width": 1254,
+      "height": 1254,
+      "native_4k": false,
+      "near_uniform_interior_samples": 628,
+      "off_palette_samples": 609,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            253,
+            253,
+            253
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            253,
+            253,
+            253
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 400,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "05-headphones.png",
+      "width": 1254,
+      "height": 1254,
+      "native_4k": false,
+      "near_uniform_interior_samples": 637,
+      "off_palette_samples": 522,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            255,
+            254,
+            255
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 0
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 400,
+          "y": 16,
+          "rgb": [
+            255,
+            254,
+            255
+          ],
+          "local_channel_spread": 2
+        }
+      ]
+    },
+    {
+      "file": "06-bus-stop.png",
+      "width": 1254,
+      "height": 1254,
+      "native_4k": false,
+      "near_uniform_interior_samples": 521,
+      "off_palette_samples": 462,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            253,
+            253,
+            253
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 0
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            253,
+            253,
+            253
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 0
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 1120,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 0
+        }
+      ]
+    },
+    {
+      "file": "07-cafe-laptop.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 520,
+      "off_palette_samples": 520,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            253,
+            147,
+            222
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            253,
+            148,
+            222
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            251,
+            147,
+            222
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            253,
+            146,
+            222
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            253,
+            149,
+            223
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            252,
+            147,
+            222
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            252,
+            148,
+            222
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            253,
+            147,
+            221
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "08-park-bench-laptop.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 559,
+      "off_palette_samples": 558,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            141,
+            161,
+            240
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            142,
+            162,
+            241
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            140,
+            160,
+            240
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            142,
+            162,
+            241
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            142,
+            161,
+            240
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            141,
+            161,
+            240
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            142,
+            162,
+            241
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            142,
+            161,
+            241
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "09-cross-legged-laptop.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 543,
+      "off_palette_samples": 539,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            36,
+            170,
+            157
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            36,
+            170,
+            158
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            34,
+            168,
+            157
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            36,
+            170,
+            158
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            36,
+            171,
+            157
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            34,
+            169,
+            157
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            35,
+            170,
+            157
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            35,
+            170,
+            157
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "10-kitchen-workspace.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 533,
+      "off_palette_samples": 532,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            253,
+            145,
+            217
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            253,
+            146,
+            218
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            253,
+            144,
+            217
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            253,
+            146,
+            218
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            253,
+            146,
+            218
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            252,
+            145,
+            217
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            253,
+            145,
+            217
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            252,
+            145,
+            218
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "11-feet-on-desk.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 535,
+      "off_palette_samples": 535,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            145,
+            165,
+            239
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            145,
+            165,
+            240
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            145,
+            166,
+            239
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            145,
+            166,
+            240
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            145,
+            166,
+            240
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            145,
+            165,
+            240
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            145,
+            166,
+            240
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            144,
+            165,
+            240
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "12-balcony-workspace.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 491,
+      "off_palette_samples": 471,
+      "examples": [
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            252,
+            153,
+            218
+          ],
+          "local_channel_spread": 4
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            253,
+            154,
+            219
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            253,
+            155,
+            219
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            253,
+            155,
+            219
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            252,
+            154,
+            219
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            253,
+            151,
+            218
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 400,
+          "y": 16,
+          "rgb": [
+            253,
+            151,
+            218
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 448,
+          "y": 16,
+          "rgb": [
+            253,
+            152,
+            218
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "13-large-monitor.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 497,
+      "off_palette_samples": 497,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            251,
+            151,
+            214
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            252,
+            153,
+            215
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            252,
+            151,
+            214
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            252,
+            152,
+            215
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            253,
+            153,
+            215
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            251,
+            151,
+            214
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            252,
+            152,
+            215
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            252,
+            152,
+            215
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "14-sketching-layouts-v2.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 481,
+      "off_palette_samples": 480,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            140,
+            166,
+            238
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            140,
+            167,
+            239
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            140,
+            167,
+            240
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            140,
+            168,
+            239
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            140,
+            166,
+            239
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            140,
+            167,
+            239
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            141,
+            168,
+            240
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            141,
+            167,
+            239
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "15-moodboard.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 534,
+      "off_palette_samples": 532,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            35,
+            169,
+            157
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            35,
+            169,
+            158
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            35,
+            168,
+            157
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            36,
+            169,
+            158
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            36,
+            169,
+            159
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            35,
+            169,
+            158
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            35,
+            169,
+            157
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            35,
+            169,
+            158
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "16-drawing-tablet.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 523,
+      "off_palette_samples": 516,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            252,
+            150,
+            219
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            253,
+            151,
+            220
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            252,
+            151,
+            220
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            253,
+            151,
+            221
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            254,
+            152,
+            221
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            252,
+            151,
+            220
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            253,
+            150,
+            220
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            252,
+            151,
+            220
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "17-colour-swatches.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 549,
+      "off_palette_samples": 549,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            142,
+            165,
+            240
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            143,
+            165,
+            241
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            141,
+            164,
+            239
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            142,
+            164,
+            240
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            142,
+            166,
+            241
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            142,
+            165,
+            240
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            142,
+            164,
+            241
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            142,
+            164,
+            240
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "18-design-presentation.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 485,
+      "off_palette_samples": 484,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            30,
+            166,
+            158
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            31,
+            167,
+            158
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            29,
+            165,
+            157
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            31,
+            167,
+            159
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            31,
+            168,
+            159
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            30,
+            167,
+            158
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            30,
+            167,
+            158
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            31,
+            166,
+            158
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "19-sharing-screen.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 493,
+      "off_palette_samples": 493,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            253,
+            144,
+            222
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            253,
+            145,
+            223
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            252,
+            144,
+            222
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            253,
+            146,
+            223
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            253,
+            145,
+            224
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            252,
+            144,
+            223
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            253,
+            145,
+            223
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            252,
+            144,
+            222
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "20-brainstorm.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 471,
+      "off_palette_samples": 471,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            146,
+            169,
+            243
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            145,
+            169,
+            245
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            145,
+            168,
+            244
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            145,
+            168,
+            245
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            145,
+            168,
+            245
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            145,
+            168,
+            244
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            145,
+            167,
+            244
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            146,
+            168,
+            244
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "21-wall-feedback.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 488,
+      "off_palette_samples": 486,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            252,
+            151,
+            218
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            253,
+            151,
+            219
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            253,
+            153,
+            221
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            253,
+            152,
+            220
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            252,
+            152,
+            219
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            253,
+            152,
+            220
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            252,
+            153,
+            220
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 400,
+          "y": 16,
+          "rgb": [
+            253,
+            153,
+            220
+          ],
+          "local_channel_spread": 2
+        }
+      ]
+    },
+    {
+      "file": "22-pair-designing.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 498,
+      "off_palette_samples": 498,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            251,
+            148,
+            212
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            251,
+            148,
+            213
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            251,
+            148,
+            213
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            251,
+            148,
+            213
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            252,
+            149,
+            215
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            251,
+            148,
+            214
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            251,
+            148,
+            213
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            251,
+            148,
+            213
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "23-coffee-meeting.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 493,
+      "off_palette_samples": 493,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            140,
+            163,
+            242
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            141,
+            164,
+            244
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            141,
+            163,
+            243
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            141,
+            164,
+            244
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            141,
+            165,
+            243
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            141,
+            164,
+            244
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            141,
+            165,
+            244
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            141,
+            163,
+            243
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "24-finished-project.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 494,
+      "off_palette_samples": 493,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            37,
+            166,
+            162
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            40,
+            168,
+            164
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            38,
+            167,
+            163
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            39,
+            168,
+            164
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            40,
+            168,
+            164
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            38,
+            166,
+            163
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            39,
+            167,
+            164
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            39,
+            166,
+            163
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "25-train-commuter.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 450,
+      "off_palette_samples": 432,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            251,
+            149,
+            210
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            252,
+            153,
+            213
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            251,
+            152,
+            212
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            252,
+            152,
+            213
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            252,
+            153,
+            213
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            252,
+            152,
+            212
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            252,
+            152,
+            213
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            252,
+            152,
+            212
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "26-cycling.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 493,
+      "off_palette_samples": 493,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            35,
+            166,
+            157
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            35,
+            167,
+            158
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            34,
+            165,
+            158
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            35,
+            167,
+            159
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            36,
+            168,
+            158
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            34,
+            166,
+            158
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            35,
+            167,
+            158
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            35,
+            167,
+            159
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "27-skateboarding.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 553,
+      "off_palette_samples": 530,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            31,
+            170,
+            156
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            32,
+            170,
+            157
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            31,
+            170,
+            157
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            32,
+            171,
+            158
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            32,
+            171,
+            158
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            32,
+            170,
+            157
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            32,
+            171,
+            157
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            32,
+            171,
+            157
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "28-one-wheel.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 547,
+      "off_palette_samples": 547,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            252,
+            149,
+            217
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            253,
+            150,
+            218
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            252,
+            148,
+            217
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            252,
+            149,
+            218
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            253,
+            151,
+            219
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            252,
+            150,
+            219
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            253,
+            150,
+            219
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            252,
+            149,
+            218
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "29-city-walk.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 507,
+      "off_palette_samples": 506,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            253,
+            152,
+            213
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            253,
+            153,
+            214
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            252,
+            152,
+            213
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            253,
+            153,
+            215
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            254,
+            154,
+            214
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            253,
+            151,
+            213
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            146,
+            169,
+            243
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 400,
+          "y": 16,
+          "rgb": [
+            147,
+            169,
+            244
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "30-station-platform.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 511,
+      "off_palette_samples": 511,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            248,
+            150,
+            209
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            249,
+            150,
+            209
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            247,
+            150,
+            208
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            249,
+            152,
+            209
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            248,
+            150,
+            209
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            248,
+            151,
+            210
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            247,
+            149,
+            209
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 400,
+          "y": 16,
+          "rgb": [
+            248,
+            147,
+            208
+          ],
+          "local_channel_spread": 3
+        }
+      ]
+    },
+    {
+      "file": "31-stacking-web-blocks.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 504,
+      "off_palette_samples": 504,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            251,
+            142,
+            216
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            253,
+            144,
+            218
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            253,
+            143,
+            218
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            253,
+            145,
+            219
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            252,
+            143,
+            218
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            252,
+            144,
+            218
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            253,
+            143,
+            217
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            252,
+            142,
+            216
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "32-painting-browser.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 577,
+      "off_palette_samples": 575,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            141,
+            165,
+            239
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            142,
+            165,
+            240
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            140,
+            165,
+            238
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            142,
+            165,
+            239
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            142,
+            165,
+            240
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            141,
+            165,
+            240
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            142,
+            166,
+            240
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            141,
+            166,
+            240
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "33-giant-cursor.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 561,
+      "off_palette_samples": 536,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            135,
+            159,
+            236
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            136,
+            161,
+            236
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            134,
+            160,
+            237
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            135,
+            161,
+            237
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            136,
+            161,
+            237
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            135,
+            160,
+            236
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            135,
+            160,
+            236
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            136,
+            160,
+            237
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "34-carrying-image-tile.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 574,
+      "off_palette_samples": 573,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            250,
+            149,
+            218
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            251,
+            150,
+            219
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            250,
+            150,
+            220
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            251,
+            151,
+            220
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            251,
+            151,
+            220
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            251,
+            150,
+            219
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            251,
+            150,
+            218
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            250,
+            149,
+            219
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "35-arranging-typography.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 601,
+      "off_palette_samples": 600,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            139,
+            161,
+            236
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            140,
+            162,
+            238
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            138,
+            160,
+            236
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            139,
+            161,
+            237
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            139,
+            161,
+            237
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            139,
+            161,
+            237
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            139,
+            161,
+            237
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            138,
+            161,
+            237
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "36-assembling-website.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 518,
+      "off_palette_samples": 485,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            34,
+            169,
+            162
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            34,
+            169,
+            163
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            33,
+            168,
+            162
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            34,
+            169,
+            163
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            34,
+            168,
+            163
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            33,
+            169,
+            163
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            33,
+            169,
+            162
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            33,
+            169,
+            164
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "37-computer-plant.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 542,
+      "off_palette_samples": 533,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            253,
+            147,
+            217
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            252,
+            148,
+            219
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            253,
+            146,
+            217
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            253,
+            147,
+            218
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            253,
+            148,
+            219
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            252,
+            146,
+            218
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            253,
+            147,
+            218
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            253,
+            146,
+            218
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "38-analytics-climb.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 578,
+      "off_palette_samples": 556,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            139,
+            166,
+            239
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            138,
+            166,
+            239
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            137,
+            165,
+            239
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            138,
+            166,
+            239
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            138,
+            166,
+            239
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            137,
+            165,
+            238
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            138,
+            165,
+            239
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            138,
+            165,
+            238
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "39-paper-plane-launch.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 588,
+      "off_palette_samples": 588,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            143,
+            169,
+            245
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            143,
+            171,
+            245
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            144,
+            169,
+            245
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            144,
+            170,
+            246
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            144,
+            171,
+            246
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            143,
+            170,
+            245
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            143,
+            170,
+            246
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            143,
+            169,
+            245
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "40-digital-storefront.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 503,
+      "off_palette_samples": 502,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            252,
+            149,
+            218
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            253,
+            150,
+            221
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            252,
+            149,
+            219
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            253,
+            148,
+            220
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            254,
+            149,
+            221
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            253,
+            149,
+            220
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            253,
+            147,
+            219
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            253,
+            147,
+            219
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "41-idea-seed.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 502,
+      "off_palette_samples": 502,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            140,
+            162,
+            241
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            140,
+            162,
+            242
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            139,
+            161,
+            242
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            140,
+            161,
+            242
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            140,
+            163,
+            243
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            139,
+            161,
+            242
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            139,
+            162,
+            242
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            139,
+            162,
+            243
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "42-launch-button.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 558,
+      "off_palette_samples": 558,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            34,
+            167,
+            156
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            33,
+            168,
+            158
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            32,
+            167,
+            157
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            34,
+            168,
+            159
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            35,
+            169,
+            159
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            35,
+            167,
+            162
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            35,
+            168,
+            162
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            35,
+            167,
+            163
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "43-sofa-reading.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 509,
+      "off_palette_samples": 509,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            250,
+            155,
+            214
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            251,
+            155,
+            214
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            249,
+            154,
+            214
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            251,
+            155,
+            214
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            252,
+            156,
+            215
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            250,
+            155,
+            214
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            251,
+            154,
+            215
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            251,
+            154,
+            214
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "44-watering-plants.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 490,
+      "off_palette_samples": 490,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            143,
+            170,
+            247
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            143,
+            170,
+            248
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            142,
+            169,
+            247
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            143,
+            170,
+            248
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            143,
+            169,
+            248
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            142,
+            170,
+            248
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            143,
+            170,
+            248
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            142,
+            169,
+            248
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "45-record-shopping.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 546,
+      "off_palette_samples": 546,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            29,
+            167,
+            151
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            30,
+            167,
+            152
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            29,
+            167,
+            152
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            31,
+            169,
+            154
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            31,
+            168,
+            153
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            29,
+            167,
+            152
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            29,
+            168,
+            152
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            30,
+            168,
+            153
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "46-outdoor-cafe.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 553,
+      "off_palette_samples": 541,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            252,
+            149,
+            219
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            252,
+            151,
+            220
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            252,
+            150,
+            219
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            253,
+            152,
+            220
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            254,
+            151,
+            220
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            252,
+            150,
+            219
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            253,
+            150,
+            220
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            252,
+            149,
+            218
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "47-park-picnic.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 554,
+      "off_palette_samples": 554,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            40,
+            172,
+            157
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            41,
+            172,
+            157
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            41,
+            172,
+            157
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            42,
+            173,
+            158
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            42,
+            174,
+            159
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            41,
+            172,
+            157
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            42,
+            172,
+            158
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            41,
+            172,
+            156
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "48-desk-stretch.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 518,
+      "off_palette_samples": 518,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            34,
+            167,
+            156
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            34,
+            168,
+            158
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            32,
+            166,
+            155
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            35,
+            168,
+            158
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            35,
+            167,
+            158
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            33,
+            167,
+            157
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            34,
+            167,
+            157
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            34,
+            169,
+            158
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "49-giant-smartphone.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 527,
+      "off_palette_samples": 527,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            252,
+            142,
+            217
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            253,
+            143,
+            220
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            251,
+            142,
+            219
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            253,
+            143,
+            220
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            254,
+            145,
+            221
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            253,
+            144,
+            220
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            253,
+            143,
+            219
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            252,
+            143,
+            219
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "50-inside-browser-v2.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 522,
+      "off_palette_samples": 500,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            145,
+            163,
+            237
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            145,
+            164,
+            238
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            144,
+            163,
+            238
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            146,
+            165,
+            239
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            146,
+            165,
+            239
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            145,
+            163,
+            237
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            145,
+            164,
+            238
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            144,
+            163,
+            237
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "51-fishing-idea.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 531,
+      "off_palette_samples": 499,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            20,
+            167,
+            153
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            20,
+            168,
+            154
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            20,
+            167,
+            154
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            20,
+            167,
+            154
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            20,
+            168,
+            156
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            20,
+            167,
+            155
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            20,
+            167,
+            156
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            21,
+            168,
+            156
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "52-balancing-ui.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 539,
+      "off_palette_samples": 539,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            251,
+            142,
+            219
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            253,
+            143,
+            219
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            251,
+            141,
+            218
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            252,
+            143,
+            219
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            253,
+            144,
+            220
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            253,
+            143,
+            220
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            253,
+            143,
+            220
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            252,
+            142,
+            219
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "53-pushing-button.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 578,
+      "off_palette_samples": 578,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            147,
+            171,
+            246
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            147,
+            171,
+            247
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            147,
+            170,
+            245
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            147,
+            172,
+            247
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            147,
+            171,
+            247
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            147,
+            171,
+            246
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            147,
+            170,
+            246
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            147,
+            171,
+            247
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "54-carrying-monitor.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 553,
+      "off_palette_samples": 553,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            248,
+            146,
+            207
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            249,
+            146,
+            209
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            249,
+            146,
+            209
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            250,
+            146,
+            209
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            251,
+            147,
+            210
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            249,
+            147,
+            209
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            250,
+            147,
+            210
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            249,
+            146,
+            209
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "55-packing-order.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 473,
+      "off_palette_samples": 472,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            253,
+            148,
+            214
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            253,
+            149,
+            216
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            253,
+            149,
+            215
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            253,
+            149,
+            216
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            253,
+            148,
+            216
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            252,
+            148,
+            215
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            253,
+            148,
+            216
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            252,
+            148,
+            215
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "56-shop-display.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 470,
+      "off_palette_samples": 470,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            147,
+            167,
+            243
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            254,
+            203,
+            3
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            253,
+            204,
+            4
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            253,
+            204,
+            4
+          ],
+          "local_channel_spread": 4
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            254,
+            150,
+            215
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            252,
+            150,
+            214
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            254,
+            203,
+            3
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 400,
+          "y": 16,
+          "rgb": [
+            254,
+            205,
+            5
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "57-product-photo.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 570,
+      "off_palette_samples": 570,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            30,
+            164,
+            155
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            31,
+            165,
+            157
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            32,
+            164,
+            156
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            32,
+            166,
+            157
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            32,
+            166,
+            156
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            30,
+            164,
+            155
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            32,
+            165,
+            157
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            31,
+            166,
+            156
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "58-welcoming-customer.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 483,
+      "off_palette_samples": 466,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            252,
+            146,
+            212
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            253,
+            148,
+            215
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            252,
+            120,
+            85
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            252,
+            121,
+            85
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            251,
+            238,
+            26
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            251,
+            237,
+            26
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            252,
+            118,
+            84
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            253,
+            119,
+            83
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "59-cafe-counter-v2.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 510,
+      "off_palette_samples": 494,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            141,
+            164,
+            238
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            141,
+            165,
+            240
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            140,
+            164,
+            239
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            142,
+            165,
+            240
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            141,
+            165,
+            241
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            140,
+            164,
+            240
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            141,
+            165,
+            241
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            139,
+            164,
+            239
+          ],
+          "local_channel_spread": 2
+        }
+      ]
+    },
+    {
+      "file": "60-managing-orders.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 579,
+      "off_palette_samples": 578,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            38,
+            167,
+            160
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            39,
+            169,
+            162
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            37,
+            168,
+            161
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            39,
+            168,
+            161
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            39,
+            168,
+            162
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            38,
+            168,
+            162
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            39,
+            168,
+            161
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            38,
+            168,
+            161
+          ],
+          "local_channel_spread": 0
+        }
+      ]
+    },
+    {
+      "file": "61-welcome-wave.png",
+      "width": 1254,
+      "height": 1254,
+      "native_4k": false,
+      "near_uniform_interior_samples": 642,
+      "off_palette_samples": 523,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            254,
+            255,
+            255
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            254,
+            253,
+            254
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 448,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 0
+        }
+      ]
+    },
+    {
+      "file": "62-missing-page.png",
+      "width": 1254,
+      "height": 1254,
+      "native_4k": false,
+      "near_uniform_interior_samples": 576,
+      "off_palette_samples": 467,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            254,
+            253,
+            254
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            255,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            254,
+            253,
+            253
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 400,
+          "y": 16,
+          "rgb": [
+            255,
+            254,
+            254
+          ],
+          "local_channel_spread": 2
+        }
+      ]
+    },
+    {
+      "file": "63-interface-repair.png",
+      "width": 1254,
+      "height": 1254,
+      "native_4k": false,
+      "near_uniform_interior_samples": 542,
+      "off_palette_samples": 494,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            253,
+            253,
+            253
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            253,
+            253,
+            253
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 400,
+          "y": 16,
+          "rgb": [
+            255,
+            254,
+            255
+          ],
+          "local_channel_spread": 3
+        }
+      ]
+    },
+    {
+      "file": "64-loading-wait.png",
+      "width": 1254,
+      "height": 1254,
+      "native_4k": false,
+      "near_uniform_interior_samples": 604,
+      "off_palette_samples": 550,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            254,
+            253,
+            254
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            254,
+            253,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 0
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 400,
+          "y": 16,
+          "rgb": [
+            255,
+            254,
+            255
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 448,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 0
+        }
+      ]
+    },
+    {
+      "file": "65-success-celebration.png",
+      "width": 1254,
+      "height": 1254,
+      "native_4k": false,
+      "near_uniform_interior_samples": 597,
+      "off_palette_samples": 538,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 448,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 0
+        },
+        {
+          "x": 496,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "66-empty-folder.png",
+      "width": 1254,
+      "height": 1254,
+      "native_4k": false,
+      "near_uniform_interior_samples": 632,
+      "off_palette_samples": 523,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            255,
+            254,
+            255
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 448,
+          "y": 16,
+          "rgb": [
+            254,
+            254,
+            254
+          ],
+          "local_channel_spread": 0
+        }
+      ]
+    },
+    {
+      "file": "67-creative-studio-scene-v2.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 472,
+      "off_palette_samples": 448,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            251,
+            152,
+            216
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            251,
+            153,
+            218
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            250,
+            152,
+            216
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            252,
+            153,
+            217
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            252,
+            153,
+            217
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            252,
+            152,
+            216
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            252,
+            152,
+            217
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            251,
+            151,
+            217
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "68-neighbourhood-cafe-scene-v2.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 483,
+      "off_palette_samples": 437,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            254,
+            119,
+            78
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            254,
+            121,
+            80
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            243,
+            237,
+            49
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            243,
+            239,
+            51
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            254,
+            120,
+            79
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            254,
+            119,
+            79
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            243,
+            239,
+            50
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 400,
+          "y": 16,
+          "rgb": [
+            243,
+            239,
+            51
+          ],
+          "local_channel_spread": 2
+        }
+      ]
+    },
+    {
+      "file": "69-train-carriage-scene-v2.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 488,
+      "off_palette_samples": 487,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            30,
+            169,
+            153
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            31,
+            170,
+            155
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            30,
+            170,
+            154
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            31,
+            170,
+            155
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            31,
+            171,
+            156
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            30,
+            170,
+            155
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            30,
+            170,
+            155
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            29,
+            169,
+            154
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "70-park-coworking-scene-v2.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 490,
+      "off_palette_samples": 488,
+      "examples": [
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            27,
+            172,
+            156
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            26,
+            171,
+            155
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            26,
+            173,
+            156
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            26,
+            173,
+            156
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            26,
+            173,
+            156
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            27,
+            173,
+            156
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            27,
+            172,
+            155
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 400,
+          "y": 16,
+          "rgb": [
+            28,
+            174,
+            157
+          ],
+          "local_channel_spread": 2
+        }
+      ]
+    },
+    {
+      "file": "71-shopping-street-scene-v2.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 466,
+      "off_palette_samples": 438,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            253,
+            146,
+            217
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            253,
+            146,
+            218
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            253,
+            144,
+            217
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            253,
+            147,
+            220
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            253,
+            146,
+            219
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            252,
+            147,
+            218
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            253,
+            148,
+            219
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            252,
+            147,
+            218
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    },
+    {
+      "file": "72-rooftop-gathering-scene-v2.png",
+      "width": 1448,
+      "height": 1086,
+      "native_4k": false,
+      "near_uniform_interior_samples": 457,
+      "off_palette_samples": 423,
+      "examples": [
+        {
+          "x": 16,
+          "y": 16,
+          "rgb": [
+            139,
+            165,
+            239
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 64,
+          "y": 16,
+          "rgb": [
+            141,
+            165,
+            239
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 112,
+          "y": 16,
+          "rgb": [
+            140,
+            166,
+            239
+          ],
+          "local_channel_spread": 2
+        },
+        {
+          "x": 160,
+          "y": 16,
+          "rgb": [
+            142,
+            166,
+            240
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 208,
+          "y": 16,
+          "rgb": [
+            142,
+            167,
+            239
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 256,
+          "y": 16,
+          "rgb": [
+            142,
+            166,
+            239
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 304,
+          "y": 16,
+          "rgb": [
+            141,
+            167,
+            240
+          ],
+          "local_channel_spread": 1
+        },
+        {
+          "x": 352,
+          "y": 16,
+          "rgb": [
+            141,
+            166,
+            240
+          ],
+          "local_channel_spread": 1
+        }
+      ]
+    }
+  ]
+}
