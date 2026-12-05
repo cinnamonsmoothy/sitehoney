@@ -12,8 +12,6 @@ body.shopify-page { --cream: #fff; background: #fff; }
 body.shopify-page .hero-actions .hero-cta { --cta-shadow: #f58acb; }
 .service-payment-integration .pill::after { content: none; }
 .service-payment-integration .nav.is-scrolled .nav-inner { background: #fff; }
-.service-payment-integration .honey-loader-chrome > span:first-child,
-.service-payment-integration .honey-loader-chrome > i { background: #fff; }
 .service-payment-integration :is(main, .site-footer) :is(h2, h3) { font-weight: 700; }
 .service-payment-integration .footer-column { gap: 15px; }
 .service-payment-integration .footer-navigation { gap: clamp(65px, 8vw, 135px); }
