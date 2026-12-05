@@ -1,0 +1,13 @@
+/* The same paper, ink and accent colours, with a quiet reading layout. */
+:root { --ink: #000; --cream: #fff9ef; --muted: #393630; --line: #d9d0c4; --yellow: #ffc901; }
+body { background: var(--cream); }
+.site-header { border-bottom: 2px solid var(--ink); }
+main { padding-top: 80px; }
+h1 { font-weight: 700; }
+h2 { font-weight: 700; }
+section { border-top: 2px solid var(--ink); }
+.updated { display: inline-block; padding: 9px 14px; border: 1.5px solid var(--ink); border-radius: 8px; background: #98a5f5; color: var(--ink); }
+main a { text-decoration-color: #000; text-underline-offset: 4px; }
+main a:hover { background: #f58acb; }
+a:focus-visible { outline-color: var(--ink); }
+@media (max-width: 600px) { main { padding-top: 48px; } }

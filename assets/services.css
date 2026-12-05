@@ -1,4 +1,6 @@
 /* Service-specific layouts. Typography and shared components come from landing-system.css. */
+/* Let the honey contour overlap the white introduction, as on the homepage. */
+.service-page .service-hero{z-index:1}
 html{scroll-padding-top:100px}.skip-link{position:fixed;top:-80px;left:20px;z-index:200;background:var(--cream);padding:12px 18px;border:2px solid var(--ink);border-radius:12px}.skip-link:focus{top:15px}a:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:5px}
 .service-page .hero-inner{grid-template-columns:minmax(0,1.4fr) minmax(0,.85fr);gap:clamp(30px,5vw,90px);padding:150px 0 110px}
 .service-page .hero-copy{max-width:none;min-width:0}.service-page .hero h1{font-size:clamp(58px,6.5vw,110px);line-height:1.10;letter-spacing:-.078em;margin-bottom:26px}.service-title-line{display:block;white-space:nowrap}.service-page .hero-desc{max-width:660px;margin-left:0;margin-bottom:30px}.service-page .hero-actions .hero-cta{min-width:0;padding:20px 40px}.service-page .hero-actions{justify-content:flex-start}

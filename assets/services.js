@@ -1,6 +1,6 @@
 (() => {
   const nav=document.getElementById('site-nav');
-  const headerProcessSection=document.body.classList.contains('shopify-page')?document.getElementById('how'):null;
+  const headerProcessSection=document.body.matches('.shopify-page, .editorial-service')?document.getElementById('how'):null;
   const headerProcessSticky=headerProcessSection?.querySelector('.process-stick');
   const updateHeader=()=>{
     nav.classList.toggle('is-scrolled',scrollY>36);

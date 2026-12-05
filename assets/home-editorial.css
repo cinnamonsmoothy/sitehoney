@@ -7,7 +7,7 @@
 }
 
 /* Shared art direction. Yellow belongs to honey; pink and blue frame the people. */
-body:is(.home-page, .shopify-page) {
+body:is(.home-page, .shopify-page, .editorial-service) {
   --pink: #f58acb;
   --periwinkle: #98a5f5;
   --teal: #12b4a2;
@@ -17,11 +17,11 @@ body:is(.home-page, .shopify-page) {
 }
 
 /* Content stays visible; the process timeline keeps its own scroll animation. */
-body:is(.home-page, .shopify-page) .reveal { opacity: 1; transform: none; transition: none; }
+body:is(.home-page, .shopify-page, .editorial-service) .reveal { opacity: 1; transform: none; transition: none; }
 
 /* Clear the viewport while the process timeline is pinned. */
-body:is(.home-page, .shopify-page) .nav { opacity: 1; visibility: visible; transition: opacity .22s ease, visibility 0s, top .3s ease; }
-body:is(.home-page, .shopify-page) .nav.is-process-hidden { opacity: 0; visibility: hidden; transition: opacity .22s ease, visibility 0s .22s, top .3s ease; }
+body:is(.home-page, .shopify-page, .editorial-service) .nav { opacity: 1; visibility: visible; transition: opacity .22s ease, visibility 0s, top .3s ease; }
+body:is(.home-page, .shopify-page, .editorial-service) .nav.is-process-hidden { opacity: 0; visibility: hidden; transition: opacity .22s ease, visibility 0s .22s, top .3s ease; }
 
 /* The honey silhouette meets a quiet, white introduction. */
 body.home-page .hero {
@@ -49,7 +49,7 @@ body.home-page .price-card .pill {
   border: 2px solid var(--ink);
   box-shadow: 4px 4px 0 var(--ink);
 }
-body:is(.home-page, .shopify-page) .pill:focus-visible { outline: 3px solid var(--ink); outline-offset: 6px; }
+body:is(.home-page, .shopify-page, .editorial-service) .pill:focus-visible { outline: 3px solid var(--ink); outline-offset: 6px; }
 
 /* Hover presses each raised button flush with its ink outline. */
 body.home-page .price-card .pill {
@@ -58,7 +58,7 @@ body.home-page .price-card .pill {
   transition: transform .22s cubic-bezier(.2,.8,.2,1), box-shadow .22s cubic-bezier(.2,.8,.2,1), background-color .18s ease;
   -webkit-tap-highlight-color: transparent;
 }
-body:is(.home-page, .shopify-page) .hero-cta-icon { transition: transform .22s cubic-bezier(.2,.8,.2,1); }
+body:is(.home-page, .shopify-page, .editorial-service) .hero-cta-icon { transition: transform .22s cubic-bezier(.2,.8,.2,1); }
 body.home-page .floating-whatsapp {
   background: var(--teal);
   color: var(--ink);
@@ -77,9 +77,9 @@ body.home-page .floating-whatsapp:active { transform: translate(3px, 3px); box-s
 /* Black CTAs lift to reveal an outlined pink shadow. */
 body.home-page .home-section-cta,
 body.shopify-page .shopify-section-cta,
-body:is(.home-page, .shopify-page) .navlinks > .pill,
-body:is(.home-page, .shopify-page) .footer-cta-action .pill,
-body:is(.home-page, .shopify-page) .hero-actions .hero-cta {
+body:is(.home-page, .shopify-page, .editorial-service) .navlinks > .pill,
+body:is(.home-page, .shopify-page, .editorial-service) .footer-cta-action .pill,
+body:is(.home-page, .shopify-page, .editorial-service) .hero-actions .hero-cta {
   background: var(--ink);
   color: var(--cream);
   border: 2px solid var(--ink);
@@ -90,15 +90,15 @@ body:is(.home-page, .shopify-page) .hero-actions .hero-cta {
 }
 body.home-page .home-section-cta,
 body.shopify-page .shopify-section-cta,
-body:is(.home-page, .shopify-page) .navlinks > .pill,
-body:is(.home-page, .shopify-page) .footer-cta-action .pill,
-body:is(.home-page, .shopify-page) .hero-actions .hero-cta { --cta-shadow: var(--pink); }
+body:is(.home-page, .shopify-page, .editorial-service) .navlinks > .pill,
+body:is(.home-page, .shopify-page, .editorial-service) .footer-cta-action .pill,
+body:is(.home-page, .shopify-page, .editorial-service) .hero-actions .hero-cta { --cta-shadow: var(--pink); }
 @media (hover: hover) and (pointer: fine) {
   body.home-page .home-section-cta:hover,
   body.shopify-page .shopify-section-cta:hover,
-  body:is(.home-page, .shopify-page) .navlinks > .pill:hover,
-  body:is(.home-page, .shopify-page) .footer-cta-action .pill:hover,
-  body:is(.home-page, .shopify-page) .hero-actions .hero-cta:hover {
+  body:is(.home-page, .shopify-page, .editorial-service) .navlinks > .pill:hover,
+  body:is(.home-page, .shopify-page, .editorial-service) .footer-cta-action .pill:hover,
+  body:is(.home-page, .shopify-page, .editorial-service) .hero-actions .hero-cta:hover {
     background: var(--ink);
     transform: translate(-2px, -2px);
     box-shadow: 4px 4px 0 var(--cta-shadow, var(--periwinkle)), 4px 4px 0 1.5px var(--ink);
@@ -106,9 +106,9 @@ body:is(.home-page, .shopify-page) .hero-actions .hero-cta { --cta-shadow: var(-
 }
 body.home-page .home-section-cta:active,
 body.shopify-page .shopify-section-cta:active,
-body:is(.home-page, .shopify-page) .navlinks > .pill:active,
-body:is(.home-page, .shopify-page) .footer-cta-action .pill:active,
-body:is(.home-page, .shopify-page) .hero-actions .hero-cta:active {
+body:is(.home-page, .shopify-page, .editorial-service) .navlinks > .pill:active,
+body:is(.home-page, .shopify-page, .editorial-service) .footer-cta-action .pill:active,
+body:is(.home-page, .shopify-page, .editorial-service) .hero-actions .hero-cta:active {
   transform: none;
   box-shadow: 2px 2px 0 var(--cta-shadow, var(--periwinkle)), 2px 2px 0 1px var(--ink);
   transition-duration: .08s;
@@ -170,17 +170,17 @@ body.home-page #first-impression .intro p {
 }
 
 /* Honey anchors the process, with a restrained rhythm of softer colour accents. */
-body:is(.home-page, .shopify-page) .process-section { background: var(--yellow); }
-body:is(.home-page, .shopify-page) .process-liquid-top > path:first-child { fill: #fff; }
-body:is(.home-page, .shopify-page) .process-liquid-bottom > path:first-child { fill: var(--cream); }
-body:is(.home-page, .shopify-page) .process-liquid-bottom--mobile > path:first-child { fill: var(--yellow); }
-body:is(.home-page, .shopify-page) .process-duration { background: var(--periwinkle); color: var(--ink); border-radius: 10px; }
-body:is(.home-page, .shopify-page) .process-step { --step-accent: var(--pink); }
-body:is(.home-page, .shopify-page) .process-step:nth-of-type(3) { --step-accent: var(--periwinkle); }
-body:is(.home-page, .shopify-page) .process-step:nth-of-type(4) { --step-accent: var(--teal); }
-body:is(.home-page, .shopify-page) .process-step:nth-of-type(5) { --step-accent: #ff7051; }
-body:is(.home-page, .shopify-page) .process-number,
-body:is(.home-page, .shopify-page) .process-step.is-passed .process-number {
+body:is(.home-page, .shopify-page, .editorial-service) .process-section { background: var(--yellow); }
+body:is(.home-page, .shopify-page, .editorial-service) .process-liquid-top > path:first-child { fill: #fff; }
+body:is(.home-page, .shopify-page, .editorial-service) .process-liquid-bottom > path:first-child { fill: var(--cream); }
+body:is(.home-page, .shopify-page, .editorial-service) .process-liquid-bottom--mobile > path:first-child { fill: var(--yellow); }
+body:is(.home-page, .shopify-page, .editorial-service) .process-duration { background: var(--periwinkle); color: var(--ink); border-radius: 10px; }
+body:is(.home-page, .shopify-page, .editorial-service) .process-step { --step-accent: var(--pink); }
+body:is(.home-page, .shopify-page, .editorial-service) .process-step:nth-of-type(3) { --step-accent: var(--periwinkle); }
+body:is(.home-page, .shopify-page, .editorial-service) .process-step:nth-of-type(4) { --step-accent: var(--teal); }
+body:is(.home-page, .shopify-page, .editorial-service) .process-step:nth-of-type(5) { --step-accent: #ff7051; }
+body:is(.home-page, .shopify-page, .editorial-service) .process-number,
+body:is(.home-page, .shopify-page, .editorial-service) .process-step.is-passed .process-number {
   background: var(--step-accent) !important;
   color: var(--ink);
   border-color: var(--ink);
@@ -207,36 +207,36 @@ body.home-page .process-time { position: absolute; bottom: calc(100% + 8px); lef
 @media (max-width: 800px) and (max-height: 700px) {
   body.home-page .process-container { padding-top: 45px; gap: 20px; }
 }
-body:is(.home-page, .shopify-page) .process-time,
-body:is(.home-page, .shopify-page) .process-step.is-passed .process-time { background: var(--cream); }
-body:is(.home-page, .shopify-page) .process-time strong { color: var(--ink); }
-body:is(.home-page, .shopify-page) .process-step p { color: var(--ink); }
-body:is(.home-page, .shopify-page) .timeline-line { background: repeating-linear-gradient(to bottom, var(--ink) 0 6px, transparent 6px 14px); }
-body:is(.home-page, .shopify-page) .timeline-line-fill { background: var(--ink); }
-body:is(.home-page, .shopify-page) .timeline-flight circle { fill: var(--ink); }
+body:is(.home-page, .shopify-page, .editorial-service) .process-time,
+body:is(.home-page, .shopify-page, .editorial-service) .process-step.is-passed .process-time { background: var(--cream); }
+body:is(.home-page, .shopify-page, .editorial-service) .process-time strong { color: var(--ink); }
+body:is(.home-page, .shopify-page, .editorial-service) .process-step p { color: var(--ink); }
+body:is(.home-page, .shopify-page, .editorial-service) .timeline-line { background: repeating-linear-gradient(to bottom, var(--ink) 0 6px, transparent 6px 14px); }
+body:is(.home-page, .shopify-page, .editorial-service) .timeline-line-fill { background: var(--ink); }
+body:is(.home-page, .shopify-page, .editorial-service) .timeline-flight circle { fill: var(--ink); }
 
 /* Calm card bodies, with a repeated two-colour rhythm in the icons. */
-body:is(.home-page, .shopify-page) #included { padding-bottom: clamp(150px, 12vw, 190px); }
-body:is(.home-page, .shopify-page) :is(#included, #extra-services) .features { gap: 25px; margin-right: 6px; }
-body:is(.home-page, .shopify-page) :is(#included, #extra-services) .feature {
+body:is(.home-page, .shopify-page, .editorial-service) #included { padding-bottom: clamp(150px, 12vw, 190px); }
+body:is(.home-page, .shopify-page, .editorial-service) :is(#included, #extra-services) .features { gap: 25px; margin-right: 6px; }
+body:is(.home-page, .shopify-page, .editorial-service) :is(#included, #extra-services) .feature {
   background: var(--cream);
   border-radius: 12px;
   box-shadow: 5px 5px 0 var(--ink);
 }
-body:is(.home-page, .shopify-page) :is(#included, #extra-services) .feature .symbol {
+body:is(.home-page, .shopify-page, .editorial-service) :is(#included, #extra-services) .feature .symbol {
   background: var(--periwinkle);
   border-radius: 50%;
   box-shadow: none;
 }
-body:is(.home-page, .shopify-page) #included .feature:nth-child(even) .symbol { background: var(--pink); }
-body:is(.home-page, .shopify-page) :is(#included, #extra-services) .feature p { color: var(--muted); }
+body:is(.home-page, .shopify-page, .editorial-service) #included .feature:nth-child(even) .symbol { background: var(--pink); }
+body:is(.home-page, .shopify-page, .editorial-service) :is(#included, #extra-services) .feature p { color: var(--muted); }
 @media (hover: hover) {
-  body:is(.home-page, .shopify-page) #included .feature:hover { transform: none; box-shadow: 5px 5px 0 var(--ink); }
+  body:is(.home-page, .shopify-page, .editorial-service) #included .feature:hover { transform: none; box-shadow: 5px 5px 0 var(--ink); }
   body.home-page #extra-services .feature:hover { transform: translate(5px, 5px); box-shadow: 0 0 0 var(--ink); }
 }
 
 /* A continuous shelf of illustrated sector cards, with their labels attached. */
-body:is(.home-page, .shopify-page) #included { padding-bottom: clamp(65px, 6vw, 90px); }
+body:is(.home-page, .shopify-page, .editorial-service) #included { padding-bottom: clamp(65px, 6vw, 90px); }
 body.home-page .included-cta { margin-top: 42px; text-align: center; }
 body.home-page .home-section-cta { border-radius: 999px; padding: 18px 28px; font-size: 15px; max-width: 100%; justify-content: center; text-align: center; }
 @media (max-width: 600px) {
@@ -394,7 +394,7 @@ body.home-page #extra-services {
   overflow: visible;
 }
 body.home-page #extra-services .section-head p { color: var(--ink); }
-body:is(.home-page, .shopify-page) .faq-section { background: var(--ink); color: var(--cream); }
+body:is(.home-page, .shopify-page, .editorial-service) .faq-section { background: var(--ink); color: var(--cream); }
 /* A pink rim keeps the ink outline legible where the section turns black. */
 .faq-wave,
 .workspace-wave {
@@ -417,31 +417,31 @@ body:is(.home-page, .shopify-page) .faq-section { background: var(--ink); color:
 .workspace-wave-outline { stroke: var(--ink); stroke-width: 12px; }
 .faq-wave-accent,
 .workspace-wave-accent { stroke: var(--pink); stroke-width: 6px; }
-body:is(.home-page, .shopify-page) .faq-section h2 { color: var(--cream); }
-body:is(.home-page, .shopify-page) .faq details { --faq-accent: var(--periwinkle); background: var(--cream); border-radius: 12px; box-shadow: 5px 5px 0 var(--faq-accent); transition: none; }
-body:is(.home-page, .shopify-page) .faq details:nth-of-type(4n + 2) { --faq-accent: var(--pink); }
-body:is(.home-page, .shopify-page) .faq details:nth-of-type(4n + 3) { --faq-accent: var(--yellow); }
-body:is(.home-page, .shopify-page) .faq details:nth-of-type(4n + 4) { --faq-accent: var(--teal); }
-body:is(.home-page, .shopify-page) .faq details[open] { background: var(--faq-accent); }
-body:is(.home-page, .shopify-page) .faq details p { color: var(--ink); }
+body:is(.home-page, .shopify-page, .editorial-service) .faq-section h2 { color: var(--cream); }
+body:is(.home-page, .shopify-page, .editorial-service) .faq details { --faq-accent: var(--periwinkle); background: var(--cream); border-radius: 12px; box-shadow: 5px 5px 0 var(--faq-accent); transition: none; }
+body:is(.home-page, .shopify-page, .editorial-service) .faq details:nth-of-type(4n + 2) { --faq-accent: var(--pink); }
+body:is(.home-page, .shopify-page, .editorial-service) .faq details:nth-of-type(4n + 3) { --faq-accent: var(--yellow); }
+body:is(.home-page, .shopify-page, .editorial-service) .faq details:nth-of-type(4n + 4) { --faq-accent: var(--teal); }
+body:is(.home-page, .shopify-page, .editorial-service) .faq details[open] { background: var(--faq-accent); }
+body:is(.home-page, .shopify-page, .editorial-service) .faq details p { color: var(--ink); }
 /* The illustration meets the footer; the callout bridges their shared edge. */
-body:is(.home-page, .shopify-page) .site-footer {
+body:is(.home-page, .shopify-page, .editorial-service) .site-footer {
   --footer-overlap: clamp(48px, 5vw, 80px);
   background: #000;
   margin-top: 0;
   z-index: 2;
 }
-body:is(.home-page, .shopify-page) .footer-cta {
+body:is(.home-page, .shopify-page, .editorial-service) .footer-cta {
   top: calc(0px - var(--footer-overlap));
   margin-bottom: calc(32px - var(--footer-overlap));
   background: var(--periwinkle);
   border-radius: 12px;
   box-shadow: 7px 7px 0 var(--pink), 7px 7px 0 2px var(--ink);
 }
-body:is(.home-page, .shopify-page) .footer-cta p { color: var(--ink); }
-body:is(.home-page, .shopify-page) .footer-cta-action { gap: 28px; }
-body:is(.home-page, .shopify-page) .footer-cta-bee { display: none; }
-body:is(.home-page, .shopify-page) .footer-column h3 { color: var(--pink); }
+body:is(.home-page, .shopify-page, .editorial-service) .footer-cta p { color: var(--ink); }
+body:is(.home-page, .shopify-page, .editorial-service) .footer-cta-action { gap: 28px; }
+body:is(.home-page, .shopify-page, .editorial-service) .footer-cta-bee { display: none; }
+body:is(.home-page, .shopify-page, .editorial-service) .footer-column h3 { color: var(--pink); }
 
 @media (max-width: 1000px) and (min-width: 801px) {
   body.home-page #first-impression .intro { gap: 40px; grid-template-columns: 1.2fr 1fr; }
@@ -456,7 +456,7 @@ body:is(.home-page, .shopify-page) .footer-column h3 { color: var(--pink); }
   body.home-page #first-impression h2 { font-size: clamp(35px, 6.8vw, 49px); }
   body.home-page #first-impression .intro p { margin: 0 auto; font-size: 15px; max-width: 450px; }
   .intro-portrait { width: clamp(290px, 63vw, 410px); justify-self: center; box-shadow: 5px 5px 0 var(--ink); }
-  body:is(.home-page, .shopify-page) #included { padding-bottom: 130px; }
+  body:is(.home-page, .shopify-page, .editorial-service) #included { padding-bottom: 130px; }
   .workspace-scene img { height: clamp(300px, 53vw, 410px); object-fit: cover; object-position: 59% center; }
   .workspace-speech--looking { display: none; }
   .workspace-speech--launch { left: 6%; top: calc(3% + 16px); width: clamp(145px, 28vw, 220px); }
@@ -465,11 +465,11 @@ body:is(.home-page, .shopify-page) .footer-column h3 { color: var(--pink); }
   body.home-page #extra-services { padding-top: 205px; padding-bottom: 90px; }
 }
 @media (max-width: 600px) {
-  body:is(.home-page, .shopify-page) .navlinks { gap: 10px; flex-shrink: 0; }
-  body:is(.home-page, .shopify-page) .navlinks .pill,
-  body:is(.home-page, .shopify-page) .nav.is-scrolled .navlinks .pill { padding: 12px 10px; gap: 7px; font-size: 11px; white-space: nowrap; flex-shrink: 0; }
-  body:is(.home-page, .shopify-page) .navlinks .services-menu { position: relative; left: auto; transform: none; }
-  body:is(.home-page, .shopify-page) .services-menu-list { position: fixed; top: 84px; left: 20px; right: 20px; width: auto; transform: none; }
+  body:is(.home-page, .shopify-page, .editorial-service) .navlinks { gap: 10px; flex-shrink: 0; }
+  body:is(.home-page, .shopify-page, .editorial-service) .navlinks .pill,
+  body:is(.home-page, .shopify-page, .editorial-service) .nav.is-scrolled .navlinks .pill { padding: 12px 10px; gap: 7px; font-size: 11px; white-space: nowrap; flex-shrink: 0; }
+  body:is(.home-page, .shopify-page, .editorial-service) .navlinks .services-menu { position: relative; left: auto; transform: none; }
+  body:is(.home-page, .shopify-page, .editorial-service) .services-menu-list { position: fixed; top: 84px; left: 20px; right: 20px; width: auto; transform: none; }
 }
 @media (max-width: 420px) {
   body.home-page #first-impression { padding-top: 210px; padding-bottom: 80px; }
@@ -503,22 +503,22 @@ body.home-page .navlinks > .pill { min-height: 52px; padding: 16px 24px; font-si
 }
 
 @media (prefers-reduced-motion: reduce) {
-  body:is(.home-page, .shopify-page) .nav,
-  body:is(.home-page, .shopify-page) .nav.is-process-hidden { transition: none; }
+  body:is(.home-page, .shopify-page, .editorial-service) .nav,
+  body:is(.home-page, .shopify-page, .editorial-service) .nav.is-process-hidden { transition: none; }
   body.home-page .home-section-cta,
   body.shopify-page .shopify-section-cta,
-  body:is(.home-page, .shopify-page) .hero-actions .hero-cta,
+  body:is(.home-page, .shopify-page, .editorial-service) .hero-actions .hero-cta,
   body.home-page .price-card .pill,
-  body:is(.home-page, .shopify-page) .footer-cta-action .pill,
-  body:is(.home-page, .shopify-page) .navlinks > .pill,
+  body:is(.home-page, .shopify-page, .editorial-service) .footer-cta-action .pill,
+  body:is(.home-page, .shopify-page, .editorial-service) .navlinks > .pill,
   body.home-page .floating-whatsapp,
-  body:is(.home-page, .shopify-page) .hero-cta-icon { transition: none; }
+  body:is(.home-page, .shopify-page, .editorial-service) .hero-cta-icon { transition: none; }
   body.home-page .home-section-cta:is(:hover, :active),
   body.shopify-page .shopify-section-cta:is(:hover, :active),
-  body:is(.home-page, .shopify-page) .hero-actions .hero-cta:is(:hover, :active),
+  body:is(.home-page, .shopify-page, .editorial-service) .hero-actions .hero-cta:is(:hover, :active),
   body.home-page .price-card .pill:is(:hover, :active),
-  body:is(.home-page, .shopify-page) .footer-cta-action .pill:is(:hover, :active),
-  body:is(.home-page, .shopify-page) .navlinks > .pill:is(:hover, :active),
+  body:is(.home-page, .shopify-page, .editorial-service) .footer-cta-action .pill:is(:hover, :active),
+  body:is(.home-page, .shopify-page, .editorial-service) .navlinks > .pill:is(:hover, :active),
   body.home-page .floating-whatsapp:is(:hover, :active),
   body.home-page .hero-cta:hover .hero-cta-icon,
   body.home-page #extra-services .feature:hover { transform: none; }

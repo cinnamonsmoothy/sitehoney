@@ -151,11 +151,20 @@ SERVICE_DETAILS = {
 def bee(class_name):
     return f'<svg class="{class_name}" viewBox="0 0 96 78" aria-hidden="true"><use href="#bee"/></svg>'
 
+def logo_gallery():
+    logos = [('averon', 'Averon'), ('brewbird', 'Brewbird'), ('northline', 'Northline'),
+             ('typeface', 'Typeface'), ('moonlight', 'Moonlight'), ('nori', 'Nori'),
+             ('paperfox', 'Paperfox Stationery'), ('oddball', 'Oddball'),
+             ('terracotta', 'Terracotta abstract mark')]
+    tiles = ''.join(f'<div class="logo-tile"><img src="../assets/hero-logos/web/{file}.jpg" alt="{name} logo" width="600" height="600" decoding="async"></div>' for file, name in logos)
+    return f'<div class="logo-gallery" role="group" aria-label="Logo designs"><div class="logo-collage">{tiles}</div></div>'
+
+
 def mockup(slug):
     if slug == 'google-business-profile':
         return '''<div class="local-profile art-panel"><div class="local-map"><span class="map-road one"></span><span class="map-road two"></span><span class="map-pin"></span></div><div class="local-details"><strong>Bloom &amp; Stem</strong><p>Florist · Your neighbourhood</p><div class="local-actions"><span>Call</span><span>Directions</span><span>Website</span></div></div></div>'''
     if slug == 'logo-brand-design':
-        return '''<div class="brand-paper behind"></div><div class="brand-paper front"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 45C8 42 21 8 43 29C37-5 76 6 60 35C88 7 106 45 69 48C104 60 77 94 59 65C68 101 26 99 40 64C9 86 1 47 38 48Z" fill="#ffd23f" stroke="#201c13" stroke-width="3"/><circle cx="51" cy="49" r="11" fill="#201c13"/></svg><strong>bloom.</strong><span>Made to grow.</span></div><svg class="brand-swarm" viewBox="0 0 520 580" aria-hidden="true"></svg>'''
+        return logo_gallery()
     if slug == 'seo':
         return '''<div class="search-visual art-panel"><div class="search-input"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg><span>Garden design near me</span></div><div class="search-result"><span class="result-address">fieldwork.example</span><strong>Garden design for your space.</strong><p>Thoughtful gardens, designed around you.<br>Explore our services and get in touch.</p></div></div>'''
     if slug == 'work-email-setup':
@@ -221,6 +230,36 @@ def style_shopify(page, contact_url):
     page = page.replace('</main>', localise(WORKSPACE) + '</main>')
     return page
 
+SERVICE_ART = {
+    'google-business-profile': ('29-city-walk', 'Two bee characters walking past neighbourhood shops.'),
+    'logo-brand-design': ('17-colour-swatches', 'A bee designer comparing colour swatches in the studio.'),
+    'seo': ('38-analytics-climb', 'A bee character climbing chart-shaped steps.'),
+    'work-email-setup': ('39-paper-plane-launch', 'A bee character sending a paper plane carrying a web page.'),
+    'ai-chatbots': ('19-sharing-screen', 'Two bee characters working through a question together at a computer.'),
+}
+
+
+def style_service(page, slug):
+    """Apply the reference pages' art direction without expanding the sales copy."""
+    artwork, alt = SERVICE_ART[slug]
+    page = page.replace(f'class="service-page service-{slug}"', f'class="service-page service-{slug} editorial-service"')
+    page = page.replace('<link rel="stylesheet" href="../assets/services.css">', '<link rel="stylesheet" href="../assets/services.css"><link rel="stylesheet" href="../assets/home-editorial.css"><link rel="stylesheet" href="../assets/service-editorial.css">')
+    page = page.replace('content="#ffd23f"', 'content="#ffc901"')
+    # The hero contour is inline; the process contours use the shared palette.
+    page = page.replace('fill="#ffd23f"', 'fill="#ffc901"')
+    if slug == 'work-email-setup':
+        page = page.replace('fill="#fff3c5"', 'fill="#f58acb"')
+    if slug == 'logo-brand-design':
+        page = page.replace('<div class="service-art" role="img" aria-label="Logo &amp; Brand Design example">', '<div class="service-art service-logo-gallery">')
+    art = f'''<figure class="service-portrait"><img src="../assets/illustrations/service-scenes/{artwork}.jpg" width="1000" height="750" alt="{escape(alt, quote=True)}" loading="lazy" decoding="async"></figure>'''
+    page = page.replace('<div class="wrap intro"><div class="reveal">', '<div class="wrap service-editorial-row"><div class="service-editorial-copy reveal">', 1)
+    page = page.replace('</div></div>' + bee('outline-bee') + '</section>', '</div>' + art + '</div></section>', 1)
+    page = page.replace('<section class="section"><div class="wrap faq">', '<section class="section faq-section">' + FAQ_WAVE + '<div class="wrap faq">')
+    # Keep the same closing workspace scene and speech bubbles as the references.
+    page = page.replace('</main>', localise(WORKSPACE) + '</main>')
+    return page
+
+
 def build(s):
     slug = s['slug']
     title, intro, button, intro_title, intro_copy, features_title = COPY[slug]
@@ -270,7 +309,7 @@ def build(s):
 {process}
 <section class="section" id="included"><div class="wrap"><div class="section-head reveal"><h2>{features_title}</h2></div><div class="features">{cards}</div><p class="service-scope">{escape(s['scope'])}</p></div></section>
 <section class="section"><div class="wrap faq"><h2>Frequently Asked Questions</h2>{faq}</div></section></main>{footer}</body></html>'''
-    return style_shopify(page, url) if slug == 'payment-integration' else page
+    return style_shopify(page, url) if slug == 'payment-integration' else style_service(page, slug)
 
 if __name__ == '__main__':
     (ROOT / 'assets' / 'landing-system.css').write_text('/* Generated from index.html by scripts/build-services.py. */\n' + LANDING_CSS, encoding='utf-8')
@@ -283,6 +322,6 @@ if __name__ == '__main__':
     for service in SERVICES:
         folder = ROOT / service['slug']
         folder.mkdir(exist_ok=True)
-        (folder / 'index.html').write_text(build(service), encoding='utf-8')
+        (folder / 'index.html').write_text(build(service) + '\n', encoding='utf-8')
     print(f"Built {len(SERVICES)} service pages using landing-page components.")
 
