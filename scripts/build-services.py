@@ -184,11 +184,10 @@ def mockup(slug):
 def localise(markup):
     markup = markup.replace('src="assets/', 'src="../assets/')
     markup = markup.replace('srcset="assets/', 'srcset="../assets/').replace(', assets/', ', ../assets/')
-    markup = markup.replace('href="#home"', 'href="../index.html"')
-    markup = markup.replace('href="#pricing"', 'href="../index.html#pricing"')
-    markup = markup.replace('href="/terms/"', 'href="../terms/index.html"')
+    markup = markup.replace('href="#home"', 'href="/"')
+    markup = markup.replace('href="#pricing"', 'href="/#pricing"')
     for service in SERVICES:
-        markup = markup.replace(f'href="{service["slug"]}/index.html"', f'href="../{service["slug"]}/index.html"')
+        markup = markup.replace(f'href="{service["slug"]}/index.html"', f'href="/{service["slug"]}/"')
     return markup
 
 def style_shopify(page, contact_url):
@@ -286,7 +285,7 @@ def build(s):
     footer = localise(FOOTER).replace('5 minute phone call.<br>Website live tomorrow.', final_titles[slug]).replace("It's that simple. What are you waiting for?", 'Tell us what you need. We’ll explain the next steps and give you a quote.')
     footer_label = 'Start selling products online today' if slug == 'payment-integration' else 'Let’s have a quick chat'
     footer = re.sub(r'<a class="pill".*?</a>', cta(footer_label), footer, count=1, flags=re.S)
-    related = ''.join(f'<a href="../{other["slug"]}/index.html">{escape(other["name"])}</a>' for other in SERVICES if other['slug'] != slug)
+    related = ''.join(f'<a href="/{other["slug"]}/">{escape(other["name"])}</a>' for other in SERVICES if other['slug'] != slug)
     footer = footer.replace('<h3>Explore</h3>', '<h3>Services</h3>' + related)
     faq = ''.join(f'<details name="sitehoney-faq"><summary>{escape(q)}</summary><p>{escape(a)}</p></details>' for q,a in s['faqs'])
     page_bee = BEE.replace('#ffd23f', '#ffc901') if slug == 'payment-integration' else BEE
@@ -302,7 +301,7 @@ def build(s):
 <link rel="icon" href="../assets/logo/sitehoney-square.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../assets/logo/sitehoney-square.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 {display_font}
-<link rel="stylesheet" href="../assets/landing-system.css"><link rel="stylesheet" href="../assets/services.css"><script src="../assets/services.js" defer></script><script src="../assets/service-process.js" defer></script></head>
+<link rel="stylesheet" href="../assets/landing-system.css"><link rel="stylesheet" href="../assets/services.css"><script src="../assets/clean-urls.js" defer></script><script src="../assets/services.js" defer></script><script src="../assets/service-process.js" defer></script></head>
 <body class="service-page service-{slug}"><a class="skip-link" href="#site-main">Skip to content</a>{page_bee}{localise(HEADER)}
 <header class="hero service-hero" id="home"><div class="wrap hero-inner"><div class="hero-copy"><h1>{''.join(f'<span class="service-title-line">{line}</span>' for line in title.split('<br>'))}</h1><p class="hero-desc">{escape(intro)}</p><div class="hero-actions">{cta(button,'pill hero-cta')}</div></div><div class="service-art" role="img" aria-label="{escape(s['name'])} example">{mockup(slug)}</div></div>{page_drips}</header>
 <main id="site-main"><section class="section intro-section" id="first-impression"><div class="wrap intro"><div class="reveal"><h2>{intro_title}</h2><p>{escape(intro_copy)}</p>{email_comparison}</div></div>{bee('outline-bee')}</section>
