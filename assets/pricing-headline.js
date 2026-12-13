@@ -1,6 +1,6 @@
 // Four left-aligned lines share one font size and match the price card's height.
 (() => {
-  const layout = document.querySelector('.home-page .pricing .price-layout');
+  const layout = document.querySelector('.pricing .price-layout');
   const title = layout?.querySelector('h2');
   const card = layout?.querySelector('.price-card');
   const lines = title ? [...title.children] : [];

@@ -1058,7 +1058,7 @@ footer{background:var(--ink)}
   .process-heading h2{width:100%;max-width:none;font-size:clamp(25px,min(4vw,12cqw,7svh),70px)}
   .process-timeline{
     height:min(62svh,900px);min-height:0;
-    display:grid;grid-template-rows:repeat(4,minmax(max-content,1fr));
+    display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:repeat(4,minmax(max-content,1fr));
     padding:0 0 0 clamp(45px,6vw,105px);
     align-self:center;
   }
@@ -1080,7 +1080,7 @@ footer{background:var(--ink)}
   .process-container{height:100%;padding:90px 0 18px;grid-template-rows:auto minmax(0,1fr);gap:clamp(54px,7.2svh,66px)}
   .process-heading h2{font-size:clamp(28px,min(9vw,5svh),42px)}
   .process-duration{margin-left:auto;margin-right:auto}
-  .process-timeline{height:100%;min-height:0;display:grid;grid-template-rows:repeat(4,minmax(0,1fr));padding:0 0 0 58px}
+  .process-timeline{height:100%;min-height:0;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:repeat(4,minmax(0,1fr));padding:0 0 0 58px}
   .process-step,.process-step:last-child{min-height:0;grid-template-columns:50px minmax(0,1fr);gap:12px}
   .process-number{width:48px;height:48px;font-size:18px}
   .process-step h3{font-size:18px;margin-bottom:4px}
@@ -1255,7 +1255,7 @@ body:not(.service-page) :is(#included,#extra-services) .feature .symbol{backgrou
 @media(max-width:380px){.navlinks .pill span{display:none}.navlinks .pill,.nav.is-scrolled .navlinks .pill{padding:12px}}
 @media(min-width:801px){.navlinks>a.portal-login{display:inline-flex;white-space:nowrap}}
 @media(max-width:800px){.navlinks>a.portal-login,.footer-bottom>.portal-login-footer{display:none}}
-</style><link rel="stylesheet" href="assets/home-editorial.css"><script src="assets/clean-urls.js" defer></script></head><body class="home-page">
+</style><link rel="stylesheet" href="assets/home-editorial.css"><script src="assets/clean-urls.js" defer></script><link rel="stylesheet" href="assets/navigation.css?v=current-page-outline"><script src="assets/navigation.js?v=hover-menus" defer></script><link rel="stylesheet" href="assets/vendor/lenis.css"><script src="assets/vendor/lenis.min.js" defer></script><script src="assets/smooth-scroll.js?v=consistent-wheel" defer></script></head><body class="home-page">
 <svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true" focusable="false">
 <symbol id="bee" viewBox="0 0 96 78">
   <g fill="#fffdf6" stroke="currentColor" stroke-width="2.7">
@@ -1267,7 +1267,7 @@ body:not(.service-page) :is(#included,#extra-services) .feature .symbol{backgrou
   <!-- Balanced stripes, symmetrically spaced around the body's true centre. -->
   <path d="M41.5 35.2 Q40 52.5 41.5 69.6 M55.5 35.2 Q57 52.5 55.5 69.6" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/>
 </symbol></svg>
-<nav class="nav" id="site-nav" aria-label="Primary navigation"><div class="wrap nav-inner"><a class="brand" href="#home" aria-label="SiteHoney home"><img class="brand-logo" src="assets/logo/sitehoney-wordmark.svg" alt="SiteHoney"></a><div class="navlinks"><details class="services-menu"><summary>Services</summary><div class="services-menu-list"><a href="#home">Website Design</a><a href="/google-business-profile/">Google Business Profile</a><a href="/logo-brand-design/">Logo &amp; Brand Design</a><a href="/seo/">SEO</a><a href="/work-email-setup/">Work Email Setup</a><a href="/ai-chatbots/">AI Chatbots</a><a href="/payment-integration/">Shopify Store</a></div></details><a href="https://app.sitehoney.co.uk" class="pill portal-login">Login</a><a class="pill" href="https://wa.me/447544821621?text=Hi%20SiteHoney%2C%20I%27m%20interested%20in%20getting%20a%20website%20built%20for%20my%20business.%20Can%20we%20have%20a%20quick%205-minute%20call%20to%20discuss%20it%3F" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp SiteHoney at 07544 821 621"><svg class="header-phone-icon" viewBox="0 0 24 24" aria-hidden="true" fill="#fff" stroke="none"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2Z"/></svg><span>07544 821 621</span></a></div></div></nav>
+<nav class="nav" id="site-nav" aria-label="Primary navigation"><div class="wrap nav-inner"><a class="brand" href="#home" aria-label="SiteHoney home"><img class="brand-logo" src="assets/logo/sitehoney-wordmark.svg" alt="SiteHoney"></a><div class="navlinks"><div class="nav-menus"><details class="services-menu" name="primary-menu"><summary>Services</summary><div class="services-menu-list"><a href="#home">Website Design</a><a href="/google-business-profile/">Google Business Profile</a><a href="/logo-brand-design/">Logo &amp; Brand Design</a><a href="/seo/">SEO</a><a href="/work-email-setup/">Work Email Setup</a><a href="/ai-chatbots/">AI Chatbots</a><a href="/payment-integration/">Shopify Store</a></div></details><details class="services-menu industries-menu" name="primary-menu"><summary>Sectors</summary><div class="services-menu-list"><a href="/industries/recruitment-agencies/">Recruitment Agencies</a><a href="/industries/trades-construction/">Trades &amp; Construction</a><a href="/industries/beauty-wellness/">Beauty &amp; Wellness</a><a href="/industries/healthcare-care/">Healthcare &amp; Care</a><a href="/industries/property-estate-agents/">Property &amp; Estate Agents</a><a href="/industries/food-hospitality/">Food &amp; Hospitality</a><a href="/industries/accountants-bookkeepers/">Accountants &amp; Bookkeepers</a><a href="/industries/cleaning-companies/">Cleaning Companies</a><a href="/industries/solicitors-law-firms/">Solicitors &amp; Law Firms</a><a href="/industries/security-companies/">Security Companies</a><a href="/industries/transport-logistics/">Transport &amp; Logistics</a><a href="/industries/consultants-professionals/">Consultants &amp; Professionals</a></div></details></div><a href="https://app.sitehoney.co.uk" class="pill portal-login">Login</a><a class="pill" href="https://wa.me/447544821621?text=Hi%20SiteHoney%2C%20I%27m%20interested%20in%20getting%20a%20website%20built%20for%20my%20business.%20Can%20we%20have%20a%20quick%205-minute%20call%20to%20discuss%20it%3F" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp SiteHoney at 07544 821 621"><svg class="header-phone-icon" viewBox="0 0 24 24" aria-hidden="true" fill="#fff" stroke="none"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2Z"/></svg><span>07544 821 621</span></a></div></div></nav>
 <header class="hero" id="home">
   <div class="wrap hero-inner">
     <div class="hero-copy">
@@ -1460,54 +1460,54 @@ body:not(.service-page) :is(#included,#extra-services) .feature .symbol{backgrou
     <div class="sectors-marquee" id="sectors-marquee" role="region" aria-label="Business sectors. Scroll to explore all 12 sectors." tabindex="0">
       <div class="sectors-track">
         <div class="sector-group">
-          <article class="sector-card">
+          <a class="sector-card sector-card-link" href="/industries/trades-construction/">
             <div class="sector-card-art"><img src="assets/illustrations/neobrutalist-people/sectors/02_Trades_and_Construction-800.webp" srcset="assets/illustrations/neobrutalist-people/sectors/02_Trades_and_Construction-480.webp 480w, assets/illustrations/neobrutalist-people/sectors/02_Trades_and_Construction-800.webp 800w" sizes="(max-width: 600px) 205px, (max-width: 1174px) 216px, (max-width: 1467px) 18.4vw, 270px" width="800" height="800" alt="" loading="eager" decoding="async"></div>
-            <div class="sector-card-copy"><h3>Trades &amp; construction</h3><p>Turn local searches into quote requests.</p></div>
-          </article>
-          <article class="sector-card">
+            <div class="sector-card-copy"><h3>Trades &amp; Construction</h3><p>Turn local searches into quote requests.</p></div>
+          </a>
+          <a class="sector-card sector-card-link" href="/industries/beauty-wellness/">
             <div class="sector-card-art"><img src="assets/illustrations/neobrutalist-people/sectors/10_Beauty_and_Wellness-800.webp" srcset="assets/illustrations/neobrutalist-people/sectors/10_Beauty_and_Wellness-480.webp 480w, assets/illustrations/neobrutalist-people/sectors/10_Beauty_and_Wellness-800.webp 800w" sizes="(max-width: 600px) 205px, (max-width: 1174px) 216px, (max-width: 1467px) 18.4vw, 270px" width="800" height="800" alt="" loading="eager" decoding="async"></div>
-            <div class="sector-card-copy"><h3>Beauty &amp; wellness</h3><p>Make a great impression before the first appointment.</p></div>
-          </article>
-          <article class="sector-card">
+            <div class="sector-card-copy"><h3>Beauty &amp; Wellness</h3><p>Make a great impression before the first appointment.</p></div>
+          </a>
+          <a class="sector-card sector-card-link" href="/industries/recruitment-agencies/">
             <div class="sector-card-art"><img src="assets/illustrations/neobrutalist-people/sectors/01_Recruitment_Agencies-800.webp" srcset="assets/illustrations/neobrutalist-people/sectors/01_Recruitment_Agencies-480.webp 480w, assets/illustrations/neobrutalist-people/sectors/01_Recruitment_Agencies-800.webp 800w" sizes="(max-width: 600px) 205px, (max-width: 1174px) 216px, (max-width: 1467px) 18.4vw, 270px" width="800" height="800" alt="" loading="eager" decoding="async"></div>
-            <div class="sector-card-copy"><h3>Recruitment agencies</h3><p>Connect great people with their next opportunity.</p></div>
-          </article>
-          <article class="sector-card">
+            <div class="sector-card-copy"><h3>Recruitment Agencies</h3><p>Connect great people with their next opportunity.</p></div>
+          </a>
+          <a class="sector-card sector-card-link" href="/industries/healthcare-care/">
             <div class="sector-card-art"><img src="assets/illustrations/neobrutalist-people/sectors/04_Healthcare_and_Care_Providers-800.webp" srcset="assets/illustrations/neobrutalist-people/sectors/04_Healthcare_and_Care_Providers-480.webp 480w, assets/illustrations/neobrutalist-people/sectors/04_Healthcare_and_Care_Providers-800.webp 800w" sizes="(max-width: 600px) 205px, (max-width: 1174px) 216px, (max-width: 1467px) 18.4vw, 270px" width="800" height="800" alt="" loading="eager" decoding="async"></div>
-            <div class="sector-card-copy"><h3>Healthcare &amp; care</h3><p>Help people feel confident in choosing your care.</p></div>
-          </article>
-          <article class="sector-card">
+            <div class="sector-card-copy"><h3>Healthcare &amp; Care</h3><p>Help people feel confident in choosing your care.</p></div>
+          </a>
+          <a class="sector-card sector-card-link" href="/industries/property-estate-agents/">
             <div class="sector-card-art"><img src="assets/illustrations/neobrutalist-people/sectors/05_Estate_Agents_and_Property-800.webp" srcset="assets/illustrations/neobrutalist-people/sectors/05_Estate_Agents_and_Property-480.webp 480w, assets/illustrations/neobrutalist-people/sectors/05_Estate_Agents_and_Property-800.webp 800w" sizes="(max-width: 600px) 205px, (max-width: 1174px) 216px, (max-width: 1467px) 18.4vw, 270px" width="800" height="800" alt="" loading="eager" decoding="async"></div>
-            <div class="sector-card-copy"><h3>Property &amp; estate agents</h3><p>Give your properties a place to shine.</p></div>
-          </article>
-          <article class="sector-card">
+            <div class="sector-card-copy"><h3>Property &amp; Estate Agents</h3><p>Give your properties a place to shine.</p></div>
+          </a>
+          <a class="sector-card sector-card-link" href="/industries/food-hospitality/">
             <div class="sector-card-art"><img src="assets/illustrations/neobrutalist-people/sectors/11_Restaurants_and_Hospitality-800.webp" srcset="assets/illustrations/neobrutalist-people/sectors/11_Restaurants_and_Hospitality-480.webp 480w, assets/illustrations/neobrutalist-people/sectors/11_Restaurants_and_Hospitality-800.webp 800w" sizes="(max-width: 600px) 205px, (max-width: 1174px) 216px, (max-width: 1467px) 18.4vw, 270px" width="800" height="800" alt="" loading="eager" decoding="async"></div>
-            <div class="sector-card-copy"><h3>Food &amp; hospitality</h3><p>Give your guests a taste of what’s to come.</p></div>
-          </article>
-          <article class="sector-card">
+            <div class="sector-card-copy"><h3>Food &amp; Hospitality</h3><p>Give your guests a taste of what’s to come.</p></div>
+          </a>
+          <a class="sector-card sector-card-link" href="/industries/accountants-bookkeepers/">
             <div class="sector-card-art"><img src="assets/illustrations/neobrutalist-people/sectors/03_Accountants_and_Bookkeepers-800.webp" srcset="assets/illustrations/neobrutalist-people/sectors/03_Accountants_and_Bookkeepers-480.webp 480w, assets/illustrations/neobrutalist-people/sectors/03_Accountants_and_Bookkeepers-800.webp 800w" sizes="(max-width: 600px) 205px, (max-width: 1174px) 216px, (max-width: 1467px) 18.4vw, 270px" width="800" height="800" alt="" loading="eager" decoding="async"></div>
-            <div class="sector-card-copy"><h3>Accountants &amp; bookkeepers</h3><p>Make your expertise easy to find and trust.</p></div>
-          </article>
-          <article class="sector-card">
+            <div class="sector-card-copy"><h3>Accountants &amp; Bookkeepers</h3><p>Make your expertise easy to find and trust.</p></div>
+          </a>
+          <a class="sector-card sector-card-link" href="/industries/cleaning-companies/">
             <div class="sector-card-art"><img src="assets/illustrations/neobrutalist-people/sectors/06_Cleaning_Companies-800.webp" srcset="assets/illustrations/neobrutalist-people/sectors/06_Cleaning_Companies-480.webp 480w, assets/illustrations/neobrutalist-people/sectors/06_Cleaning_Companies-800.webp 800w" sizes="(max-width: 600px) 205px, (max-width: 1174px) 216px, (max-width: 1467px) 18.4vw, 270px" width="800" height="800" alt="" loading="eager" decoding="async"></div>
-            <div class="sector-card-copy"><h3>Cleaning companies</h3><p>Turn a spotless first impression into new enquiries.</p></div>
-          </article>
-          <article class="sector-card">
+            <div class="sector-card-copy"><h3>Cleaning Companies</h3><p>Turn a spotless first impression into new enquiries.</p></div>
+          </a>
+          <a class="sector-card sector-card-link" href="/industries/solicitors-law-firms/">
             <div class="sector-card-art"><img src="assets/illustrations/neobrutalist-people/sectors/07_Solicitors_and_Law_Firms-800.webp" srcset="assets/illustrations/neobrutalist-people/sectors/07_Solicitors_and_Law_Firms-480.webp 480w, assets/illustrations/neobrutalist-people/sectors/07_Solicitors_and_Law_Firms-800.webp 800w" sizes="(max-width: 600px) 205px, (max-width: 1174px) 216px, (max-width: 1467px) 18.4vw, 270px" width="800" height="800" alt="" loading="eager" decoding="async"></div>
-            <div class="sector-card-copy"><h3>Solicitors &amp; law firms</h3><p>Build confidence from the very first click.</p></div>
-          </article>
-          <article class="sector-card">
+            <div class="sector-card-copy"><h3>Solicitors &amp; Law Firms</h3><p>Build confidence from the very first click.</p></div>
+          </a>
+          <a class="sector-card sector-card-link" href="/industries/security-companies/">
             <div class="sector-card-art"><img src="assets/illustrations/neobrutalist-people/sectors/08_Security_Companies-800.webp" srcset="assets/illustrations/neobrutalist-people/sectors/08_Security_Companies-480.webp 480w, assets/illustrations/neobrutalist-people/sectors/08_Security_Companies-800.webp 800w" sizes="(max-width: 600px) 205px, (max-width: 1174px) 216px, (max-width: 1467px) 18.4vw, 270px" width="800" height="800" alt="" loading="eager" decoding="async"></div>
-            <div class="sector-card-copy"><h3>Security companies</h3><p>Show clients they’re in safe hands.</p></div>
-          </article>
-          <article class="sector-card">
+            <div class="sector-card-copy"><h3>Security Companies</h3><p>Show clients they’re in safe hands.</p></div>
+          </a>
+          <a class="sector-card sector-card-link" href="/industries/transport-logistics/">
             <div class="sector-card-art"><img src="assets/illustrations/neobrutalist-people/sectors/09_Transport_and_Logistics-800.webp" srcset="assets/illustrations/neobrutalist-people/sectors/09_Transport_and_Logistics-480.webp 480w, assets/illustrations/neobrutalist-people/sectors/09_Transport_and_Logistics-800.webp 800w" sizes="(max-width: 600px) 205px, (max-width: 1174px) 216px, (max-width: 1467px) 18.4vw, 270px" width="800" height="800" alt="" loading="eager" decoding="async"></div>
-            <div class="sector-card-copy"><h3>Transport &amp; logistics</h3><p>Keep your services clear and new enquiries moving.</p></div>
-          </article>
-          <article class="sector-card">
+            <div class="sector-card-copy"><h3>Transport &amp; Logistics</h3><p>Keep your services clear and new enquiries moving.</p></div>
+          </a>
+          <a class="sector-card sector-card-link" href="/industries/consultants-professionals/">
             <div class="sector-card-art"><img src="assets/illustrations/neobrutalist-people/sectors/12_Consultants_and_Professional_Services-800.webp" srcset="assets/illustrations/neobrutalist-people/sectors/12_Consultants_and_Professional_Services-480.webp 480w, assets/illustrations/neobrutalist-people/sectors/12_Consultants_and_Professional_Services-800.webp 800w" sizes="(max-width: 600px) 205px, (max-width: 1174px) 216px, (max-width: 1467px) 18.4vw, 270px" width="800" height="800" alt="" loading="eager" decoding="async"></div>
-            <div class="sector-card-copy"><h3>Consultants &amp; professionals</h3><p>Put your expertise in front of the right people.</p></div>
-          </article>
+            <div class="sector-card-copy"><h3>Consultants &amp; Professionals</h3><p>Put your expertise in front of the right people.</p></div>
+          </a>
         </div>
       </div>
     </div>
@@ -1542,7 +1542,7 @@ body:not(.service-page) :is(#included,#extra-services) .feature .symbol{backgrou
       C 1301 55, 1350 51, 1440 54
       V100 H0 Z"/>
   </svg>
-<div class="wrap price-layout"><div class="reveal"><h2><span>Yes</span><span>It's really</span><span>that</span><span>sweet.</span></h2></div><div class="price-card reveal"><div class="price-head"><div class="price">£99</div><span class="price-one-off">one-off</span></div><div class="price-description" style="font-size:13px;color:var(--muted)">Professional website design & build</div><ul><li>Customised, professional design</li><li>Mobile-friendly on every device</li><li>Essential business pages</li><li>Two rounds of revisions</li><li>Domain connection and launch support</li></ul><a class="pill" href="https://wa.me/447544821621?text=Hi%20SiteHoney%2C%20I%27m%20interested%20in%20getting%20a%20website%20built%20for%20my%20business.%20Can%20we%20have%20a%20quick%205-minute%20call%20to%20discuss%20it%3F" target="_blank" rel="noopener noreferrer">Let's build your website</a><p class="hosting-note">Hosting and maintenance: £19/month, billed separately. Cancel anytime.</p></div></div>
+<div class="wrap price-layout"><div class="reveal"><h2><span>Yes</span><span>It's really</span><span>that</span><span>sweet.</span></h2></div><div class="price-card reveal"><div class="price-head"><div class="price">£99</div><span class="price-one-off">one-off</span></div><div class="price-description" style="font-size:13px;color:var(--muted)">Professional website design & build</div><ul><li>Customised, professional design</li><li>Mobile-friendly on every device</li><li>Essential business pages</li><li>Two rounds of revisions</li><li>Domain connection and launch support</li></ul><a class="pill" href="https://wa.me/447544821621?text=Hi%20SiteHoney%2C%20I%27m%20interested%20in%20getting%20a%20website%20built%20for%20my%20business.%20Can%20we%20have%20a%20quick%205-minute%20call%20to%20discuss%20it%3F" target="_blank" rel="noopener noreferrer">Let's build your website</a><p class="hosting-note">Hosting and maintenance: £19/month, billed separately.<br>Cancel anytime.</p></div></div>
   <svg class="pricing-honey-bottom pricing-honey-desktop" viewBox="0 0 1440 230" preserveAspectRatio="none" aria-hidden="true" focusable="false">
     <path fill="#ffd23f" d="M0 0 H1440 V83
       C1434 87 1437 168 1425 174
@@ -1714,25 +1714,6 @@ body:not(.service-page) :is(#included,#extra-services) .feature .symbol{backgrou
 
 <script>
 document.getElementById('year').textContent = new Date().getFullYear();
-/* Pill header at scroll; keep the original open layout right at the top. */
-const siteNav=document.getElementById('site-nav');
-const headerProcessSection=document.getElementById('how');
-const headerProcessSticky=headerProcessSection.querySelector('.process-stick');
-function updateHeaderPill(){
-  siteNav.classList.toggle('is-scrolled',window.scrollY>36);
-  const stickyStyle=getComputedStyle(headerProcessSticky);
-  const bounds=headerProcessSection.getBoundingClientRect();
-  const stickyTop=parseFloat(stickyStyle.top)||0;
-  const pinned=stickyStyle.position==='sticky'&&bounds.top<=stickyTop&&bounds.bottom>stickyTop+headerProcessSticky.getBoundingClientRect().height;
-  siteNav.classList.toggle('is-process-hidden',pinned);
-  siteNav.inert=pinned;
-}
-window.addEventListener('resize',updateHeaderPill,{passive:true});
-window.addEventListener('pageshow',updateHeaderPill);
-if(document.fonts?.ready)document.fonts.ready.then(updateHeaderPill);
-window.addEventListener('scroll',updateHeaderPill,{passive:true});
-updateHeaderPill();
-
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 const lerp=(a,b,t)=>a+(b-a)*t;

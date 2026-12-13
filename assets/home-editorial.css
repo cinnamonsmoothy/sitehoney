@@ -43,7 +43,7 @@ body.home-page .hero .window-address { background: var(--cream); color: #494646;
 body.home-page .hero .window-dots i:nth-child(1) { background: var(--pink); }
 body.home-page .hero .window-dots i:nth-child(2) { background: var(--yellow); }
 body.home-page .hero .window-dots i:nth-child(3) { background: var(--cream); }
-body.home-page .price-card .pill {
+body:is(.home-page, .industry-page) .price-card .pill {
   background: var(--pink);
   color: var(--ink);
   border: 2px solid var(--ink);
@@ -52,7 +52,7 @@ body.home-page .price-card .pill {
 body:is(.home-page, .shopify-page, .editorial-service) .pill:focus-visible { outline: 3px solid var(--ink); outline-offset: 6px; }
 
 /* Hover presses each raised button flush with its ink outline. */
-body.home-page .price-card .pill {
+body:is(.home-page, .industry-page) .price-card .pill {
   border: 2px solid var(--ink);
   box-shadow: 4px 4px 0 var(--ink);
   transition: transform .22s cubic-bezier(.2,.8,.2,1), box-shadow .22s cubic-bezier(.2,.8,.2,1), background-color .18s ease;
@@ -67,11 +67,11 @@ body.home-page .floating-whatsapp {
 }
 body.home-page .floating-whatsapp svg { stroke: none; }
 @media (hover: hover) and (pointer: fine) {
-  body.home-page .price-card .pill:hover { background: var(--pink); }
-  body.home-page .price-card .pill:hover { transform: translate(4px, 4px); box-shadow: 0 0 0 var(--ink); }
+  body:is(.home-page, .industry-page) .price-card .pill:hover { background: var(--pink); }
+  body:is(.home-page, .industry-page) .price-card .pill:hover { transform: translate(4px, 4px); box-shadow: 0 0 0 var(--ink); }
   body.home-page .floating-whatsapp:hover { transform: translate(3px, 3px); box-shadow: 0 0 0 var(--ink); background: var(--teal); }
 }
-body.home-page .price-card .pill:active { transform: translate(4px, 4px); box-shadow: 0 0 0 var(--ink); transition-duration: .08s; }
+body:is(.home-page, .industry-page) .price-card .pill:active { transform: translate(4px, 4px); box-shadow: 0 0 0 var(--ink); transition-duration: .08s; }
 body.home-page .floating-whatsapp:active { transform: translate(3px, 3px); box-shadow: 0 0 0 var(--ink); transition-duration: .08s; }
 
 /* Black CTAs lift to reveal an outlined pink shadow. */
@@ -332,60 +332,60 @@ body.home-page #sectors .sector-card p { margin: 0; font-size: 12px; line-height
 .workspace-speech--looking { left: 15%; top: calc(.5% + 24px); width: 14%; transform: rotate(-2deg); }
 .workspace-speech--launch { left: 51%; top: calc(2% + 24px); width: 14%; transform: rotate(1deg); }
 
-body.home-page .price-card { background: var(--cream); border-radius: 12px; transform: none; }
+body:is(.home-page, .industry-page) .price-card { background: var(--cream); border-radius: 12px; transform: none; }
 /* Keep the pricing statement and offer balanced in a compact section. */
-body.home-page .pricing .price-layout {
+body:is(.home-page, .industry-page) .pricing .price-layout {
   width: min(1240px, calc(100% - 72px));
   grid-template-columns: minmax(0, 1fr) minmax(0, 470px);
   gap: clamp(34px, 4.2vw, 68px);
   align-items: center;
 }
-body.home-page .pricing .price-layout h2 {
+body:is(.home-page, .industry-page) .pricing .price-layout h2 {
   font-size: clamp(90px, 9vw, 128px);
   line-height: 1;
   text-align: left;
   margin: 0;
 }
-body.home-page .pricing .price-layout h2 span { display: block; font-size: inherit; }
+body:is(.home-page, .industry-page) .pricing .price-layout h2 span { display: block; font-size: inherit; }
 @media (min-width: 1351px) {
-  body.home-page .pricing .price-layout h2 span { white-space: nowrap; letter-spacing: -.065em; }
+  body:is(.home-page, .industry-page) .pricing .price-layout h2 span { white-space: nowrap; letter-spacing: -.065em; }
 }
-body.home-page .pricing .price-card { width: 100%; max-width: 470px; padding: clamp(26px, 2.9vw, 46px); justify-self: end; }
-body.home-page .price-head { gap: clamp(15px, 1.7vw, 26px); margin-bottom: 16px; }
-body.home-page .price-head .price { font-size: clamp(84px, 7.1vw, 120px); }
-body.home-page .price-card .price-description { font-size: 15px !important; line-height: 1.6; }
-body.home-page .price-card ul { margin: 22px 0 24px; }
-body.home-page .price-card li { font-size: 15px; line-height: 1.6; padding: 8px 0; }
-body.home-page .price-card .pill { font-size: 15px; padding: 17px 19px; }
+body:is(.home-page, .industry-page) .pricing .price-card { width: 100%; max-width: 470px; padding: clamp(26px, 2.9vw, 46px); justify-self: end; }
+body:is(.home-page, .industry-page) .price-head { gap: clamp(15px, 1.7vw, 26px); margin-bottom: 16px; }
+body:is(.home-page, .industry-page) .price-head .price { font-size: clamp(84px, 7.1vw, 120px); }
+body:is(.home-page, .industry-page) .price-card .price-description { font-size: 15px !important; line-height: 1.6; }
+body:is(.home-page, .industry-page) .price-card ul { margin: 22px 0 24px; }
+body:is(.home-page, .industry-page) .price-card li { font-size: 15px; line-height: 1.6; padding: 8px 0; }
+body:is(.home-page, .industry-page) .price-card .pill { font-size: 15px; padding: 17px 19px; }
 @media (max-width: 1350px) {
-  body.home-page .pricing .price-layout { width: min(610px, calc(100% - 64px)); grid-template-columns: minmax(0, 1fr); gap: 40px; }
-  body.home-page .pricing .price-layout h2 { font-size: clamp(64px, 10vw, 102px); }
-  body.home-page .pricing .price-card { justify-self: center; }
+  body:is(.home-page, .industry-page) .pricing .price-layout { width: min(610px, calc(100% - 64px)); grid-template-columns: minmax(0, 1fr); gap: 40px; }
+  body:is(.home-page, .industry-page) .pricing .price-layout h2 { font-size: clamp(64px, 10vw, 102px); }
+  body:is(.home-page, .industry-page) .pricing .price-card { justify-self: center; }
 }
 @media (max-width: 600px) {
-  body.home-page .pricing .price-layout { width: calc(100% - 40px); gap: 32px; }
-  body.home-page .pricing .price-layout h2 { font-size: clamp(48px, 14.2vw, 76px); }
-  body.home-page .pricing .price-card { padding: 23px 20px; }
-  body.home-page .price-head .price { font-size: clamp(76px, 19vw, 96px); }
-  body.home-page .price-card li { font-size: 13px; padding: 8px 0; }
-  body.home-page .price-card .price-description { font-size: 13px !important; }
-  body.home-page .price-card .pill { font-size: 14px; padding: 15px 12px; }
+  body:is(.home-page, .industry-page) .pricing .price-layout { width: calc(100% - 40px); gap: 32px; }
+  body:is(.home-page, .industry-page) .pricing .price-layout h2 { font-size: clamp(48px, 14.2vw, 76px); }
+  body:is(.home-page, .industry-page) .pricing .price-card { padding: 23px 20px; }
+  body:is(.home-page, .industry-page) .price-head .price { font-size: clamp(76px, 19vw, 96px); }
+  body:is(.home-page, .industry-page) .price-card li { font-size: 13px; padding: 8px 0; }
+  body:is(.home-page, .industry-page) .price-card .price-description { font-size: 13px !important; }
+  body:is(.home-page, .industry-page) .price-card .pill { font-size: 14px; padding: 15px 12px; }
 }
-body.home-page .price-one-off { background: var(--periwinkle); box-shadow: 3px 3px 0 var(--ink); }
-body.home-page .price-card .hosting-note { color: var(--muted); font-size: 11px; line-height: 1.6; white-space: normal; }
+body:is(.home-page, .industry-page) .price-one-off { background: var(--periwinkle); box-shadow: 3px 3px 0 var(--ink); }
+body:is(.home-page, .industry-page) .price-card .hosting-note { color: var(--muted); font-size: 11px; line-height: 1.6; white-space: normal; }
 /* The pricing drips fall into the white services section. */
-body.home-page .pricing { margin-bottom: 0; z-index: 1; padding-top: 110px; padding-bottom: 122px; }
-body.home-page .pricing-honey-top { top: -66px; height: 72px; }
-body.home-page .pricing-honey-bottom { bottom: -132px; height: 170px; }
+body:is(.home-page, .industry-page) .pricing { margin-bottom: 0; z-index: 1; padding-top: 110px; padding-bottom: 122px; }
+body:is(.home-page, .industry-page) .pricing-honey-top { top: -66px; height: 72px; }
+body:is(.home-page, .industry-page) .pricing-honey-bottom { bottom: -132px; height: 170px; }
 @media (max-width: 800px) {
-  body.home-page .pricing { padding-top: 84px; padding-bottom: 98px; }
-  body.home-page .pricing-honey-top { top: -47px; height: 53px; }
-  body.home-page .pricing-honey-mobile { bottom: -109px; height: 145px; }
+  body:is(.home-page, .industry-page) .pricing { padding-top: 84px; padding-bottom: 98px; }
+  body:is(.home-page, .industry-page) .pricing-honey-top { top: -47px; height: 53px; }
+  body:is(.home-page, .industry-page) .pricing-honey-mobile { bottom: -109px; height: 145px; }
 }
 @media (max-width: 420px) {
-  body.home-page .pricing { padding-top: 72px; padding-bottom: 90px; }
-  body.home-page .pricing-honey-top { top: -40px; height: 46px; }
-  body.home-page .pricing-honey-mobile { bottom: -99px; height: 128px; }
+  body:is(.home-page, .industry-page) .pricing { padding-top: 72px; padding-bottom: 90px; }
+  body:is(.home-page, .industry-page) .pricing-honey-top { top: -40px; height: 46px; }
+  body:is(.home-page, .industry-page) .pricing-honey-mobile { bottom: -99px; height: 128px; }
 }
 body.home-page #extra-services {
   background: #fff;
@@ -481,6 +481,7 @@ body:is(.home-page, .shopify-page, .editorial-service) .footer-column h3 { color
   body.home-page #extra-services { padding-top: 185px; }
 }
 /* Generous, unmistakable tap targets for the homepage's primary actions. */
+body.industry-page .pricing .price-card .pill,
 body.home-page :is(.hero-actions .hero-cta, .home-section-cta, .price-card .pill, .footer-cta-action .pill) {
   min-height: 72px;
   padding: 22px 32px;
@@ -493,7 +494,8 @@ body.home-page :is(.hero-actions .hero-cta, .home-section-cta, .price-card .pill
 }
 body.home-page .navlinks > .pill { min-height: 52px; padding: 16px 24px; font-size: 15px; }
 @media (max-width: 800px) {
-  body.home-page :is(.hero-actions .hero-cta, .home-section-cta, .price-card .pill, .footer-cta-action .pill) {
+  body.industry-page .pricing .price-card .pill,
+body.home-page :is(.hero-actions .hero-cta, .home-section-cta, .price-card .pill, .footer-cta-action .pill) {
     min-height: 68px;
     padding: 18px 20px;
     font-size: 17px;
@@ -508,7 +510,7 @@ body.home-page .navlinks > .pill { min-height: 52px; padding: 16px 24px; font-si
   body.home-page .home-section-cta,
   body.shopify-page .shopify-section-cta,
   body:is(.home-page, .shopify-page, .editorial-service) .hero-actions .hero-cta,
-  body.home-page .price-card .pill,
+  body:is(.home-page, .industry-page) .price-card .pill,
   body:is(.home-page, .shopify-page, .editorial-service) .footer-cta-action .pill,
   body:is(.home-page, .shopify-page, .editorial-service) .navlinks > .pill,
   body.home-page .floating-whatsapp,
@@ -516,7 +518,7 @@ body.home-page .navlinks > .pill { min-height: 52px; padding: 16px 24px; font-si
   body.home-page .home-section-cta:is(:hover, :active),
   body.shopify-page .shopify-section-cta:is(:hover, :active),
   body:is(.home-page, .shopify-page, .editorial-service) .hero-actions .hero-cta:is(:hover, :active),
-  body.home-page .price-card .pill:is(:hover, :active),
+  body:is(.home-page, .industry-page) .price-card .pill:is(:hover, :active),
   body:is(.home-page, .shopify-page, .editorial-service) .footer-cta-action .pill:is(:hover, :active),
   body:is(.home-page, .shopify-page, .editorial-service) .navlinks > .pill:is(:hover, :active),
   body.home-page .floating-whatsapp:is(:hover, :active),
