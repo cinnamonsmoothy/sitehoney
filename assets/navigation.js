@@ -1,7 +1,7 @@
 // Every page using shared navigation also receives the global footer.
 if (!document.querySelector('script[src*="/assets/footer.js"]')) {
   const footerScript = document.createElement('script');
-  footerScript.src = '/assets/footer.js?v=mobile-polish';
+  footerScript.src = '/assets/footer.js?v=cta-pricing-final';
   document.body.append(footerScript);
 }
 

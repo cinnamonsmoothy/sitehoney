@@ -120,7 +120,7 @@
   if (!document.querySelector('link[href*="/assets/footer.css"]')) {
     const stylesheet = document.createElement('link');
     stylesheet.rel = 'stylesheet';
-    stylesheet.href = '/assets/footer.css?v=mobile-polish';
+    stylesheet.href = '/assets/footer.css?v=cta-pricing-final';
     document.head.append(stylesheet);
   }
 })();
