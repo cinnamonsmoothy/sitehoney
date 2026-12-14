@@ -334,3 +334,11 @@ body.industry-page .process-liquid-top > path:first-child { fill: var(--cream); 
   .industry-page .price-head .price-from { justify-self: center; text-align: center; }
   .industry-page .price-head .price { text-align: center; }
 }
+
+/* The mobile process-to-HoneyPress transition uses the shared black contour. */
+.industry-blog-wave { display: none; }
+@media (max-width: 800px) {
+  .industry-page .industry-blog-wave { display: block; }
+  .industry-page .industry-blog-section { --industry-wave-from: var(--yellow); padding-top: 110px; }
+  .industry-page .process-liquid-bottom { display: none; }
+}

@@ -46,8 +46,8 @@
     '/payment-integration/': 'Let’s build<br>your Shopify store.'
   };
   const ctaCopy = sector ? {
-    title: 'Your next chapter.<br>A sweeter website.',
-    description: `Tell us about your ${sector[0] === 'recruitment-agencies' ? 'agency' : 'business'}. We’ll take care of the website.`,
+    title: `5 minute phone call.<br>${escape(sector[2][0].toUpperCase() + sector[2].slice(1))} website live tomorrow.`,
+    description: "It's that simple. What are you waiting for?",
     button: `Let’s talk about your ${sector[0] === 'recruitment-agencies' ? 'agency' : 'business'}`
   } : service ? {
     title: serviceCtas[path],
@@ -120,7 +120,7 @@
   if (!document.querySelector('link[href*="/assets/footer.css"]')) {
     const stylesheet = document.createElement('link');
     stylesheet.rel = 'stylesheet';
-    stylesheet.href = '/assets/footer.css?v=cta-pricing-final';
+    stylesheet.href = '/assets/footer.css?v=sector-cta-divider';
     document.head.append(stylesheet);
   }
 })();

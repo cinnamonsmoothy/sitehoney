@@ -160,6 +160,7 @@ def build(industry):
     curve = re.search(r'<path[^>]*d="([^"]+)"', top_edge).group(1)
     outline = 'M1440 48 ' + curve.split('V48 ', 1)[1].removesuffix(' Z')
     section_wave = f'<svg class="industry-section-wave" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="industry-wave-fill" d="{curve}"/><path class="industry-wave-outline" d="{outline}"/></svg>'
+    blog_wave = section_wave.replace('class="industry-section-wave"', 'class="industry-section-wave industry-blog-wave"')
     projects = industry['projects']
     project_views = [dict(project, **view) for project in projects for view in project.get('views', [{}])]
     displayed_projects = [project_views[index % len(project_views)] for index in range(max(3, len(project_views)))]
@@ -190,13 +191,13 @@ def build(industry):
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/landing-system.css">
   <link rel="stylesheet" href="/assets/services.css">
-  <link rel="stylesheet" href="/assets/home-editorial.css?v=cta-pricing-final">
+  <link rel="stylesheet" href="/assets/home-editorial.css?v=sector-cta-divider">
   <link rel="stylesheet" href="/assets/service-editorial.css">
-  <link rel="stylesheet" href="/assets/footer.css?v=cta-pricing-final">
-  <link rel="stylesheet" href="/assets/navigation.css?v=cta-pricing-final">
-  <link rel="stylesheet" href="/assets/industries.css?v=cta-pricing-final">
+  <link rel="stylesheet" href="/assets/footer.css?v=sector-cta-divider">
+  <link rel="stylesheet" href="/assets/navigation.css?v=sector-cta-divider">
+  <link rel="stylesheet" href="/assets/industries.css?v=sector-cta-divider">
   <script src="/assets/clean-urls.js" defer></script>
-  <script src="/assets/navigation.js?v=cta-pricing-final" defer></script><link rel="stylesheet" href="/assets/vendor/lenis.css"><script src="/assets/vendor/lenis.min.js" defer></script><script src="/assets/smooth-scroll.js?v=gentler-glide" defer></script>
+  <script src="/assets/navigation.js?v=sector-cta-divider" defer></script><link rel="stylesheet" href="/assets/vendor/lenis.css"><script src="/assets/vendor/lenis.min.js" defer></script><script src="/assets/smooth-scroll.js?v=gentler-glide" defer></script>
   <script src="/assets/services.js" defer></script>
   <script src="/assets/service-process.js" defer></script>
   <script src="/assets/pricing-headline.js?v=shared-pricing" defer></script>
@@ -273,6 +274,7 @@ def build(industry):
   </section>
   {process}
   <section class="section industry-blog-section" aria-labelledby="blog-heading">
+    {blog_wave}
     <div class="wrap industry-tool-row industry-tool-row--blog">
       <div class="industry-tool-copy"><h2 id="blog-heading">Write a blog.<br><span class="industry-blog-title-line">Share your expertise.</span></h2><p>You know what hiring managers and candidates want to understand. Give that knowledge a home on your website.</p><p>Meet HoneyPress, your space to write and publish articles on your website. Share interview advice, explain a sector you recruit in or introduce a new member of the team.</p></div>
       <figure class="industry-demo-figure industry-blog-figure" aria-label="HoneyPress article editor demonstrating an article being written.">
