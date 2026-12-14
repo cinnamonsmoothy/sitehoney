@@ -132,3 +132,16 @@
   .floating-whatsapp { transition: none; }
   .floating-whatsapp:is(:hover, :active) { transform: none; }
 }
+
+/* Footer links stay clean, including the CTA phone number and legal links. */
+.site-footer a,
+.site-footer a:hover,
+.site-footer a:focus-visible { text-decoration: none; }
+.site-footer .footer-cta-action .footer-direct-call {
+  transition: color .18s ease;
+}
+.site-footer .footer-cta-action .footer-direct-call:hover,
+.site-footer .footer-cta-action .footer-direct-call:focus-visible {
+  color: var(--pink, #f58acb);
+  text-decoration: none;
+}
