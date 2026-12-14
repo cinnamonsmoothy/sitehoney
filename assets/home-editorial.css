@@ -525,3 +525,7 @@ body.home-page :is(.hero-actions .hero-cta, .home-section-cta, .price-card .pill
   body.home-page .hero-cta:hover .hero-cta-icon,
   body.home-page #extra-services .feature:hover { transform: none; }
 }
+
+/* Match the homepage timing badges to the floating menu cream. */
+body.home-page .process-time,
+body.home-page .process-step.is-passed .process-time { background: rgba(255, 253, 246, .96); }
