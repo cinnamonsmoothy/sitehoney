@@ -29,7 +29,7 @@
   overflow: hidden;
   background: var(--cream);
 }
-.industry-portrait img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.industry-portrait img { display: block; width: 100%; height: 100%; object-fit: cover; font-size: 0; color: transparent; }
 .industry-art-note {
   position: absolute;
   right: -12px;

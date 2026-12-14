@@ -183,6 +183,7 @@ def build(industry):
   <title>Recruitment Agency Website Design | SiteHoney</title>
   <meta name="description" content="{escape(industry['description'], quote=True)}">
   <link rel="canonical" href="https://sitehoney.co.uk/industries/{industry['slug']}/">
+  <link rel="preload" as="image" href="/assets/illustrations/neobrutalist-people/sectors/{industry['artwork']}-800.webp" fetchpriority="high">
   <link rel="icon" href="/assets/logo/sitehoney-square.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/logo/sitehoney-square.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -193,7 +194,7 @@ def build(industry):
   <link rel="stylesheet" href="/assets/home-editorial.css?v=shared-pricing-section">
   <link rel="stylesheet" href="/assets/service-editorial.css">
   <link rel="stylesheet" href="/assets/navigation.css?v=menu-item-spacing">
-  <link rel="stylesheet" href="/assets/industries.css?v=all-sector-larger-headings">
+  <link rel="stylesheet" href="/assets/industries.css?v=hero-image-loading">
   <script src="/assets/clean-urls.js" defer></script>
   <script src="/assets/navigation.js?v=hover-menus" defer></script><link rel="stylesheet" href="/assets/vendor/lenis.css"><script src="/assets/vendor/lenis.min.js" defer></script><script src="/assets/smooth-scroll.js?v=consistent-wheel" defer></script>
   <script src="/assets/services.js" defer></script>
@@ -212,7 +213,7 @@ def build(industry):
       <div class="hero-actions">{cta(industry['cta'], 'pill hero-cta')}</div>
     </div>
     <div class="service-art industry-hero-art">
-      <figure class="industry-portrait"><img src="/assets/illustrations/neobrutalist-people/sectors/{industry['artwork']}-800.webp" width="800" height="800" alt="{escape(industry['artwork_alt'], quote=True)}" fetchpriority="high" decoding="async"></figure>
+      <figure class="industry-portrait"><img src="/assets/illustrations/neobrutalist-people/sectors/{industry['artwork']}-800.webp" width="800" height="800" alt="{escape(industry['artwork_alt'], quote=True)}" fetchpriority="high" loading="eager" decoding="sync"></figure>
       <span class="industry-art-note" aria-hidden="true">Good people.<br>Great connections.</span>
     </div>
   </div>
