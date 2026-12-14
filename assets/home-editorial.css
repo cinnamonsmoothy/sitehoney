@@ -513,3 +513,21 @@ body.home-page #extra-services .service-card-link { text-decoration: none; }
   body:is(.home-page, .shopify-page, .editorial-service) .shopify-editorial-copy > p,
   body:is(.home-page, .shopify-page, .editorial-service) .industry-tool-copy > p { text-align: center; margin-inline: auto; }
 }
+
+/* Keep the pink outlined FAQ divider consistent across every page. */
+.faq-wave-accent { stroke: #f58acb; }
+@media (max-width: 800px) {
+  body:is(.home-page, .shopify-page, .editorial-service) .pricing .price-layout h2 {
+    display: grid;
+    grid-template-columns: max-content max-content;
+    justify-content: center;
+    column-gap: .16em;
+    font-size: clamp(58px, 17vw, 118px);
+    font-weight: 800;
+    line-height: 1.02;
+    letter-spacing: -.065em;
+    text-align: center;
+  }
+  body:is(.home-page, .shopify-page, .editorial-service) .pricing .price-layout h2 span { white-space: nowrap; }
+  body:is(.home-page, .shopify-page, .editorial-service) .pricing .price-layout h2 span:nth-child(-n + 2) { grid-column: 1 / -1; }
+}

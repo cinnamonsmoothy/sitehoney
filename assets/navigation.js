@@ -1,7 +1,7 @@
 // Every page using shared navigation also receives the global footer.
 if (!document.querySelector('script[src*="/assets/footer.js"]')) {
   const footerScript = document.createElement('script');
-  footerScript.src = '/assets/footer.js?v=mobile-refinements';
+  footerScript.src = '/assets/footer.js?v=mobile-polish';
   document.body.append(footerScript);
 }
 
@@ -125,11 +125,6 @@ if (!document.querySelector('script[src*="/assets/footer.js"]')) {
     group.append(summary, links);
     content.append(group);
   });
-  const login = document.createElement('a');
-  login.className = 'mobile-menu-login';
-  login.href = 'https://app.sitehoney.co.uk';
-  login.textContent = 'Client login';
-  content.append(login);
   dialog.append(header, content);
   document.body.append(dialog);
   let previousOverflow;

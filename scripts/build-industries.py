@@ -190,13 +190,13 @@ def build(industry):
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/landing-system.css">
   <link rel="stylesheet" href="/assets/services.css">
-  <link rel="stylesheet" href="/assets/home-editorial.css?v=mobile-refinements">
+  <link rel="stylesheet" href="/assets/home-editorial.css?v=mobile-polish">
   <link rel="stylesheet" href="/assets/service-editorial.css">
-  <link rel="stylesheet" href="/assets/footer.css?v=mobile-refinements">
-  <link rel="stylesheet" href="/assets/navigation.css?v=mobile-refinements">
-  <link rel="stylesheet" href="/assets/industries.css?v=mobile-refinements">
+  <link rel="stylesheet" href="/assets/footer.css?v=mobile-polish">
+  <link rel="stylesheet" href="/assets/navigation.css?v=mobile-polish">
+  <link rel="stylesheet" href="/assets/industries.css?v=mobile-polish">
   <script src="/assets/clean-urls.js" defer></script>
-  <script src="/assets/navigation.js?v=mobile-refinements" defer></script><link rel="stylesheet" href="/assets/vendor/lenis.css"><script src="/assets/vendor/lenis.min.js" defer></script><script src="/assets/smooth-scroll.js?v=gentler-glide" defer></script>
+  <script src="/assets/navigation.js?v=mobile-polish" defer></script><link rel="stylesheet" href="/assets/vendor/lenis.css"><script src="/assets/vendor/lenis.min.js" defer></script><script src="/assets/smooth-scroll.js?v=gentler-glide" defer></script>
   <script src="/assets/services.js" defer></script>
   <script src="/assets/service-process.js" defer></script>
   <script src="/assets/pricing-headline.js?v=shared-pricing" defer></script>
@@ -301,7 +301,7 @@ Describe the work they’ll do, the skills that matter and what makes the opport
   <section class="section industry-related" aria-labelledby="related-heading">
     {section_wave}<div class="wrap"><div class="section-head"><h2 id="related-heading">A little more help<br>for your agency.</h2><p>Optional services you can discuss alongside your website.</p></div><div class="industry-related-grid"><a href="/logo-brand-design/"><h3>Logo &amp; brand design</h3><p>A logo, colours and fonts that work together across your website and business.</p></a><a href="/seo/"><h3>SEO</h3><p>Search-focused content and on-page improvements for your agency’s website.</p></a><a href="/work-email-setup/"><h3>Work email setup</h3><p>Professional email addresses using your agency’s own domain, with setup support.</p></a></div></div></section>
   <section class="section faq-section" aria-labelledby="faq-heading">
-    {section_wave}
+    {shared(SHARED['FAQ_WAVE'])}
     <div class="wrap faq"><h2 id="faq-heading">A few things<br>you might be wondering.</h2>{faqs}</div>
   </section>
   {shared(SHARED['WORKSPACE'])}

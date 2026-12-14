@@ -35,6 +35,30 @@
       ? `Hi SiteHoney, I'm interested in ${service[1]}. Can we have a quick chat?`
       : homepageMessage;
   const whatsapp = 'https://wa.me/447544821621?text=' + encodeURIComponent(message);
+
+  // Page-specific CTA copy lives here alongside the shared footer implementation.
+  const serviceCtas = {
+    '/google-business-profile/': 'Let’s set up your<br>Google Business Profile.',
+    '/logo-brand-design/': 'Let’s design<br>your logo and brand.',
+    '/seo/': 'Let’s improve<br>your website’s SEO.',
+    '/work-email-setup/': 'Let’s set up<br>your work email.',
+    '/ai-chatbots/': 'Let’s build<br>your AI chatbot.',
+    '/payment-integration/': 'Let’s build<br>your Shopify store.'
+  };
+  const ctaCopy = sector ? {
+    title: 'Your next chapter.<br>A sweeter website.',
+    description: `Tell us about your ${sector[0] === 'recruitment-agencies' ? 'agency' : 'business'}. We’ll take care of the website.`,
+    button: `Let’s talk about your ${sector[0] === 'recruitment-agencies' ? 'agency' : 'business'}`
+  } : service ? {
+    title: serviceCtas[path],
+    description: 'Tell us what you need. We’ll explain the next steps and give you a quote.',
+    button: path === '/payment-integration/' ? 'Start selling products online today' : 'Let’s have a quick chat'
+  } : {
+    title: '5 minute phone call.<br>Website live tomorrow.',
+    description: "It's that simple. What are you waiting for?",
+    button: 'Get online in 24 hours'
+  };
+
   const links = entries => entries.map(([href, label]) => `<a href="${href}"${href === path ? ' aria-current="page"' : ''}>${escape(label)}</a>`).join('');
 
   class SiteFooter extends HTMLElement {
@@ -44,11 +68,11 @@
         <div class="footer-wrap">
           <div class="footer-cta">
             <div class="footer-cta-content">
-              <h2>Your next chapter.<br>A sweeter website.</h2>
-              <p>Tell us about your business. We’ll take care of the website.</p>
+              <h2>${ctaCopy.title}</h2>
+              <p>${escape(ctaCopy.description)}</p>
             </div>
             <div class="footer-cta-action">
-              <a class="pill" href="${whatsapp}" target="_blank" rel="noopener noreferrer">Let’s talk about ${sector ? 'your website' : 'your business'}</a>
+              <a class="pill" href="${whatsapp}" target="_blank" rel="noopener noreferrer">${escape(ctaCopy.button)}</a>
               <a class="footer-direct-call" href="tel:+447544821621" aria-label="Call SiteHoney on 07544 821 621">07544 821 621</a>
             </div>
           </div>
@@ -96,7 +120,7 @@
   if (!document.querySelector('link[href*="/assets/footer.css"]')) {
     const stylesheet = document.createElement('link');
     stylesheet.rel = 'stylesheet';
-    stylesheet.href = '/assets/footer.css?v=mobile-refinements';
+    stylesheet.href = '/assets/footer.css?v=mobile-polish';
     document.head.append(stylesheet);
   }
 })();

@@ -197,3 +197,7 @@
   .mobile-menu-header .brand:focus { outline: none; }
   .mobile-menu-header .brand:focus-visible, .mobile-menu-close:focus-visible { outline: 3px solid #f58acb; outline-offset: 3px; }
 }
+
+@media (max-width: 800px) {
+  .mobile-menu-close, .mobile-menu-close:focus, .mobile-menu-close:focus-visible { outline: none; box-shadow: none; }
+}
