@@ -543,3 +543,23 @@ body.home-page #extra-services .service-card-link { text-decoration: none; }
 @media (max-width: 420px) {
   body:is(.home-page, .shopify-page, .editorial-service) .pricing { padding-top: 49px; }
 }
+
+/* Give section CTAs the same space before and after, including the next wave. */
+body:is(.home-page, .industry-page) #included { --section-cta-gap: 64px; padding-bottom: var(--section-cta-gap); }
+body:is(.home-page, .industry-page) #included .included-cta { display: flex; justify-content: center; margin: var(--section-cta-gap) 0 0; }
+body.industry-page #included { padding-bottom: calc(var(--section-cta-gap) - 44px); }
+@media (max-width: 800px) {
+  body:is(.home-page, .industry-page) #included { --section-cta-gap: 48px; }
+  body.industry-page #included { padding-bottom: calc(var(--section-cta-gap) - 30px); }
+}
+
+/* White feature section flows into the cream sectors section through a black wave. */
+body.home-page #included { background: #fff; padding-bottom: calc(var(--section-cta-gap) - 44px); }
+body.home-page .process-liquid-bottom:not(.process-liquid-bottom--mobile) > path:first-child { fill: #fff; }
+.home-sector-wave { position: absolute; top: -1px; left: 0; display: block; width: 100%; height: 94px; pointer-events: none; }
+.home-sector-wave-fill { fill: #fff; }
+.home-sector-wave-outline { fill: none; stroke: #000; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+@media (max-width: 800px) {
+  .home-sector-wave { height: 65px; }
+  body.home-page #included { padding-bottom: calc(var(--section-cta-gap) - 30px); }
+}

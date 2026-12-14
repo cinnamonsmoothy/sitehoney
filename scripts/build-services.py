@@ -193,7 +193,7 @@ def localise(markup):
 def style_shopify(page, contact_url):
     """Keep the Shopify hero and reuse the homepage's editorial components."""
     page = page.replace('class="service-page service-payment-integration"', 'class="service-page service-payment-integration shopify-page"')
-    page = page.replace('<link rel="stylesheet" href="../assets/services.css">', '<link rel="stylesheet" href="../assets/services.css"><link rel="stylesheet" href="../assets/home-editorial.css?v=sector-cta-divider"><link rel="stylesheet" href="../assets/shopify-colors.css">')
+    page = page.replace('<link rel="stylesheet" href="../assets/services.css">', '<link rel="stylesheet" href="../assets/services.css"><link rel="stylesheet" href="../assets/home-editorial.css?v=section-cta-wave"><link rel="stylesheet" href="../assets/shopify-colors.css">')
     page = page.replace('You start selling. $$$</h3>', 'You start selling. <span class="shopify-money" aria-hidden="true">$$$</span></h3>')
     intro = '''<section class="section intro-section" id="first-impression" aria-labelledby="shopify-start-heading">
   <div class="wrap shopify-editorial-row shopify-intro">
@@ -242,7 +242,7 @@ def style_service(page, slug):
     """Apply the reference pages' art direction without expanding the sales copy."""
     artwork, alt = SERVICE_ART[slug]
     page = page.replace(f'class="service-page service-{slug}"', f'class="service-page service-{slug} editorial-service"')
-    page = page.replace('<link rel="stylesheet" href="../assets/services.css">', '<link rel="stylesheet" href="../assets/services.css"><link rel="stylesheet" href="../assets/home-editorial.css?v=sector-cta-divider"><link rel="stylesheet" href="../assets/service-editorial.css">')
+    page = page.replace('<link rel="stylesheet" href="../assets/services.css">', '<link rel="stylesheet" href="../assets/services.css"><link rel="stylesheet" href="../assets/home-editorial.css?v=section-cta-wave"><link rel="stylesheet" href="../assets/service-editorial.css">')
     page = page.replace('content="#ffd23f"', 'content="#ffc901"')
     # The hero contour is inline; the process contours use the shared palette.
     page = page.replace('fill="#ffd23f"', 'fill="#ffc901"')

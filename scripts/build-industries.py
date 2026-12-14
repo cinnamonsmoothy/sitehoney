@@ -191,7 +191,7 @@ def build(industry):
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/landing-system.css">
   <link rel="stylesheet" href="/assets/services.css">
-  <link rel="stylesheet" href="/assets/home-editorial.css?v=sector-cta-divider">
+  <link rel="stylesheet" href="/assets/home-editorial.css?v=section-cta-wave">
   <link rel="stylesheet" href="/assets/service-editorial.css">
   <link rel="stylesheet" href="/assets/footer.css?v=sector-cta-divider">
   <link rel="stylesheet" href="/assets/navigation.css?v=sector-cta-divider">
