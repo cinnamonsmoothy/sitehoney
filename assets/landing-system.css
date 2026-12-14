@@ -781,23 +781,23 @@ footer{background:var(--ink)}
 .footer-direct-call:hover{text-decoration:underline;text-underline-offset:4px}
 /* Bee floats in the unused card corner, well away from headline and CTA. */
 .footer-cta-bee{top:19px;right:24px;width:51px;height:43px;transform:rotate(-13deg);z-index:1;pointer-events:none}
-.floating-whatsapp{position:fixed;right:25px;bottom:25px;bottom:calc(25px + env(safe-area-inset-bottom, 0px));z-index:130;display:flex;align-items:center;justify-content:center;width:62px;height:62px;border-radius:50%;background:#25d366;color:white;border:2px solid #fff;box-shadow:0 5px 21px rgba(0,0,0,.24);transition:transform .18s ease,box-shadow .18s ease}
-.floating-whatsapp svg{display:block;width:34px;height:34px}
-.floating-whatsapp:hover{transform:translateY(-3px);box-shadow:0 8px 26px rgba(0,0,0,.27)}
-.floating-whatsapp:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
-@media(max-width:800px){.footer-cta-bee{display:none}.floating-whatsapp{width:56px;height:56px;right:16px;bottom:calc(17px + env(safe-area-inset-bottom, 0px))}.floating-whatsapp svg{width:31px;height:31px}}
+
+
+
+
+@media(max-width:800px){.footer-cta-bee{display:none}}
 @media(max-width:560px){.footer-cta-action{align-items:flex-start;gap:14px}.footer-direct-call{justify-content:flex-start!important}}
-@media(prefers-reduced-motion:reduce){.floating-whatsapp{transition:none}}
+
 
 /* Use the supplied SiteHoney wordmark in both brand positions. */
 .brand-logo{display:block;width:auto;height:48px}
 .nav.is-scrolled .brand-logo{height:40px}
 .footer-identity .brand-logo{height:52px}
 
-/* Keep the WhatsApp shortcut crisp, with a lighter offset and outlined icon. */
-.floating-whatsapp{border-color:var(--ink);box-shadow:3px 3px 0 var(--ink)}
-.floating-whatsapp svg{stroke:var(--ink);stroke-width:1.5;stroke-linejoin:round;paint-order:stroke fill}
-.floating-whatsapp:hover{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+
+
+
+
 
 /* The legal/sign-off row keeps its original split layout. */
 .footer-bottom{text-align:left}

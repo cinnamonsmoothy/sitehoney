@@ -59,20 +59,15 @@ body:is(.home-page, .industry-page) .price-card .pill {
   -webkit-tap-highlight-color: transparent;
 }
 body:is(.home-page, .shopify-page, .editorial-service) .hero-cta-icon { transition: transform .22s cubic-bezier(.2,.8,.2,1); }
-body.home-page .floating-whatsapp {
-  background: var(--teal);
-  color: var(--ink);
-  box-shadow: 3px 3px 0 var(--ink);
-  transition: transform .22s cubic-bezier(.2,.8,.2,1), box-shadow .22s cubic-bezier(.2,.8,.2,1), background-color .18s ease;
-}
-body.home-page .floating-whatsapp svg { stroke: none; }
+
+
 @media (hover: hover) and (pointer: fine) {
   body:is(.home-page, .industry-page) .price-card .pill:hover { background: var(--pink); }
   body:is(.home-page, .industry-page) .price-card .pill:hover { transform: translate(4px, 4px); box-shadow: 0 0 0 var(--ink); }
-  body.home-page .floating-whatsapp:hover { transform: translate(3px, 3px); box-shadow: 0 0 0 var(--ink); background: var(--teal); }
+
 }
 body:is(.home-page, .industry-page) .price-card .pill:active { transform: translate(4px, 4px); box-shadow: 0 0 0 var(--ink); transition-duration: .08s; }
-body.home-page .floating-whatsapp:active { transform: translate(3px, 3px); box-shadow: 0 0 0 var(--ink); transition-duration: .08s; }
+
 
 /* Black CTAs lift to reveal an outlined pink shadow. */
 body.home-page .home-section-cta,
@@ -513,7 +508,6 @@ body.home-page :is(.hero-actions .hero-cta, .home-section-cta, .price-card .pill
   body:is(.home-page, .industry-page) .price-card .pill,
   body:is(.home-page, .shopify-page, .editorial-service) .footer-cta-action .pill,
   body:is(.home-page, .shopify-page, .editorial-service) .navlinks > .pill,
-  body.home-page .floating-whatsapp,
   body:is(.home-page, .shopify-page, .editorial-service) .hero-cta-icon { transition: none; }
   body.home-page .home-section-cta:is(:hover, :active),
   body.shopify-page .shopify-section-cta:is(:hover, :active),
@@ -521,7 +515,6 @@ body.home-page :is(.hero-actions .hero-cta, .home-section-cta, .price-card .pill
   body:is(.home-page, .industry-page) .price-card .pill:is(:hover, :active),
   body:is(.home-page, .shopify-page, .editorial-service) .footer-cta-action .pill:is(:hover, :active),
   body:is(.home-page, .shopify-page, .editorial-service) .navlinks > .pill:is(:hover, :active),
-  body.home-page .floating-whatsapp:is(:hover, :active),
   body.home-page .hero-cta:hover .hero-cta-icon,
   body.home-page #extra-services .feature:hover { transform: none; }
 }

@@ -100,3 +100,36 @@
   .nav.is-scrolled .brand-logo { width: 134px; height: 31px; }
   .footer-identity .brand-logo { width: 180px; height: 41px; }
 }
+
+/* Canonical WhatsApp shortcut for every page: homepage colours and press effect. */
+.floating-whatsapp {
+  position: fixed;
+  right: 25px;
+  bottom: calc(25px + env(safe-area-inset-bottom, 0px));
+  z-index: 130;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 62px;
+  height: 62px;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  background: #12b4a2;
+  color: var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+  transition: transform .22s cubic-bezier(.2,.8,.2,1), box-shadow .22s cubic-bezier(.2,.8,.2,1), background-color .18s ease;
+}
+.floating-whatsapp svg { display: block; width: 34px; height: 34px; stroke: none; }
+.floating-whatsapp:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+@media (hover: hover) and (pointer: fine) {
+  .floating-whatsapp:hover { transform: translate(3px, 3px); box-shadow: 0 0 0 var(--ink); }
+}
+.floating-whatsapp:active { transform: translate(3px, 3px); box-shadow: 0 0 0 var(--ink); transition-duration: .08s; }
+@media (max-width: 800px) {
+  .floating-whatsapp { width: 56px; height: 56px; right: 16px; bottom: calc(17px + env(safe-area-inset-bottom, 0px)); }
+  .floating-whatsapp svg { width: 31px; height: 31px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .floating-whatsapp { transition: none; }
+  .floating-whatsapp:is(:hover, :active) { transform: none; }
+}
