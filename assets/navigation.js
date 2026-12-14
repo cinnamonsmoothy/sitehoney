@@ -13,6 +13,7 @@ if (!document.querySelector('script[src*="/assets/footer.js"]')) {
   const process = document.querySelector('#how');
   const sticky = process?.querySelector('.process-stick');
   const pricingSections = [...document.querySelectorAll('section.pricing, section#pricing')];
+  const stepSections = [...document.querySelectorAll('section.process-section, section:has(.process-timeline)')];
 
   function updateVisibility() {
     let pinned = false;
@@ -29,10 +30,17 @@ if (!document.querySelector('script[src*="/assets/footer.js"]')) {
       const line = header.top + header.height / 2;
       return bounds.top <= line && bounds.bottom > line;
     });
+    const header = navigation.getBoundingClientRect();
+    const mobileStepsVisible = mobileViewport.matches && stepSections.some(section => {
+      const bounds = section.getBoundingClientRect();
+      return bounds.top <= header.bottom && bounds.bottom > header.top;
+    });
+    const processHidden = mobileViewport.matches ? mobileStepsVisible : pinned;
+    const pricingHidden = !mobileViewport.matches && pricingVisible;
     navigation.classList.toggle('is-scrolled', scrollY > 36);
-    navigation.classList.toggle('is-process-hidden', !mobileViewport.matches && pinned);
-    navigation.classList.toggle('is-pricing-hidden', !mobileViewport.matches && pricingVisible);
-    navigation.inert = !mobileViewport.matches && (pinned || pricingVisible);
+    navigation.classList.toggle('is-process-hidden', processHidden);
+    navigation.classList.toggle('is-pricing-hidden', pricingHidden);
+    navigation.inert = processHidden || pricingHidden;
     if (navigation.inert) closeMenus();
   }
   addEventListener('scroll', updateVisibility, { passive: true });

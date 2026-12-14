@@ -90,7 +90,6 @@
 .mobile-site-menu { display: none; }
 @media (max-width: 800px) {
   #site-nav { position: fixed; top: 12px; z-index: 150; }
-  #site-nav:is(.is-pricing-hidden, .is-process-hidden) { opacity: 1 !important; visibility: visible !important; pointer-events: auto; }
   .nav .nav-inner, .nav.is-scrolled .nav-inner {
     display: grid;
     grid-template-columns: minmax(0, 1fr) 44px 44px;
