@@ -9,6 +9,7 @@ if (!document.querySelector('script[src*="/assets/footer.js"]')) {
   const navigation = document.querySelector('#site-nav');
   if (!navigation) return;
   const menus = [...navigation.querySelectorAll('.services-menu')];
+  const mobileViewport = matchMedia('(max-width: 800px)');
   const process = document.querySelector('#how');
   const sticky = process?.querySelector('.process-stick');
   const pricingSections = [...document.querySelectorAll('section.pricing, section#pricing')];
@@ -29,9 +30,9 @@ if (!document.querySelector('script[src*="/assets/footer.js"]')) {
       return bounds.top <= line && bounds.bottom > line;
     });
     navigation.classList.toggle('is-scrolled', scrollY > 36);
-    navigation.classList.toggle('is-process-hidden', pinned);
-    navigation.classList.toggle('is-pricing-hidden', pricingVisible);
-    navigation.inert = pinned || pricingVisible;
+    navigation.classList.toggle('is-process-hidden', !mobileViewport.matches && pinned);
+    navigation.classList.toggle('is-pricing-hidden', !mobileViewport.matches && pricingVisible);
+    navigation.inert = !mobileViewport.matches && (pinned || pricingVisible);
     if (navigation.inert) closeMenus();
   }
   addEventListener('scroll', updateVisibility, { passive: true });
@@ -75,5 +76,85 @@ if (!document.querySelector('script[src*="/assets/footer.js"]')) {
   navigation.querySelectorAll('.services-menu-list a').forEach(link => {
     if (link.pathname === location.pathname) link.setAttribute('aria-current', 'page');
     link.addEventListener('click', () => closeMenus());
+  });
+
+  // A native dialog provides full-screen navigation, focus trapping and Escape.
+  const toggle = document.createElement('button');
+  toggle.type = 'button';
+  toggle.className = 'mobile-menu-toggle';
+  toggle.setAttribute('aria-label', 'Open menu');
+  toggle.setAttribute('aria-expanded', 'false');
+  toggle.setAttribute('aria-controls', 'mobile-site-menu');
+  toggle.innerHTML = '<span></span><span></span>';
+  navigation.querySelector('.nav-inner').append(toggle);
+
+  const dialog = document.createElement('dialog');
+  dialog.id = 'mobile-site-menu';
+  dialog.className = 'mobile-site-menu';
+  dialog.setAttribute('aria-label', 'Site navigation');
+  dialog.setAttribute('data-lenis-prevent', '');
+  const header = document.createElement('div');
+  header.className = 'mobile-menu-header';
+  const brand = navigation.querySelector('.brand').cloneNode(true);
+  brand.querySelector('img').className = 'mobile-menu-logo';
+  const contact = navigation.querySelector('.navlinks > .pill:not(.portal-login)').cloneNode(true);
+  contact.className = 'mobile-menu-contact';
+  const close = document.createElement('button');
+  close.type = 'button';
+  close.className = 'mobile-menu-close';
+  close.setAttribute('aria-label', 'Close menu');
+  close.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>';
+  header.append(brand, contact, close);
+  const content = document.createElement('nav');
+  content.className = 'mobile-menu-content';
+  content.setAttribute('aria-label', 'Mobile navigation');
+  const home = document.createElement('a');
+  home.href = '/';
+  home.className = 'mobile-menu-home';
+  home.textContent = 'Home';
+  content.append(home);
+  menus.forEach(menu => {
+    const group = document.createElement('details');
+    group.className = 'mobile-menu-group';
+    group.open = menu.classList.contains('industries-menu') && location.pathname.startsWith('/industries/');
+    const summary = document.createElement('summary');
+    summary.textContent = menu.querySelector('summary').textContent;
+    const links = menu.querySelector('.services-menu-list').cloneNode(true);
+    links.className = 'mobile-menu-links';
+    group.append(summary, links);
+    content.append(group);
+  });
+  const login = document.createElement('a');
+  login.className = 'mobile-menu-login';
+  login.href = 'https://app.sitehoney.co.uk';
+  login.textContent = 'Client login ↗';
+  content.append(login);
+  dialog.append(header, content);
+  document.body.append(dialog);
+  let previousOverflow;
+  function closeMobileMenu() {
+    if (!dialog.open) return;
+    dialog.close();
+  }
+  toggle.addEventListener('click', () => {
+    closeMenus();
+    previousOverflow = document.documentElement.style.overflow;
+    document.documentElement.style.overflow = 'hidden';
+    dialog.showModal();
+    toggle.setAttribute('aria-expanded', 'true');
+  });
+  close.addEventListener('click', closeMobileMenu);
+  dialog.addEventListener('close', () => {
+    document.documentElement.style.overflow = previousOverflow || '';
+    toggle.setAttribute('aria-expanded', 'false');
+    if (mobileViewport.matches) toggle.focus();
+  });
+  dialog.querySelectorAll('a').forEach(link => {
+    if (link.pathname === location.pathname && link.origin === location.origin) link.setAttribute('aria-current', 'page');
+    link.addEventListener('click', closeMobileMenu);
+  });
+  mobileViewport.addEventListener('change', () => {
+    if (!mobileViewport.matches) closeMobileMenu();
+    updateVisibility();
   });
 })();

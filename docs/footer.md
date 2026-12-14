@@ -5,7 +5,7 @@
 Existing pages and the service/sector generators load the same component:
 
 ```html
-<link rel="stylesheet" href="/assets/footer.css?v=shared-footer">
+<link rel="stylesheet" href="/assets/footer.css?v=mobile-footer">
 <!-- At the end of the page content: -->
 <site-footer></site-footer>
 <script src="/assets/footer.js?v=shared-footer"></script>

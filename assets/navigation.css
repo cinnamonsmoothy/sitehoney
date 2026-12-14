@@ -21,47 +21,6 @@
 .sector-card-link:focus-visible { outline: 3px solid var(--ink); outline-offset: -6px; }
 
 
-@media (max-width: 700px) {
-  .nav .nav-inner, .nav.is-scrolled .nav-inner {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    gap: 6px 16px;
-    width: calc(100% - 28px);
-    height: auto;
-    min-height: 100px;
-    padding: 10px 14px 7px;
-    border-radius: 22px;
-  }
-  .nav .navlinks { display: contents; }
-  .nav .nav-menus {
-    position: static;
-    transform: none;
-    grid-column: 1 / -1;
-    grid-row: 2;
-    justify-content: space-between;
-    gap: 24px;
-    padding-inline: 12px;
-  }
-  .nav .navlinks > .pill, .nav.is-scrolled .navlinks > .pill {
-    grid-column: 2;
-    grid-row: 1;
-    padding: 12px;
-    min-height: 42px;
-  }
-  .nav .navlinks > .pill span { display: none; }
-  .nav .services-menu-list {
-    width: min(260px, calc(100vw - 66px));
-    right: auto;
-    left: 0;
-    transform: none;
-  }
-  .nav .industries-menu .services-menu-list { left: auto; right: 0; }
-  .nav .services-menu summary { padding-block: 7px; }
-  .home-page .hero-inner, .service-page .hero-inner { padding-top: 150px; }
-  html { scroll-padding-top: 130px; }
-}
-
-
 #site-nav { transition: opacity .22s ease, visibility 0s, top .3s ease; }
 #site-nav:is(.is-pricing-hidden, .is-process-hidden) {
   opacity: 0 !important;
@@ -124,4 +83,109 @@
 @media (prefers-reduced-motion: reduce) {
   .floating-whatsapp { transition: none; }
   .floating-whatsapp:is(:hover, :active) { transform: none; }
+}
+
+/* One-row mobile header and full-screen menu. */
+.mobile-menu-toggle { display: none; }
+.mobile-site-menu { display: none; }
+@media (max-width: 800px) {
+  #site-nav { position: fixed; top: 12px; z-index: 150; }
+  #site-nav:is(.is-pricing-hidden, .is-process-hidden) { opacity: 1 !important; visibility: visible !important; pointer-events: auto; }
+  .nav .nav-inner, .nav.is-scrolled .nav-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 44px 44px;
+    align-items: center;
+    gap: 10px;
+    width: min(560px, calc(100% - 28px));
+    height: 68px;
+    min-height: 68px;
+    padding: 10px 12px;
+    border-radius: 999px;
+  }
+  .nav .navlinks { display: contents; }
+  .nav .nav-menus, .nav .navlinks > .portal-login { display: none; }
+  .nav .brand-logo, .nav.is-scrolled .brand-logo { width: 134px; height: 31px; }
+  .nav .navlinks > .pill:not(.portal-login), .nav.is-scrolled .navlinks > .pill:not(.portal-login) {
+    display: inline-flex;
+    grid-column: 2;
+    grid-row: 1;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    background: #000;
+    color: #fff;
+    border-radius: 50%;
+  }
+  .nav .navlinks > .pill span { display: none; }
+  .nav .mobile-menu-toggle {
+    display: flex;
+    grid-column: 3;
+    grid-row: 1;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    width: 44px;
+    height: 44px;
+    border: 2px solid #000;
+    border-radius: 50%;
+    background: #ffc901;
+    cursor: pointer;
+    padding: 10px;
+  }
+  .mobile-menu-toggle span { width: 18px; height: 2px; background: #000; border-radius: 2px; }
+  .mobile-menu-toggle:focus-visible, .mobile-menu-close:focus-visible { outline: 3px solid #f58acb; outline-offset: 3px; }
+  .mobile-site-menu[open] {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    max-width: none;
+    height: 100dvh;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: #fff9ef;
+    color: #000;
+    overflow: auto;
+    overscroll-behavior: contain;
+  }
+  .mobile-site-menu::backdrop { background: #fff9ef; }
+  .mobile-menu-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 44px 44px;
+    align-items: center;
+    gap: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    padding: max(22px, env(safe-area-inset-top)) 26px 22px;
+    background: #fff9ef;
+    border-bottom: 2px solid #000;
+  }
+  .mobile-menu-header .brand { display: flex; align-items: center; }
+  .mobile-menu-logo { display: block; width: 134px; height: 31px; object-fit: cover; object-position: center 50%; }
+  .mobile-menu-contact { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; background: #000; color: #fff; border-radius: 50%; }
+  .mobile-menu-contact span { display: none; }
+  .mobile-menu-contact svg { width: 18px; height: 18px; }
+  .mobile-menu-close { display: grid; place-items: center; width: 44px; height: 44px; padding: 10px; background: #ffc901; border: 2px solid #000; border-radius: 50%; cursor: pointer; }
+  .mobile-menu-close svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+  .mobile-menu-content { padding: 24px 26px max(34px, env(safe-area-inset-bottom)); }
+  .mobile-menu-home, .mobile-menu-group > summary { display: block; padding: 20px 0; font-size: 30px; font-weight: 800; letter-spacing: -.05em; line-height: 1.2; text-decoration: none; }
+  .mobile-menu-group { border-top: 1px solid #0003; }
+  .mobile-menu-group > summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+  .mobile-menu-group > summary::-webkit-details-marker { display: none; }
+  .mobile-menu-group > summary::after { content: '+'; font-size: 28px; font-weight: 500; }
+  .mobile-menu-group[open] > summary::after { content: '−'; }
+  .mobile-menu-links { display: flex; flex-direction: column; gap: 6px; padding: 0 0 22px; }
+  .mobile-menu-links a { display: block; padding: 13px 16px; border: 2px solid transparent; border-radius: 10px; font-size: 16px; font-weight: 600; line-height: 1.4; text-decoration: none; }
+  .mobile-menu-links a[aria-current="page"], .mobile-menu-links a:hover { background: #ffc901; border-color: #000; }
+  .mobile-menu-home[aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; text-decoration-color: #ffc901; }
+  .mobile-menu-login { display: block; margin-top: 18px; padding: 20px 0; border-top: 1px solid #0003; font-size: 18px; font-weight: 700; text-decoration: none; }
+  .home-page .hero-inner, .service-page .hero-inner { padding-top: 125px; }
+  html { scroll-padding-top: 100px; }
 }

@@ -93,7 +93,7 @@
   if (!document.querySelector('link[href*="/assets/footer.css"]')) {
     const stylesheet = document.createElement('link');
     stylesheet.rel = 'stylesheet';
-    stylesheet.href = '/assets/footer.css?v=shared-footer';
+    stylesheet.href = '/assets/footer.css?v=mobile-footer';
     document.head.append(stylesheet);
   }
 })();
