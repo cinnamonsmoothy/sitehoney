@@ -1,7 +1,7 @@
 // Every page using shared navigation also receives the global footer.
 if (!document.querySelector('script[src*="/assets/footer.js"]')) {
   const footerScript = document.createElement('script');
-  footerScript.src = '/assets/footer.js?v=shared-footer';
+  footerScript.src = '/assets/footer.js?v=mobile-refinements';
   document.body.append(footerScript);
 }
 
@@ -103,6 +103,7 @@ if (!document.querySelector('script[src*="/assets/footer.js"]')) {
   close.type = 'button';
   close.className = 'mobile-menu-close';
   close.setAttribute('aria-label', 'Close menu');
+  close.autofocus = true;
   close.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>';
   header.append(brand, contact, close);
   const content = document.createElement('nav');
@@ -127,7 +128,7 @@ if (!document.querySelector('script[src*="/assets/footer.js"]')) {
   const login = document.createElement('a');
   login.className = 'mobile-menu-login';
   login.href = 'https://app.sitehoney.co.uk';
-  login.textContent = 'Client login ↗';
+  login.textContent = 'Client login';
   content.append(login);
   dialog.append(header, content);
   document.body.append(dialog);

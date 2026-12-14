@@ -184,8 +184,16 @@
   .mobile-menu-links { display: flex; flex-direction: column; gap: 6px; padding: 0 0 22px; }
   .mobile-menu-links a { display: block; padding: 13px 16px; border: 2px solid transparent; border-radius: 10px; font-size: 16px; font-weight: 600; line-height: 1.4; text-decoration: none; }
   .mobile-menu-links a[aria-current="page"], .mobile-menu-links a:hover { background: #ffc901; border-color: #000; }
-  .mobile-menu-home[aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; text-decoration-color: #ffc901; }
+  .mobile-menu-home[aria-current="page"] { font-weight: 800; }
   .mobile-menu-login { display: block; margin-top: 18px; padding: 20px 0; border-top: 1px solid #0003; font-size: 18px; font-weight: 700; text-decoration: none; }
   .home-page .hero-inner, .service-page .hero-inner { padding-top: 125px; }
   html { scroll-padding-top: 100px; }
+}
+
+@media (max-width: 800px) {
+  .mobile-site-menu a, .mobile-site-menu a:is(:hover, :focus, :active) { color: #000; text-decoration: none; -webkit-tap-highlight-color: transparent; }
+  .mobile-site-menu .mobile-menu-contact, .mobile-site-menu .mobile-menu-contact:is(:hover, :focus, :active) { color: #fff; }
+  .mobile-menu-close, .mobile-menu-toggle { color: #000; -webkit-appearance: none; appearance: none; -webkit-tap-highlight-color: transparent; }
+  .mobile-menu-header .brand:focus { outline: none; }
+  .mobile-menu-header .brand:focus-visible, .mobile-menu-close:focus-visible { outline: 3px solid #f58acb; outline-offset: 3px; }
 }

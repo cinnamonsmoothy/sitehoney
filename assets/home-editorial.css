@@ -496,3 +496,20 @@ body.home-page .navlinks > .pill { min-height: 52px; padding: 16px 24px; font-si
 
 body.home-page .process-time,
 body.home-page .process-step.is-passed .process-time { background: rgba(255, 253, 246, .96); }
+
+/* Service cards use their card treatment without decorative link underlines. */
+body.home-page #extra-services a.feature, body.home-page #extra-services a.feature:is(:hover, :focus-visible),
+body.home-page #extra-services .service-card-link { text-decoration: none; }
+@media (max-width: 800px) {
+  body:is(.home-page, .shopify-page, .editorial-service) main section h2,
+  body:is(.home-page, .shopify-page, .editorial-service) .section-head,
+  body:is(.home-page, .shopify-page, .editorial-service) .process-heading,
+  body:is(.home-page, .shopify-page, .editorial-service) .pricing .price-layout h2 { text-align: center; }
+  body:is(.home-page, .shopify-page, .editorial-service) .section-head { margin-inline: auto; }
+  body:is(.home-page, .shopify-page, .editorial-service) main section h2 + p,
+  body:is(.home-page, .shopify-page, .editorial-service) .section-head > p,
+  body:is(.home-page, .shopify-page, .editorial-service) #first-impression .intro > div > p,
+  body:is(.home-page, .shopify-page, .editorial-service) .service-editorial-copy > p,
+  body:is(.home-page, .shopify-page, .editorial-service) .shopify-editorial-copy > p,
+  body:is(.home-page, .shopify-page, .editorial-service) .industry-tool-copy > p { text-align: center; margin-inline: auto; }
+}

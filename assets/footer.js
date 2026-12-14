@@ -58,18 +58,21 @@
               <p>Sweet websites. Built fast.<br>Made for businesses going places.</p>
             </div>
             <nav class="footer-navigation" aria-label="Footer navigation">
+              <div class="footer-quick-links">
               <div class="footer-column footer-explore"><h3>Explore</h3>${links([['/#how', 'How It Works'], ['/#included', 'What’s Included'], ['/#pricing', 'Pricing']])}</div>
-              <div class="footer-column"><h3>Services</h3>${links(services)}</div>
-              <div class="footer-sectors">
-                <div class="footer-column"><h3>Sectors</h3>${links(sectors.filter((_, index) => index % 2 === 0).map(([slug, label]) => [`/industries/${slug}/`, label]))}</div>
-                <div class="footer-column"><h3 class="footer-second-sectors-heading">Sectors</h3>${links(sectors.filter((_, index) => index % 2 === 1).map(([slug, label]) => [`/industries/${slug}/`, label]))}</div>
-              </div>
               <div class="footer-column footer-contact"><h3>Let’s talk</h3>
                 <a href="tel:+447544821621">07544 821 621</a>
                 <a href="${whatsapp}" target="_blank" rel="noopener noreferrer">Message us on WhatsApp</a>
                 <a href="mailto:hello@sitehoney.co.uk">hello@sitehoney.co.uk</a>
                 <span>UK-based website design</span>
               </div>
+              </div>
+              <div class="footer-column"><h3>Services</h3>${links(services)}</div>
+              <div class="footer-sectors">
+                <div class="footer-column"><h3>Sectors</h3>${links(sectors.filter((_, index) => index % 2 === 0).map(([slug, label]) => [`/industries/${slug}/`, label]))}</div>
+                <div class="footer-column"><h3 class="footer-second-sectors-heading">Sectors</h3>${links(sectors.filter((_, index) => index % 2 === 1).map(([slug, label]) => [`/industries/${slug}/`, label]))}</div>
+              </div>
+
             </nav>
           </div>
           <div class="footer-bottom">
@@ -93,7 +96,7 @@
   if (!document.querySelector('link[href*="/assets/footer.css"]')) {
     const stylesheet = document.createElement('link');
     stylesheet.rel = 'stylesheet';
-    stylesheet.href = '/assets/footer.css?v=mobile-footer';
+    stylesheet.href = '/assets/footer.css?v=mobile-refinements';
     document.head.append(stylesheet);
   }
 })();

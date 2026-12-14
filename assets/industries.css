@@ -324,3 +324,7 @@ body.industry-page .process-liquid-top > path:first-child { fill: var(--cream); 
 /* Give every sector heading the same roomier desktop sizing. */
 .industry-page .hero-copy { --hero-width-scale: 1.12; }
 .industry-page .hero h1 > .service-title-line:nth-child(2) { letter-spacing: -.045em; }
+
+@media (max-width: 800px) {
+  .industry-audience-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+}
