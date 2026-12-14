@@ -8,7 +8,7 @@ Existing pages and the service/sector generators load the same component:
 <link rel="stylesheet" href="/assets/footer.css?v=sector-cta-divider">
 <!-- At the end of the page content: -->
 <site-footer></site-footer>
-<script src="/assets/footer.js?v=sector-cta-divider"></script>
+<script src="/assets/footer.js?v=generic-sector-cta"></script>
 ```
 
 The shared navigation script also loads the footer automatically when a future page has not mounted it explicitly. The component guards against duplicate instances. For the best initial rendering, use the explicit stylesheet and component mount in new page templates.

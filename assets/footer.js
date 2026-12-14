@@ -46,7 +46,7 @@
     '/payment-integration/': 'Let’s build<br>your Shopify store.'
   };
   const ctaCopy = sector ? {
-    title: `5 minute phone call.<br>${escape(sector[2][0].toUpperCase() + sector[2].slice(1))} website live tomorrow.`,
+    title: '5 minute phone call.<br>Website live tomorrow.',
     description: "It's that simple. What are you waiting for?",
     button: `Let’s talk about your ${sector[0] === 'recruitment-agencies' ? 'agency' : 'business'}`
   } : service ? {

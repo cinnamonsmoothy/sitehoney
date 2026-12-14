@@ -1,7 +1,7 @@
 // Every page using shared navigation also receives the global footer.
 if (!document.querySelector('script[src*="/assets/footer.js"]')) {
   const footerScript = document.createElement('script');
-  footerScript.src = '/assets/footer.js?v=sector-cta-divider';
+  footerScript.src = '/assets/footer.js?v=generic-sector-cta';
   document.body.append(footerScript);
 }
 

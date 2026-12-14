@@ -112,7 +112,7 @@ LANDING_CSS = re.search(r'<style>(.*?)</style>', LANDING, re.S).group(1)
 BEE = re.search(r'<svg width="0".*?</symbol></svg>', LANDING, re.S).group(0)
 HEADER = re.search(r'<nav class="nav".*?</nav>', LANDING, re.S).group(0)
 DRIPS = ''.join(re.findall(r'<svg class="hero-honey-drip[^\"]*".*?</svg>', LANDING, re.S))
-FOOTER = '<site-footer></site-footer>\n<script src="/assets/footer.js?v=sector-cta-divider"></script>'
+FOOTER = '<site-footer></site-footer>\n<script src="/assets/footer.js?v=generic-sector-cta"></script>'
 PROCESS = re.search(r'<section class="process-section".*?</section>', LANDING, re.S).group(0)
 WORKSPACE = re.search(r'<div class="workspace-interlude">.*?(?=</main>)', LANDING, re.S).group(0)
 FAQ_WAVE = re.search(r'<svg class="faq-wave".*?</svg>', LANDING, re.S).group(0)
