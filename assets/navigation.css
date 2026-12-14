@@ -90,8 +90,7 @@
 .nav .brand-logo, .nav.is-scrolled .brand-logo { object-position: center 50%; }
 .nav.is-scrolled .brand-logo { width: 162px; height: 37px; }
 .footer-identity .brand {
-  background: #fffdf6;
-  border-radius: 12px;
+  background: transparent;
   padding: 10px 14px;
 }
 .footer-identity .brand-logo { width: 198px; height: 45px; }
