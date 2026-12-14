@@ -49,7 +49,7 @@ def build_sector(sector, recruitment, render):
     )
     page = render(data)
     page = page.replace('Recruitment Agency Website Design | SiteHoney', escape(sector['name']) + ' Website Design | SiteHoney')
-    message = 'https://wa.me/447544821621?text=' + quote(f"Hi SiteHoney, I'd like a website for my {sector['name'].lower()} business. Can we have a quick chat?")
+    message = 'https://wa.me/447544821621?text=' + quote(f"Hi SiteHoney, I'd like help creating my {sector['title'].lower()} website. Can we have a quick chat?")
     page = re.sub(r'https://wa\.me/447544821621\?text=[^"\s]+', lambda _: message, page)
     page = page.replace('Good people.<br>Great connections.', sector['note'])
     page = page.replace('Built for both sides<br>of the conversation.', 'Make the right<br>first impression.')

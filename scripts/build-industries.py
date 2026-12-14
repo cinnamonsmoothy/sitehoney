@@ -93,7 +93,7 @@ def shared(markup):
 
 def build(industry):
     url = 'https://wa.me/447544821621?text=' + quote(
-        "Hi SiteHoney, I'd like a website for my recruitment agency. Can we have a quick chat?"
+        "Hi SiteHoney, I'd like help creating my recruitment website. Can we have a quick chat?"
     )
 
     def cta(label, classes='pill'):
@@ -174,7 +174,8 @@ def build(industry):
         f'<a class="pill" href="{escape(project["url"], quote=True)}" target="_blank" rel="noopener noreferrer">Visit website</a></div></article>'
         for number, project in enumerate(displayed_projects, 1)
     )
-    return f'''<!doctype html>
+    floating = re.search(r'<a class="floating-whatsapp".*?</a>', SHARED['LANDING'], re.S).group(0)
+    page = f'''<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -307,9 +308,12 @@ Describe the work they’ll do, the skills that matter and what makes the opport
   {shared(SHARED['WORKSPACE'])}
 </main>
 {footer}
+{floating}
 </body>
 </html>
 '''
+
+    return re.sub(r'https://wa\.me/447544821621\?text=[^"\s]+', lambda _: url, page)
 
 
 if __name__ == '__main__':
