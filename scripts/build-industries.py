@@ -18,6 +18,9 @@ import runpy
 ROOT = Path(__file__).resolve().parents[1]
 SHARED = runpy.run_path(str(ROOT / 'scripts' / 'build-services.py'))
 
+# Enable once the sector portfolio is ready to show again.
+SHOW_SECTOR_WORK = False
+
 INDUSTRIES = [dict(
     slug='recruitment-agencies',
     name='Recruitment Agencies',
@@ -309,6 +312,8 @@ Describe the work they’ll do, the skills that matter and what makes the opport
 </html>
 '''
 
+    if not SHOW_SECTOR_WORK:
+        page = re.sub(r'\s*<section\b[^>]*\bid="our-work"[^>]*>.*?</section>', '', page, flags=re.S)
     return re.sub(r'https://wa\.me/447544821621\?text=[^"\s]+', lambda _: url, page)
 
 
