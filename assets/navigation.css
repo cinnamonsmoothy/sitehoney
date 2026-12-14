@@ -13,7 +13,8 @@
   transform: none;
 }
 .nav .services-menu summary { font-size: 14px; padding-block: 10px; }
-.nav .services-menu-list { top: calc(100% + 8px); }
+.nav .services-menu-list { top: calc(100% + 8px); display: flex; flex-direction: column; gap: 4px; }
+.nav .services-menu-list a { flex-shrink: 0; }
 .nav .services-menu-list a { font-size: 14px; }
 .nav .services-menu-list a[aria-current="page"] { background: var(--yellow); outline: 2px solid var(--ink); outline-offset: -2px; }
 .sector-card-link { text-decoration: none; }
