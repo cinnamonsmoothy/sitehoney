@@ -137,7 +137,7 @@
 .industry-audience:last-child { background: var(--pink); }
 .industry-page #included { --industry-wave-from: var(--periwinkle); background: #fff; padding-top: 145px; }
 .industry-page .industry-tools { --industry-wave-from: #fff; background: var(--cream); padding-top: 145px; }
-.industry-page .industry-blog-section { --industry-wave-from: #fff; background: var(--pink); padding: 95px 0 80px; }
+.industry-page .industry-blog-section { --industry-wave-from: #fff; background: var(--pink); padding: 95px 0 145px; }
 .industry-page .industry-case-study { --industry-wave-from: var(--pink); background: #fff; padding-top: 145px; }
 .industry-page .industry-related { padding-top: 210px; }
 .industry-page .faq-section { --industry-wave-from: #fff; }
@@ -203,7 +203,7 @@
   .industry-page :is(.industry-audiences, .industry-related) > .wrap { width: min(560px, calc(100% - 40px)); }
   .industry-page .industry-tools, .industry-page .industry-case-study, .industry-page .industry-related { padding: 75px 0; }
   .industry-page :is(.industry-audiences, #included, .industry-tools, .industry-case-study, .industry-related) { padding-top: 110px; }
-  .industry-page .industry-blog-section { padding: 75px 0; }
+  .industry-page .industry-blog-section { padding: 75px 0 130px; }
   .industry-page .industry-tool-row--blog { grid-template-columns: minmax(0, 1fr); gap: 35px; }
   .industry-page .price-card .price-head { justify-content: start; gap: 4px 10px; }
   .industry-page .price-head .price { font-size: clamp(64px, 18vw, 90px); }

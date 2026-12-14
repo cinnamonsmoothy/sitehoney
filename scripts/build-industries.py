@@ -194,7 +194,7 @@ def build(industry):
   <link rel="stylesheet" href="/assets/service-editorial.css">
   <link rel="stylesheet" href="/assets/footer.css?v=shared-footer">
   <link rel="stylesheet" href="/assets/navigation.css?v=shared-footer">
-  <link rel="stylesheet" href="/assets/industries.css?v=hero-image-loading">
+  <link rel="stylesheet" href="/assets/industries.css?v=blog-divider-spacing">
   <script src="/assets/clean-urls.js" defer></script>
   <script src="/assets/navigation.js?v=hover-menus" defer></script><link rel="stylesheet" href="/assets/vendor/lenis.css"><script src="/assets/vendor/lenis.min.js" defer></script><script src="/assets/smooth-scroll.js?v=gentler-glide" defer></script>
   <script src="/assets/services.js" defer></script>
