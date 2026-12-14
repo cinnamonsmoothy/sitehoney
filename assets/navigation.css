@@ -74,3 +74,25 @@
 
 /* Keep the complete sector list usable on short screens and mobile. */
 .nav .industries-menu .services-menu-list { max-height: min(70svh, 560px); overflow-y: auto; overscroll-behavior-y: contain; width: min(330px, calc(100vw - 40px)); }
+
+/* Display the supplied master logo, trimming its transparent canvas in CSS. */
+.nav .brand-logo,
+.nav.is-scrolled .brand-logo,
+.footer-identity .brand-logo {
+  width: 190px;
+  height: 44px;
+  object-fit: cover;
+  object-position: center 72%;
+}
+.nav.is-scrolled .brand-logo { width: 172px; height: 40px; }
+.footer-identity .brand {
+  background: #fffdf6;
+  border-radius: 12px;
+  padding: 10px 14px;
+}
+.footer-identity .brand-logo { width: 210px; height: 48px; }
+@media (max-width: 700px) {
+  .nav .brand-logo,
+  .nav.is-scrolled .brand-logo { width: 142px; height: 33px; }
+  .footer-identity .brand-logo { width: 190px; height: 44px; }
+}
