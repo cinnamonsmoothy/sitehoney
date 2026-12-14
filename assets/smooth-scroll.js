@@ -9,7 +9,7 @@
     if (preference.matches) return;
     scrolling = new Lenis({
       autoRaf: true,
-      lerp: 0.085,
+      lerp: 0.105,
       smoothWheel: true,
       syncTouch: false,
       // Decorative overflow and horizontal carousels must not take over the

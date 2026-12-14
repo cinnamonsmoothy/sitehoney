@@ -197,7 +197,7 @@ def build(industry):
   <link rel="stylesheet" href="/assets/navigation.css?v=shared-whatsapp">
   <link rel="stylesheet" href="/assets/industries.css?v=hero-image-loading">
   <script src="/assets/clean-urls.js" defer></script>
-  <script src="/assets/navigation.js?v=hover-menus" defer></script><link rel="stylesheet" href="/assets/vendor/lenis.css"><script src="/assets/vendor/lenis.min.js" defer></script><script src="/assets/smooth-scroll.js?v=consistent-wheel" defer></script>
+  <script src="/assets/navigation.js?v=hover-menus" defer></script><link rel="stylesheet" href="/assets/vendor/lenis.css"><script src="/assets/vendor/lenis.min.js" defer></script><script src="/assets/smooth-scroll.js?v=gentler-glide" defer></script>
   <script src="/assets/services.js" defer></script>
   <script src="/assets/service-process.js" defer></script>
   <script src="/assets/pricing-headline.js?v=shared-pricing" defer></script>
