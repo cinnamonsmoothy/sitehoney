@@ -112,7 +112,7 @@ LANDING_CSS = re.search(r'<style>(.*?)</style>', LANDING, re.S).group(1)
 BEE = re.search(r'<svg width="0".*?</symbol></svg>', LANDING, re.S).group(0)
 HEADER = re.search(r'<nav class="nav".*?</nav>', LANDING, re.S).group(0)
 DRIPS = ''.join(re.findall(r'<svg class="hero-honey-drip[^\"]*".*?</svg>', LANDING, re.S))
-FOOTER = re.search(r'<footer class="site-footer".*?</footer>', LANDING, re.S).group(0)
+FOOTER = '<site-footer></site-footer>\n<script src="/assets/footer.js?v=shared-footer"></script>'
 PROCESS = re.search(r'<section class="process-section".*?</section>', LANDING, re.S).group(0)
 WORKSPACE = re.search(r'<div class="workspace-interlude">.*?(?=</main>)', LANDING, re.S).group(0)
 FAQ_WAVE = re.search(r'<svg class="faq-wave".*?</svg>', LANDING, re.S).group(0)
@@ -274,19 +274,7 @@ def build(s):
     end = process.index('        <svg class="timeline-flight"', start)
     process = process[:start] + steps + '\n' + process[end:]
     process = process.replace('Our four-step website process', 'Our three-step service process')
-    final_titles = {
-        'google-business-profile': 'Let’s set up your<br>Google Business Profile.',
-        'logo-brand-design': 'Let’s design<br>your logo and brand.',
-        'seo': 'Let’s improve<br>your website’s SEO.',
-        'work-email-setup': 'Let’s set up<br>your work email.',
-        'ai-chatbots': 'Let’s build<br>your AI chatbot.',
-        'payment-integration': 'Let’s build<br>your Shopify store.',
-    }
-    footer = localise(FOOTER).replace('5 minute phone call.<br>Website live tomorrow.', final_titles[slug]).replace("It's that simple. What are you waiting for?", 'Tell us what you need. We’ll explain the next steps and give you a quote.')
-    footer_label = 'Start selling products online today' if slug == 'payment-integration' else 'Let’s have a quick chat'
-    footer = re.sub(r'<a class="pill".*?</a>', cta(footer_label), footer, count=1, flags=re.S)
-    related = ''.join(f'<a href="/{other["slug"]}/">{escape(other["name"])}</a>' for other in SERVICES if other['slug'] != slug)
-    footer = footer.replace('<h3>Explore</h3>', '<h3>Services</h3>' + related)
+    footer = FOOTER
     faq = ''.join(f'<details name="sitehoney-faq"><summary>{escape(q)}</summary><p>{escape(a)}</p></details>' for q,a in s['faqs'])
     page_bee = BEE.replace('#ffd23f', '#ffc901') if slug == 'payment-integration' else BEE
     page_drips = DRIPS.replace('#ffd23f', '#ffc901') if slug == 'payment-integration' else DRIPS
@@ -301,7 +289,7 @@ def build(s):
 <link rel="icon" href="../assets/logo/sitehoney-square.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../assets/logo/sitehoney-square.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 {display_font}
-<link rel="stylesheet" href="../assets/landing-system.css"><link rel="stylesheet" href="../assets/services.css"><script src="../assets/clean-urls.js" defer></script><script src="../assets/services.js" defer></script><script src="../assets/service-process.js" defer></script><link rel="stylesheet" href="../assets/navigation.css?v=footer-link-hover"><script src="../assets/navigation.js?v=hover-menus" defer></script><link rel="stylesheet" href="../assets/vendor/lenis.css"><script src="../assets/vendor/lenis.min.js" defer></script><script src="../assets/smooth-scroll.js?v=gentler-glide" defer></script></head>
+<link rel="stylesheet" href="../assets/landing-system.css"><link rel="stylesheet" href="../assets/services.css"><script src="../assets/clean-urls.js" defer></script><script src="../assets/services.js" defer></script><script src="../assets/service-process.js" defer></script><link rel="stylesheet" href="/assets/footer.css?v=shared-footer"><link rel="stylesheet" href="../assets/navigation.css?v=shared-footer"><script src="../assets/navigation.js?v=hover-menus" defer></script><link rel="stylesheet" href="../assets/vendor/lenis.css"><script src="../assets/vendor/lenis.min.js" defer></script><script src="../assets/smooth-scroll.js?v=gentler-glide" defer></script></head>
 <body class="service-page service-{slug}"><a class="skip-link" href="#site-main">Skip to content</a>{page_bee}{localise(HEADER)}
 <header class="hero service-hero" id="home"><div class="wrap hero-inner"><div class="hero-copy"><h1>{''.join(f'<span class="service-title-line">{line}</span>' for line in title.split('<br>'))}</h1><p class="hero-desc">{escape(intro)}</p><div class="hero-actions">{cta(button,'pill hero-cta')}</div></div><div class="service-art" role="img" aria-label="{escape(s['name'])} example">{mockup(slug)}</div></div>{page_drips}</header>
 <main id="site-main"><section class="section intro-section" id="first-impression"><div class="wrap intro"><div class="reveal"><h2>{intro_title}</h2><p>{escape(intro_copy)}</p>{email_comparison}</div></div>{bee('outline-bee')}</section>

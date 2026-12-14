@@ -1,8 +1,8 @@
-/* Generated from index.html by scripts/build-services.py. */
 
-:root{--yellow:#ffd23f;--ink:#201c13;--cream:#fffdf6;--muted:#706b5d;--line:#e9e3d4}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'Plus Jakarta Sans',sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit} .wrap{width:min(1160px,calc(100% - 64px));margin:auto}.nav{position:absolute;top:0;left:0;right:0;z-index:20}.nav-inner{height:94px;display:flex;align-items:center;justify-content:space-between}.brand{font-size:26px;font-weight:800;letter-spacing:-1.7px;display:flex;align-items:center;gap:10px}.brand svg{width:36px;height:36px}.navlinks{display:flex;align-items:center;gap:35px;font-size:13px;font-weight:700}.navlinks a:hover{text-decoration:underline;text-underline-offset:5px}.pill{border-radius:100px;padding:15px 23px;background:var(--ink);color:white;font-size:13px;font-weight:800;display:inline-flex;gap:12px;align-items:center;transition:transform .2s,background .2s}.pill:hover{transform:none;background:#42371c}.pill.light{background:var(--yellow);color:var(--ink)}.pill.light:hover{background:#f7c218}.hero{background:var(--yellow);min-height:100svh;position:relative;overflow:hidden;display:flex;align-items:center}.hero-inner{position:relative;z-index:2;padding:130px 0 100px;text-align:center}.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12px;font-weight:800;letter-spacing:.09em;text-transform:uppercase}.eyebrow:before{content:'';width:8px;height:8px;background:var(--ink);border-radius:50%}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(58px,8.5vw,126px);line-height:1.04;letter-spacing:-.085em;font-weight:800;max-width:1050px;margin:29px auto 28px}h1 em{font-style:normal;position:relative;white-space:nowrap}h1 em:after{content:'';position:absolute;left:2%;bottom:-6px;width:96%;height:8px;background:var(--ink);border-radius:50%;transform:rotate(-2deg)}.hero-desc{max-width:510px;margin:0 auto 30px;line-height:1.85;font-size:16px;color:#4d431f}.hero-actions{display:flex;align-items:center;justify-content:center;gap:20px}.tiny{font-size:12px;font-weight:700;color:#5b502b}.scrollnote{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);font-size:10px;letter-spacing:.18em;font-weight:800;display:flex;align-items:center;gap:12px}.scrollnote:after{content:'↓';font-size:20px}.bee{position:absolute;pointer-events:none;z-index:1;will-change:transform}.bee svg{width:100%;height:auto;overflow:visible}.bee-a{width:115px;top:21%;left:9%;transform:rotate(-19deg)}.bee-b{width:72px;right:12%;bottom:23%;transform:rotate(18deg)}.bee-c{width:38px;right:20%;top:23%;transform:rotate(25deg)}.doodle{position:absolute;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-dasharray:7 12;opacity:.48;pointer-events:none}.hero-doodle{width:320px;right:4%;top:21%}.section{padding:145px 0;position:relative;overflow:hidden}.section .kicker{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.14em;margin-bottom:25px}.section h2{font-size:clamp(40px,5vw,72px);letter-spacing:-.075em;line-height:1.12;font-weight:800}.section p{line-height:1.9;color:var(--muted);font-size:15px}.intro{display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:center}.intro h2{margin-bottom:0}.intro .copy{max-width:420px}.intro .copy p{font-size:18px}.outline-bee{position:absolute;width:145px;right:6%;bottom:30px;opacity:.12;transform:rotate(-16deg)}.yellow-section{background:#fff3c5}.section-head{max-width:700px;margin-bottom:65px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{background:var(--cream);border:1px solid #eadfbf;border-radius:19px;padding:37px 31px 42px;min-height:310px;position:relative;transition:transform .3s}.step:hover{transform:translateY(-7px)}.step-num{display:flex;align-items:center;justify-content:center;width:45px;height:45px;border:2px solid var(--ink);border-radius:50%;font-size:15px;font-weight:800;margin-bottom:53px}.step h3{font-size:22px;letter-spacing:-.055em;margin-bottom:13px}.step p{font-size:14px;margin:0}.flight-layer{position:absolute;inset:0;pointer-events:none;overflow:hidden}.flight-layer svg{width:100%;height:100%;position:absolute;inset:0}.flight-path{fill:none;stroke:#d1a42b;stroke-width:2.5;stroke-dasharray:6 12;stroke-linecap:round}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}.feature{padding:35px 30px 45px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}.feature .symbol{width:52px;height:52px;background:#fff0b0;border-radius:15px;display:flex;align-items:center;justify-content:center;margin-bottom:38px;font-size:25px}.feature h3{font-size:19px;letter-spacing:-.05em;margin-bottom:12px}.feature p{font-size:13px;margin:0}.pricing{background:var(--yellow)}.price-layout{display:grid;grid-template-columns:1fr 450px;gap:90px;align-items:center}.price-layout h2{margin-bottom:22px}.price-card{background:var(--cream);border:2px solid var(--ink);border-radius:20px;padding:40px;box-shadow:10px 10px 0 var(--ink);transform:rotate(1deg)}.price-card .top{font-size:13px;font-weight:800}.price{font-size:100px;line-height:1.2;letter-spacing:-.1em;font-weight:800;margin:10px 0}.price small{font-size:18px;letter-spacing:0}.price-card ul{list-style:none;padding:0;margin:22px 0 32px}.price-card li{font-size:13px;padding:10px 0;border-bottom:1px solid var(--line);font-weight:600}.price-card li:before{content:'✓';margin-right:12px;font-weight:800}.price-card .pill{justify-content:center;width:100%}.faq{max-width:850px;margin:auto}.faq h2{text-align:center;margin-bottom:60px}.faq details{border-bottom:1px solid var(--line);padding:25px 0}.faq summary{list-style:none;cursor:pointer;font-size:17px;font-weight:800;letter-spacing:-.03em;display:flex;justify-content:space-between;gap:20px}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:'+';font-size:26px;line-height:20px}.faq details[open] summary:after{content:'−'}.faq details p{margin:17px 40px 0 0}.cta{background:var(--ink);color:white;text-align:center;padding:135px 0;position:relative;overflow:hidden}.cta h2{font-size:clamp(45px,6.5vw,88px);line-height:1.1;letter-spacing:-.075em;margin-bottom:25px}.cta p{color:#c9c4b9;max-width:460px;margin:0 auto 30px}.cta .bee{width:120px;top:20%;left:8%;transform:rotate(-20deg)}.cta .bee svg{stroke:var(--yellow)}footer{background:#17140f;color:white;padding:30px 0}footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:25px}footer .brand{font-size:21px}footer p{font-size:12px;color:#aaa397;margin:0}.reveal{opacity:0;transform:translateY(28px);transition:opacity .75s ease,transform .75s ease}.reveal.visible{opacity:1;transform:translateY(0)}@media(max-width:800px){.wrap{width:min(100% - 38px,1160px)}.nav-inner{height:75px}.navlinks a:not(.pill){display:none}.navlinks{gap:0}.navlinks .pill{padding:12px 16px;font-size:11px}.brand{font-size:23px}.hero-inner{padding:115px 0 100px}h1{font-size:clamp(52px,12vw,90px)}.hero-desc{font-size:14px}.bee-a{left:-20px;top:21%;width:65px}.bee-b{right:-8px;bottom:15%;width:55px}.bee-c{right:9%;top:19%;width:25px}.hero-doodle{right:-140px}.section{padding:95px 0}.intro,.price-layout{grid-template-columns:1fr;gap:30px}.steps,.features{grid-template-columns:1fr}.step{min-height:0}.step-num{margin-bottom:35px}.section-head{margin-bottom:35px}.price-card{max-width:480px;transform:none}.cta{padding:110px 0}.cta .bee{opacity:.25;left:-40px}footer .wrap{flex-direction:column;text-align:center}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.bee{will-change:auto}}
 
-/* Micro-illustrations: a soft capsule with just two wing strokes + stripes. */
+:root{--yellow:#ffd23f;--ink:#201c13;--cream:#fffdf6;--muted:#706b5d;--line:#e9e3d4}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'Plus Jakarta Sans',sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit} .wrap{width:min(1160px,calc(100% - 64px));margin:auto}.nav{position:absolute;top:0;left:0;right:0;z-index:20}.nav-inner{height:94px;display:flex;align-items:center;justify-content:space-between}.brand{font-size:26px;font-weight:800;letter-spacing:-1.7px;display:flex;align-items:center;gap:10px}.brand svg{width:36px;height:36px}.navlinks{display:flex;align-items:center;gap:35px;font-size:13px;font-weight:700}.navlinks a:hover{text-decoration:underline;text-underline-offset:5px}.pill{border-radius:100px;padding:15px 23px;background:var(--ink);color:white;font-size:13px;font-weight:800;display:inline-flex;gap:12px;align-items:center;transition:transform .2s,background .2s}.pill:hover{transform:none;background:#42371c}.pill.light{background:var(--yellow);color:var(--ink)}.pill.light:hover{background:#f7c218}.hero{background:var(--yellow);min-height:100svh;position:relative;overflow:hidden;display:flex;align-items:center}.hero-inner{position:relative;z-index:2;padding:130px 0 100px;text-align:center}.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12px;font-weight:800;letter-spacing:.09em;text-transform:uppercase}.eyebrow:before{content:'';width:8px;height:8px;background:var(--ink);border-radius:50%}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(58px,8.5vw,126px);line-height:1.04;letter-spacing:-.085em;font-weight:800;max-width:1050px;margin:29px auto 28px}h1 em{font-style:normal;position:relative;white-space:nowrap}h1 em:after{content:'';position:absolute;left:2%;bottom:-6px;width:96%;height:8px;background:var(--ink);border-radius:50%;transform:rotate(-2deg)}.hero-desc{max-width:510px;margin:0 auto 30px;line-height:1.85;font-size:16px;color:#4d431f}.hero-actions{display:flex;align-items:center;justify-content:center;gap:20px}.tiny{font-size:12px;font-weight:700;color:#5b502b}.scrollnote{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);font-size:10px;letter-spacing:.18em;font-weight:800;display:flex;align-items:center;gap:12px}.scrollnote:after{content:'↓';font-size:20px}.bee{position:absolute;pointer-events:none;z-index:1;will-change:transform}.bee svg{width:100%;height:auto;overflow:visible}.bee-a{width:115px;top:21%;left:9%;transform:rotate(-19deg)}.bee-b{width:72px;right:12%;bottom:23%;transform:rotate(18deg)}.bee-c{width:38px;right:20%;top:23%;transform:rotate(25deg)}.doodle{position:absolute;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-dasharray:7 12;opacity:.48;pointer-events:none}.hero-doodle{width:320px;right:4%;top:21%}.section{padding:145px 0;position:relative;overflow:hidden}.section .kicker{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.14em;margin-bottom:25px}.section h2{font-size:clamp(40px,5vw,72px);letter-spacing:-.075em;line-height:1.12;font-weight:800}.section p{line-height:1.9;color:var(--muted);font-size:15px}.intro{display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:center}.intro h2{margin-bottom:0}.intro .copy{max-width:420px}.intro .copy p{font-size:18px}.outline-bee{position:absolute;width:145px;right:6%;bottom:30px;opacity:.12;transform:rotate(-16deg)}.yellow-section{background:#fff3c5}.section-head{max-width:700px;margin-bottom:65px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{background:var(--cream);border:1px solid #eadfbf;border-radius:19px;padding:37px 31px 42px;min-height:310px;position:relative;transition:transform .3s}.step:hover{transform:translateY(-7px)}.step-num{display:flex;align-items:center;justify-content:center;width:45px;height:45px;border:2px solid var(--ink);border-radius:50%;font-size:15px;font-weight:800;margin-bottom:53px}.step h3{font-size:22px;letter-spacing:-.055em;margin-bottom:13px}.step p{font-size:14px;margin:0}.flight-layer{position:absolute;inset:0;pointer-events:none;overflow:hidden}.flight-layer svg{width:100%;height:100%;position:absolute;inset:0}.flight-path{fill:none;stroke:#d1a42b;stroke-width:2.5;stroke-dasharray:6 12;stroke-linecap:round}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}.feature{padding:35px 30px 45px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}.feature .symbol{width:52px;height:52px;background:#fff0b0;border-radius:15px;display:flex;align-items:center;justify-content:center;margin-bottom:38px;font-size:25px}.feature h3{font-size:19px;letter-spacing:-.05em;margin-bottom:12px}.feature p{font-size:13px;margin:0}.pricing{background:var(--yellow)}.price-layout{display:grid;grid-template-columns:1fr 450px;gap:90px;align-items:center}.price-layout h2{margin-bottom:22px}.price-card{background:var(--cream);border:2px solid var(--ink);border-radius:20px;padding:40px;box-shadow:10px 10px 0 var(--ink);transform:rotate(1deg)}.price-card .top{font-size:13px;font-weight:800}.price{font-size:100px;line-height:1.2;letter-spacing:-.1em;font-weight:800;margin:10px 0}.price small{font-size:18px;letter-spacing:0}.price-card ul{list-style:none;padding:0;margin:22px 0 32px}.price-card li{font-size:13px;padding:10px 0;border-bottom:1px solid var(--line);font-weight:600}.price-card li:before{content:'✓';margin-right:12px;font-weight:800}.price-card .pill{justify-content:center;width:100%}.faq{max-width:850px;margin:auto}.faq h2{text-align:center;margin-bottom:60px}.faq details{border-bottom:1px solid var(--line);padding:25px 0}.faq summary{list-style:none;cursor:pointer;font-size:17px;font-weight:800;letter-spacing:-.03em;display:flex;justify-content:space-between;gap:20px}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:'+';font-size:26px;line-height:20px}.faq details[open] summary:after{content:'−'}.faq details p{margin:17px 40px 0 0}.cta{background:var(--ink);color:white;text-align:center;padding:135px 0;position:relative;overflow:hidden}.cta h2{font-size:clamp(45px,6.5vw,88px);line-height:1.1;letter-spacing:-.075em;margin-bottom:25px}.cta p{color:#c9c4b9;max-width:460px;margin:0 auto 30px}.cta .bee{width:120px;top:20%;left:8%;transform:rotate(-20deg)}.cta .bee svg{stroke:var(--yellow)}.reveal{opacity:0;transform:translateY(28px);transition:opacity .75s ease,transform .75s ease}.reveal.visible{opacity:1;transform:translateY(0)}@media(max-width:800px){.wrap{width:min(100% - 38px,1160px)}.nav-inner{height:75px}.navlinks a:not(.pill){display:none}.navlinks{gap:0}.navlinks .pill{padding:12px 16px;font-size:11px}.brand{font-size:23px}.hero-inner{padding:115px 0 100px}h1{font-size:clamp(52px,12vw,90px)}.hero-desc{font-size:14px}.bee-a{left:-20px;top:21%;width:65px}.bee-b{right:-8px;bottom:15%;width:55px}.bee-c{right:9%;top:19%;width:25px}.hero-doodle{right:-140px}.section{padding:95px 0}.intro,.price-layout{grid-template-columns:1fr;gap:30px}.steps,.features{grid-template-columns:1fr}.step{min-height:0}.step-num{margin-bottom:35px}.section-head{margin-bottom:35px}.price-card{max-width:480px;transform:none}.cta{padding:110px 0}.cta .bee{opacity:.25;left:-40px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.bee{will-change:auto}}
+
+
 .bee svg,.brand svg,.story-bee{color:var(--ink)}
 .bee svg{display:block;width:100%;height:100%;overflow:visible}
 .bee-wing{transform-box:fill-box;transform-origin:50% 92%;animation:wing-flick .105s ease-in-out infinite alternate}
@@ -10,7 +10,7 @@
 @keyframes wing-flick{from{transform:rotate(-20deg) scaleY(.76)}to{transform:rotate(19deg) scaleY(1.13)}}
 @keyframes wing-flick-right{from{transform:rotate(20deg) scaleY(.76)}to{transform:rotate(-19deg) scaleY(1.13)}}
 .bee-wing--right{animation-name:wing-flick-right}
-/* All lines in the hero come from the exact bee positions, not fixed decorations. */
+
 .hero{isolation:isolate}
 .hero-inner{z-index:4}
 .hero-flight-overlay{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden}
@@ -20,7 +20,7 @@
 .hero .bee-a{width:43px;height:34px}.hero .bee-b{width:35px;height:28px}.hero .bee-c{width:30px;height:24px}
 .hero .bee svg{animation:none}
 .hero .bee-inner{display:block;width:100%;height:100%;transform-origin:50% 50%}
-/* THE SITEHONEY WORKSHOP — full-height split hero + live website construction. */
+
 .hero{min-height:100svh;background:#ffd23f;isolation:isolate;overflow:hidden}
 .hero-inner{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:center;gap:clamp(18px,3.3vw,62px);width:min(1340px,calc(100% - 100px));padding:132px 0 90px;text-align:left;z-index:4}
 .hero-copy{position:relative;z-index:3;max-width:615px}
@@ -86,13 +86,11 @@
 @media(prefers-reduced-motion:reduce){.worker-bee,.hive-trails,.build-spark{display:none!important}.build-piece{transition:none}.draft-lines{display:none}.site-demo.is-resetting .demo-wipe{display:none}}
 
 
-/* Portfolio production line: three deliberately different example businesses.
-   The fixed outer browser stays in place while finished pages roll away. */
+
 .demo-reel{position:relative;height:89.4%;overflow:hidden;background:#f4f4f0;isolation:isolate}
 .demo-reel .site-demo{position:absolute;top:0;left:0;width:100%;height:100%;overflow:hidden;transform:translate3d(100%,0,0);will-change:transform;contain:layout paint}
 .demo-reel .site-demo:first-child{transform:translate3d(0,0,0)}
-/* A quiet, unlabelled progress strip belongs to each moving website, not the browser frame.
-   Its filled state exits with the finished page as the next empty track arrives. */
+
 .demo-build-track{position:absolute;left:0;right:0;bottom:0;height:5px;background:#e5e5e5;z-index:10;pointer-events:none}
 .demo-build-fill{height:100%;width:100%;background:#171717;transform:scaleX(0);transform-origin:left center;will-change:transform}
 
@@ -112,7 +110,7 @@
 .site-demo .draft-lines{opacity:.8}
 .site-demo .draft-lines span:nth-child(1){top:12%}.site-demo .draft-lines span:nth-child(2){top:32%}
 .site-demo .demo-copy{top:29%}
-/* Business consultancy — tailored corporate design. */
+
 .theme-consultancy{--brand:#243a50;--accent:#6791b0;--sub:#637486;--art-bg:#e0e9ee;--art-radius:6px;background:#fff}
 .theme-consultancy .demo-logo{font-size:clamp(11px,1.45vw,20px);letter-spacing:-.06em}
 .theme-consultancy .demo-links span:last-child{border-radius:3px}
@@ -124,7 +122,7 @@
 .consult-bars i:nth-child(1){height:28%}.consult-bars i:nth-child(2){height:42%}.consult-bars i:nth-child(3){height:38%}.consult-bars i:nth-child(4){height:75%}.consult-bars i:nth-child(5){height:90%;background:#243a50}
 .consult-stat strong{position:absolute;font-size:clamp(24px,4vw,52px);right:12%;top:21%;line-height:1;font-weight:500}
 .consult-stat span{font-size:clamp(6px,.75vw,10px);font-weight:700}
-/* Wellness — restrained, warm editorial direction, with a different layout. */
+
 .theme-wellness{--brand:#3a4940;--accent:#ad8e72;--sub:#77776b;--art-bg:#e3e3d2;--art-radius:55% 55% 4px 4px;background:#f7f5eb}
 .theme-wellness .demo-logo{font-size:clamp(16px,2.1vw,28px);font-weight:600;letter-spacing:-.1em}
 .theme-wellness .demo-title{font-weight:600;font-size:clamp(22px,3.2vw,43px);letter-spacing:-.072em;line-height:1.13}
@@ -137,7 +135,7 @@
 .well-hill-two{bottom:-20%;right:-29%;background:#8e9c88;transform:rotate(-18deg)}
 .well-leaf{position:absolute;bottom:3%;left:50%;width:8%;height:30%;background:#5a755d;border-radius:100% 0 100% 0;transform-origin:bottom center}
 .well-leaf.one{transform:rotate(-34deg)}.well-leaf.two{transform:rotate(8deg);height:40%}.well-leaf.three{transform:rotate(44deg)}
-/* Home improvements — crisp, energetic trades layout with architectural artwork. */
+
 .theme-trades{--brand:#1d3346;--accent:#f08c3e;--sub:#596b78;--art-bg:#c8e0ea;--art-radius:5px;background:#f8fbfd}
 .theme-trades .demo-logo{font-size:clamp(13px,1.6vw,22px);letter-spacing:-.075em}
 .theme-trades .demo-links span:last-child{background:#f08c3e;color:#172b37;font-weight:800}
@@ -153,7 +151,7 @@
 .build-house .window-one,.build-house .window-two{position:absolute;bottom:32%;width:19%;height:21%;background:#90becf;border:3px solid #304c5e}
 .build-house .window-one{left:15%}.build-house .window-two{right:15%}
 .build-ground{position:absolute;bottom:0;left:0;right:0;height:11%;background:#7198a0}
-/* Responsive illustrations remain entirely in the browser window. */
+
 @media(max-width:800px){
  .theme-consultancy .demo-logo{font-size:clamp(12px,3.6vw,19px)}
  .theme-wellness .demo-logo{font-size:clamp(15px,4vw,25px)}
@@ -166,8 +164,7 @@
 @media(prefers-reduced-motion:reduce){.demo-reel .site-demo{will-change:auto}}
 
 
-/* Construction choreography: oversized carried UI blocks, with a gentle drop.
-   No starbursts/plus signs. Three workers physically shove the reel rightward. */
+
 .build-spark{display:none!important}
 .worker-bee{z-index:8}
 .worker-cargo,.placed-block{
@@ -191,22 +188,22 @@
 .worker-bee.pushing .worker-cargo{opacity:0}
 .worker-bee.pushing{z-index:10}
 .worker-bee.pushing .worker-tilt svg{filter:drop-shadow(-1px 1px 0 rgba(28,25,17,.08))}
-/* Pieces land cleanly, without overshooting or emitting UI fireworks. */
+
 .build-piece{transition:opacity .35s ease-out,transform .50s cubic-bezier(.2,.83,.19,1);transform:translateY(6px) scale(.982)}
 .build-piece.is-built{transform:translateY(0) scale(1)}
 @media(prefers-reduced-motion:reduce){.placed-block{display:none}.worker-cargo{display:none}}
 
-/* Three-line, high-impact hero copy; fits beside the animated workshop. */
+
 .hero h1{font-size:clamp(51px,5.15vw,85px);letter-spacing:-.085em;line-height:1.09}
 @media(max-width:1050px){.hero h1{font-size:clamp(45px,5.2vw,69px)}}
 @media(max-width:800px){.hero h1{font-size:clamp(45px,9.5vw,67px)}}
 @media(max-width:420px){.hero h1{font-size:clamp(42px,10vw,51px)}}
-/* Prominent primary hero conversion button. */
+
 .hero-actions .hero-cta{padding:21px 30px;font-size:16px;font-weight:800;gap:12px;min-height:67px;line-height:1.25;justify-content:center;text-align:center;box-shadow:0 5px 0 rgba(32,28,19,.12)}
 .hero-cta-icon{width:21px;height:21px;flex:0 0 21px}
 @media(max-width:480px){.hero-actions .hero-cta{font-size:13px;padding:18px 17px;min-height:60px;gap:9px}.hero-cta-icon{width:19px;height:19px;flex-basis:19px}}
 
-/* SiteHoney polish: brighter progress, more hero impact, centred first-impression message. */
+
 .demo-build-track{height:6px;left:7px;right:7px;bottom:6px;border-radius:999px;background:rgba(32,28,19,.10);overflow:hidden}
 .demo-build-fill{border-radius:999px;background:var(--yellow)}
 .hero h1{font-size:clamp(59px,5.85vw,98px);line-height:1.055;letter-spacing:-.09em}
@@ -218,8 +215,7 @@
 @media(max-width:800px){.hero h1{font-size:clamp(51px,10.2vw,76px)}.intro-section .intro h2{font-size:clamp(38px,7.5vw,62px)}}
 @media(max-width:420px){.hero h1{font-size:clamp(46px,10.7vw,57px)}.intro-section .intro h2{font-size:clamp(36px,8.4vw,43px)}}
 
-/* October refinements: bottom-flush loading line, more air in hero lettering,
-   and a quieter heading scale in every following section. */
+
 .demo-build-track{left:0;right:0;bottom:0;height:6px;border-radius:999px;background:rgba(32,28,19,.10);overflow:hidden}
 .demo-build-fill{border-radius:999px;background:var(--yellow)}
 .hero h1{line-height:1.115;letter-spacing:-.078em}
@@ -230,7 +226,7 @@
 @media(max-width:800px){.intro-section .intro h2{font-size:clamp(34px,6.6vw,53px)}}
 @media(max-width:420px){.intro-section .intro h2{font-size:clamp(32px,7.65vw,39px)}}
 
-/* Refined typography: the hero remains the largest statement on the page. */
+
 :root{--muted:#514c42}
 .section h2{font-size:clamp(32px,3.95vw,55px);line-height:1.22;letter-spacing:-.057em}
 .story-panel h2{font-size:clamp(39px,4.95vw,71px);line-height:1.16;letter-spacing:-.065em}
@@ -245,7 +241,7 @@
 @media(max-width:800px){.intro-section .intro h2{font-size:clamp(31px,6.05vw,48px)}}
 @media(max-width:420px){.intro-section .intro h2{font-size:clamp(30px,7.15vw,37px)}}
 
-/* Three-step timeline: deliberately narrower than the full page, with generous margins. */
+
 .process-section{background:#fff8e6;padding:120px 0 130px;overflow:hidden}
 .process-container{width:min(950px,calc(100% - 72px));margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(58px,6vw,105px);align-items:center}
 .process-heading h2{font-size:clamp(29px,3.05vw,42px);letter-spacing:-.055em;line-height:1.26;font-weight:800;margin:0;max-width:415px}
@@ -284,7 +280,7 @@
 }
 @media(prefers-reduced-motion:reduce){.timeline-bee{display:none}.timeline-line-fill{height:100%}.process-number{background:var(--yellow)}}
 
-/* Latest refinements: a quiet, static process and a freely roaming bee. */
+
 .hive-trails,.hero-flight-overlay{display:none!important}
 .process-heading h2 span{color:var(--ink)}
 .process-section{position:relative;isolation:isolate}
@@ -299,7 +295,7 @@
 .process-flyer .bee-wing{animation-duration:.082s}
 .process-flyer .bee-wing--right{animation-duration:.09s}
 @keyframes process-bee-hover{from{transform:translateY(-2px)}to{transform:translateY(2px)}}
-/* Reduce the visual weight of all headings below the hero; loosen tracking. */
+
 .section h2{font-size:clamp(30px,3.6vw,50px);letter-spacing:-.036em;line-height:1.27}
 .intro-section .intro h2{font-size:clamp(30px,3.7vw,52px);letter-spacing:-.036em;line-height:1.28}
 .cta h2{font-size:clamp(34px,4.45vw,60px);letter-spacing:-.036em;line-height:1.24}
@@ -323,19 +319,18 @@
 }
 @media(prefers-reduced-motion:reduce){.process-flyer{display:none!important}}
 
-/* Process visitor: a live dotted wake, physically sampled from the bee's path. */
+
 .process-flight-map{opacity:1;overflow:visible;z-index:1}
 .process-flight-dot{fill:var(--ink);pointer-events:none}
 .process-flyer{z-index:3}
-/* The same deep warm black used in the hero headline, across site typography. */
+
 .section h2,.section h3,.process-heading h2,.process-step h3,.faq summary,.price,.price-card .top{color:var(--ink)}
 .cta h2{color:var(--cream)}
-footer{background:var(--ink)}
 .web-window{box-shadow:12px 13px 0 var(--ink)}
 @media(max-width:1050px){.web-window{box-shadow:9px 10px 0 var(--ink)}}
 @media(prefers-reduced-motion:reduce){.process-flight-map,.process-flyer{display:none!important}}
 
-/* Oct 18: expressive typography and softly dripping edge of the full-screen hero. */
+
 .hero{overflow:visible;margin-bottom:66px}
 .hero-honey-drip{position:absolute;left:0;bottom:-60px;width:100%;height:90px;z-index:5;pointer-events:none;display:block}
 .hero .hero-headline-line,.hero .hero-headline-hours{display:block;white-space:nowrap}
@@ -346,9 +341,8 @@ footer{background:var(--ink)}
 @media(max-width:800px){.hero{margin-bottom:49px}.hero-honey-drip{height:75px;bottom:-49px}.hero h1{font-size:clamp(51px,10.4vw,76px)}}
 @media(max-width:420px){.hero h1{font-size:clamp(43px,10.5vw,59px)}.hero .hero-headline-hours{font-size:1.20em}}
 
-/* October finishing pass: expressive, crafted details without UI clutter. */
-/* Stop the rectangular hero background early, so the vector honey contour
-   becomes the ACTUAL edge rather than a decoration glued below a straight cut. */
+
+
 .hero{background:transparent!important}
 .hero::before{content:"";position:absolute;inset:0 0 52px;background:var(--yellow);z-index:0;pointer-events:none}
 .hero{margin-bottom:108px}
@@ -378,13 +372,13 @@ footer{background:var(--ink)}
 @media(max-width:420px){.hero h1{font-size:clamp(42px,10.4vw,58px)}.hero .hero-headline-hours{font-size:1.28em}.faq details{padding:20px 17px;margin-right:5px;box-shadow:5px 5px 0 var(--ink)}.faq summary{font-size:14px}.faq details p{margin-right:12px}.sketch-hours path{stroke-width:3.2}}
 @media(prefers-reduced-motion:reduce){.journey-overlay{display:none}}
 
-/* SiteHoney v-next: one fluid honey lip, no circle around 24 hours. */
+
 .hero{margin-bottom:180px}
 .hero::before{bottom:64px}
 .hero-honey-drip{height:215px;bottom:-125px;z-index:5}
 .hero .hero-headline-hours{padding:0;margin:0;isolation:auto}
 .hero .hero-headline-hours::after,.hero h1 em::after{display:block!important;content:"";position:absolute;left:2%;bottom:-.09em;width:96%;height:.06em;background:var(--ink);border-radius:60% 40% 45% 65%;transform:rotate(-1.5deg)}
-/* Scroll-told timeline: spacious, sticky and cumulatively revealed. */
+
 .process-section{height:270svh;min-height:1680px;padding:0!important;background:#fff8e6;overflow:clip;position:relative;isolation:isolate}
 .process-stick{height:100svh;min-height:760px;position:sticky;top:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .process-container{width:min(1230px,calc(100% - 96px));grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:clamp(62px,7.2vw,126px);align-items:center}
@@ -429,13 +423,13 @@ footer{background:var(--ink)}
 }
 @media(prefers-reduced-motion:reduce){.process-section{height:auto;min-height:0;padding:90px 0!important}.process-stick{position:relative;height:auto}.process-step{opacity:1;transform:none;filter:none;transition:none}.timeline-line-fill{height:100%!important}.timeline-flyer{display:none}}
 
-/* Last optical tweaks: unbroken two-line process title and safe mobile bee corridor. */
+
 .process-heading h2{font-size:clamp(29px,2.7vw,36px);letter-spacing:-.05em;line-height:1.34}
 .process-first-line{white-space:nowrap}
 @media(max-width:800px){.process-heading h2{font-size:clamp(25px,4.7vw,33px)}}
 @media(max-width:420px){.process-heading h2{font-size:clamp(23px,6.15vw,26px);letter-spacing:-.056em}.timeline-flyer{width:27px;height:24px}}
 
-/* Large, editorial timeline — original SiteHoney softness, without brutalist treatments. */
+
 .process-container{
   width:min(1370px,calc(100% - 96px));
   grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);
@@ -453,7 +447,7 @@ footer{background:var(--ink)}
   white-space:nowrap;
 }
 .process-second-line{white-space:nowrap}
-/* A soft brush of honey-yellow sits *behind* the timeframe, not in a box. */
+
 .process-duration{
   position:relative;
   display:inline-block;
@@ -556,11 +550,11 @@ footer{background:var(--ink)}
   .process-step,.process-step:last-child{min-height:190px}
 }
 
-/* Dedicated phone-scale SVG retains organic rounded drips, never thin squashed sticks. */
+
 .hero-honey-drip--mobile{display:none}
 @media(max-width:800px){.hero-honey-drip:not(.hero-honey-drip--mobile){display:none}.hero-honey-drip--mobile{display:block}.hero-honey-drip--mobile>path:first-child{transform:translateY(-1px)}}
 
-/* Four generous, softly styled timeline steps: no brutalism or number halos. */
+
 .process-duration::after{display:none!important}
 .process-section{height:295svh;min-height:1780px}
 .process-container{width:min(1400px,calc(100% - 82px));grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:clamp(28px,3.3vw,62px)}
@@ -610,12 +604,11 @@ footer{background:var(--ink)}
   .process-step,.process-step:last-child{min-height:190px}
 }
 
-/* October 19: keep the top viewport an uninterrupted warm yellow. The
-   existing hero silhouette starts beyond the fold, as the next section enters. */
+
 .hero::before{bottom:0!important}
 @media(max-width:800px){.hero::before{bottom:12px!important}}
 
-/* Soft, editorial time milestones within the oversized four-step timeline. */
+
 .process-time{
   display:inline-flex;align-items:center;gap:12px;
   padding:7px 13px 8px 14px;
@@ -631,8 +624,7 @@ footer{background:var(--ink)}
 @media(max-width:1100px){.process-time{margin-bottom:7px;padding:6px 11px}.process-time strong{font-size:15px}.process-time span{font-size:9px}}
 @media(max-width:420px){.process-time{gap:7px;margin-bottom:5px;padding:5px 9px}.process-time strong{font-size:13px}.process-time span{font-size:8px;letter-spacing:.035em}}
 
-/* The whole yellow PRICING band is liquid honey: a gently wavering
-   top rim and the same organic, downward drip language as the hero. */
+
 .pricing{
   position:relative;isolation:isolate;overflow:visible!important;
   margin:0 0 170px;
@@ -677,47 +669,23 @@ footer{background:var(--ink)}
   .pricing-honey-mobile{height:150px;bottom:-117px}
 }
 
-/* October 19 finishing touches: a restrained floating nav and balanced hero edge. */
+
 .nav{position:fixed;inset:0 0 auto;top:0;z-index:100;pointer-events:none;transition:top .28s ease}
 .nav .nav-inner{pointer-events:auto;width:min(1340px,calc(100% - 100px));margin-inline:auto;min-height:94px;padding:0;transition:background .32s ease,border-radius .32s ease,padding .32s ease,min-height .32s ease,box-shadow .32s ease,width .32s ease,border-color .32s ease; border:2px solid transparent}
 .nav.is-scrolled{top:12px}
 .nav.is-scrolled .nav-inner{width:min(1340px,calc(100% - 48px));min-height:73px;height:73px;padding:0 25px;border-radius:999px;background:rgba(255,253,246,.96);border-color:var(--ink);box-shadow:none;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
 .nav .brand{white-space:nowrap}
 .nav.is-scrolled .navlinks .pill{padding:13px 21px}
-/* SVG's flat-to-drip seam sits exactly at hero bottom; it is no longer buried by the yellow panel. */
+
 .hero-honey-drip:not(.hero-honey-drip--mobile){bottom:-162px}
-/* Gentle marker pills with no redundant status text. */
+
 .process-time{gap:0;padding:8px 16px 9px;margin-bottom:11px;border:2px solid var(--ink)}
 .process-time strong{font-size:16px;font-weight:800;letter-spacing:-.03em;text-transform:none}
-/* High-contrast outlined tiles with a crisp, solid offset shadow. */
+
 .process-number{border:2px solid var(--ink)!important;box-shadow:5px 5px 0 var(--ink)!important}
 .process-step.is-passed .process-number{box-shadow:5px 5px 0 var(--ink)!important}
 :is(#included,#extra-services) .feature .symbol{border:1.75px solid var(--ink);box-shadow:5px 5px 0 var(--ink)}
 :is(#included,#extra-services) .feature .symbol svg{display:block;width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-/* Dedicated footer with a floating final CTA exactly across the section boundary. */
-.site-footer{position:relative;background:var(--ink);color:var(--cream);margin-top:170px;padding:0 0 30px;overflow:visible}
-.site-footer .footer-wrap{width:min(1340px,calc(100% - 100px));display:block}
-.footer-cta{position:relative;top:-150px;margin-bottom:-80px;min-height:300px;display:flex;align-items:center;justify-content:space-between;gap:50px;padding:54px clamp(40px,5.4vw,85px);background:var(--yellow);color:var(--ink);border-radius:32px;box-shadow:0 22px 56px rgba(16,13,7,.17);overflow:hidden}
-.footer-cta-content{max-width:700px;position:relative;z-index:1}
-.footer-cta-kicker{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:800;letter-spacing:.075em;text-transform:uppercase;margin-bottom:19px}
-.footer-cta-dot{width:9px;height:9px;border-radius:50%;background:var(--ink)}
-.footer-cta h2{color:var(--ink);font-size:clamp(36px,4.3vw,63px);line-height:1.13;letter-spacing:-.069em;margin:0 0 16px;font-weight:800}
-.footer-cta p{color:#4d421d;font-size:15px;line-height:1.7;max-width:520px;margin:0}
-.footer-cta-action{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:15px;flex:0 0 auto;min-width:265px;padding-top:34px}
-.footer-cta-action .pill{font-size:14px;padding:19px 27px;white-space:nowrap;justify-content:center}
-.footer-cta-note{font-size:11px;color:#67551f;font-weight:700;text-align:center}
-.footer-cta-bee{width:65px;height:53px;position:absolute;top:-40px;right:18px;transform:rotate(-15deg)}
-.footer-main{display:flex;align-items:start;justify-content:space-between;gap:70px;padding:20px 0 75px}
-.footer-identity .brand{display:inline-flex;align-items:center;gap:9px;font-size:32px;letter-spacing:-.07em;font-weight:800;color:var(--cream)}
-.footer-identity .brand svg{width:41px;height:35px;color:var(--cream)}
-.footer-brand-dot{color:var(--yellow)}
-.footer-identity p{font-size:14px;color:#c5bcaa;line-height:1.8;margin:19px 0 0}
-.footer-navigation{display:flex;gap:clamp(65px,8vw,135px)}
-.footer-column{display:flex;flex-direction:column;align-items:flex-start;gap:15px}
-.footer-column h3{font-size:13px;letter-spacing:.04em;margin:0 0 9px;font-weight:800;color:var(--cream)}
-.footer-column a,.footer-column span{color:#c5bcaa;font-size:13px;line-height:1.5}
-.footer-column a:hover{text-decoration:underline;text-underline-offset:4px;color:var(--yellow)}
-.footer-bottom{border-top:1px solid rgba(255,255,255,.17);padding:23px 0 0;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;color:#a49b8a;font-size:11px}
 @media(max-width:800px){
   .nav .nav-inner{width:calc(100% - 40px);min-height:75px;height:75px}
   .nav.is-scrolled{top:10px}
@@ -726,82 +694,29 @@ footer{background:var(--ink)}
   .hero-honey-drip--mobile{bottom:-150px}
   .process-time{padding:6px 12px;margin-bottom:7px}
   .process-time strong{font-size:14px}
-  .site-footer{margin-top:135px}
-  .site-footer .footer-wrap{width:calc(100% - 40px)}
-  .footer-cta{top:-112px;margin-bottom:-52px;padding:35px 32px;min-height:260px;gap:25px;flex-direction:column;align-items:flex-start;border-radius:25px}
-  .footer-cta h2{font-size:clamp(35px,6.2vw,48px)}
-  .footer-cta-action{min-width:0;align-items:flex-start;gap:10px;padding:0}
-  .footer-cta-bee{right:-65px;top:-75px;width:54px}
-  .footer-main{gap:35px;padding:5px 0 55px}
-  .footer-navigation{gap:40px}
 }
-@media(max-width:560px){
-  .footer-cta{top:-104px;margin-bottom:-48px;padding:34px 27px 36px;gap:24px}
-  .footer-cta h2{font-size:clamp(31px,8vw,44px)}
-  .footer-cta p{font-size:13px;line-height:1.65}
-  .footer-cta-action .pill{padding:16px 20px;font-size:12px}
-  .footer-main{display:flex;flex-direction:column;gap:38px}
-  .footer-navigation{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:17px}
-  .footer-column a,.footer-column span{overflow-wrap:anywhere;font-size:12px}
-  .footer-identity .brand{font-size:28px}
-  .footer-bottom{font-size:10px;line-height:1.7}
-}
-@media(max-width:560px){.footer-cta-bee{display:none}}
-@media(max-width:420px){.hero-honey-drip--mobile{bottom:-125px}.footer-cta{padding:29px 22px 32px}.footer-cta h2{font-size:31px}.footer-cta-kicker{font-size:10px}.nav.is-scrolled .brand{font-size:20px}.nav.is-scrolled .brand svg{width:28px;height:28px}}
+@media(max-width:420px){.hero-honey-drip--mobile{bottom:-125px}.nav.is-scrolled .brand{font-size:20px}.nav.is-scrolled .brand svg{width:28px;height:28px}}
 @media(prefers-reduced-motion:reduce){.nav,.nav .nav-inner{transition:none}}
 
-/* Gentle liquid transitions into and out of the cream four-step timeline. */
+
 .process-section{position:relative}
 .process-liquid-edge{position:absolute;left:0;width:100%;height:94px;display:block;pointer-events:none;z-index:3}
 .process-liquid-top{top:-1px}
 .process-liquid-bottom{bottom:-1px}
 .process-liquid-bottom--mobile{display:none}
-/* The ink contour is drawn above each liquid fill, directly on its curved edge. */
+
 .honey-contour{fill:none;stroke:var(--ink);stroke-width:3;stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke}
 @media(max-width:800px){.process-liquid-edge{height:65px}}
 @media(max-width:420px){.process-liquid-edge{height:52px}}
 
-/* Final phone-first CTA: minimal card outline, no drop shadow. */
-.footer-cta{border:2px solid var(--ink);box-shadow:none}
-.footer-cta-content{max-width:760px}
-.footer-cta h2{font-size:clamp(34px,3.8vw,58px);line-height:1.17;letter-spacing:-.062em}
-.footer-cta p{font-size:clamp(15px,1.23vw,18px);font-weight:650;max-width:600px}
-.footer-cta-action{padding-top:0}
-.footer-column a.footer-phone{font-size:clamp(17px,1.4vw,22px);font-weight:800;line-height:1.2;letter-spacing:-.02em;color:var(--cream);white-space:nowrap}
-.footer-column a.footer-phone:hover{color:var(--yellow)}
-@media(max-width:800px){.footer-cta{gap:25px}.footer-cta h2{font-size:clamp(33px,5.9vw,48px)}}
-@media(max-width:420px){.footer-cta h2{font-size:clamp(28px,8vw,35px)}.footer-cta p{font-size:14px}}
 
-/* Oct 19: phone-first contact details and a discrete floating WhatsApp shortcut. */
 .navlinks .pill .header-phone-icon{display:block;width:17px;height:17px;flex:0 0 17px}
 .navlinks .pill{gap:9px}
-.footer-cta-action{gap:16px}
-.footer-cta-action .footer-direct-call{display:inline-flex;align-items:center;justify-content:center;gap:11px;font-size:clamp(16px,1.25vw,19px);font-weight:800;color:var(--ink);text-decoration:none;white-space:nowrap;letter-spacing:-.03em}
-.footer-direct-call svg{width:20px;height:20px;flex:0 0 20px}
-.footer-direct-call:hover{text-decoration:underline;text-underline-offset:4px}
-/* Bee floats in the unused card corner, well away from headline and CTA. */
-.footer-cta-bee{top:19px;right:24px;width:51px;height:43px;transform:rotate(-13deg);z-index:1;pointer-events:none}
 
 
 
-
-@media(max-width:800px){.footer-cta-bee{display:none}}
-@media(max-width:560px){.footer-cta-action{align-items:flex-start;gap:14px}.footer-direct-call{justify-content:flex-start!important}}
-
-
-/* Use the supplied SiteHoney wordmark in both brand positions. */
 .brand-logo{display:block;width:auto;height:48px}
 .nav.is-scrolled .brand-logo{height:40px}
-.footer-identity .brand-logo{height:52px}
-
-
-
-
-
-
-/* The legal/sign-off row keeps its original split layout. */
-.footer-bottom{text-align:left}
-.footer-bottom>span:last-child{margin-left:auto;text-align:right}
 
 @media(max-width:800px){
   .brand-logo{height:40px}
@@ -825,28 +740,14 @@ footer{background:var(--ink)}
   .price{text-align:center;line-height:1}
   .price-description{text-align:center}
   .price-card .pill{margin-left:auto;margin-right:auto}
-  .footer-cta{align-items:center;justify-content:center;text-align:center}
-  .footer-cta-content{max-width:760px}
-  .footer-cta p{margin-left:auto;margin-right:auto}
-  .footer-cta-action{align-items:center;min-width:0}
-  .footer-direct-call{justify-content:center!important}
-  .footer-main{flex-direction:column;align-items:center;text-align:center}
-  .footer-identity{display:flex;flex-direction:column;align-items:center}
-  .footer-navigation{justify-content:center}
-  .footer-column{align-items:center;text-align:center}
-}
-@media(max-width:560px){
-  .footer-navigation{display:flex;flex-direction:column;align-items:center;gap:34px}
-  .footer-column{align-items:center}
-  .footer-identity .brand-logo{height:45px}
 }
 @media(max-width:420px){
   .process-stick{padding-top:82px}
 }
-/* Wing geometry is baked into the paths: no SVG transforms for mobile browsers to misplace. */
+
 .bee-wing{animation:none!important;transform:none!important;transform-origin:initial!important}
 
-/* Interface symbols are vector/CSS geometry, never platform emoji glyphs. */
+
 .ui-arrow{display:inline-block;width:1em;height:1em;vertical-align:-.12em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .window-chevron{display:flex;align-items:center;justify-content:center;width:15px;height:15px}
 .window-chevron .ui-arrow{width:13px;height:13px}
@@ -871,7 +772,7 @@ footer{background:var(--ink)}
   .theme-wellness .demo-logo{font-size:clamp(13px,3.4vw,19px)}
 }
 
-/* Compact desktop composition for ordinary laptop viewports. */
+
 @media(min-width:801px) and (max-width:1500px){
   .nav .nav-inner{width:min(1180px,calc(100% - 64px))}
   .nav.is-scrolled .nav-inner{width:min(1180px,calc(100% - 48px))}
@@ -897,10 +798,9 @@ footer{background:var(--ink)}
   .price-layout{grid-template-columns:minmax(0,1fr) minmax(360px,410px);gap:56px}
   .price{font-size:82px}
   .price-card{padding:34px}
-  .footer-cta{min-height:260px;padding:44px clamp(40px,4vw,60px)}
 }
 
-/* Keep laptop-sized desktops in the same visual proportion as a large monitor. */
+
 @media(min-width:1001px) and (max-width:2200px){
   .wrap{width:min(1160px,55vw)}
   .nav .nav-inner,.nav.is-scrolled .nav-inner{width:min(1340px,64vw)}
@@ -964,10 +864,6 @@ footer{background:var(--ink)}
   .price-card{padding:28px}
   .price-card li{font-size:12px}
   .faq{max-width:min(780px,52vw)}
-  .site-footer .footer-wrap{width:min(1340px,64vw)}
-  .footer-cta{min-height:240px;padding:38px clamp(34px,3vw,52px);gap:34px}
-  .footer-cta h2{font-size:clamp(32px,2.7vw,50px)}
-  .footer-main{gap:48px}
 }
 @media(min-width:1001px) and (max-width:1500px){
   .navlinks>a:not(.pill){display:none}
@@ -976,7 +872,7 @@ footer{background:var(--ink)}
   .hero-inner{padding-top:102px;padding-bottom:58px}
   .hive-stage{max-height:62svh}
 }
-/* Let the phone headline fill its column while leaving room for the CTA and site preview. */
+
 @media(max-width:800px){
   .hero h1{font-size:clamp(58px,18vw,88px);margin-bottom:14px}
   .hero-inner{gap:18px}
@@ -984,7 +880,7 @@ footer{background:var(--ink)}
 @media(max-width:420px){
   .hero-inner{padding-top:90px;padding-bottom:58px}
 }
-/* Oversized timeline promise with a rounded, neo-brutalist deadline badge. */
+
 .process-container{width:min(1500px,calc(100% - 72px));gap:clamp(38px,4vw,76px)}
 .process-timeline{min-height:min(90svh,900px)}
 .process-step,.process-step:last-child{grid-template-columns:88px minmax(0,1fr);gap:22px;min-height:clamp(170px,21svh,215px)}
@@ -1040,11 +936,11 @@ footer{background:var(--ink)}
   .process-step p{font-size:13px}
   .process-duration{box-shadow:4px 4px 0 var(--ink)}
 }
-/* Balance the space around the content grid and give the intro copy a little more room below. */
+
 #included{padding-top:clamp(80px,7vw,115px);padding-bottom:clamp(155px,13vw,220px)}
 #first-impression .intro p{margin-bottom:22px}
 @media(max-width:800px){#included{padding-top:78px;padding-bottom:135px}}
-/* Size the desktop story from the available panel, then let each step share it. */
+
 @media(min-width:801px){
   .process-stick{height:100svh;min-height:0}
   .process-container{
@@ -1074,7 +970,7 @@ footer{background:var(--ink)}
   .process-time{padding:clamp(2px,.5svh,7px) clamp(8px,1vw,13px);margin-bottom:clamp(2px,.5svh,10px)}
   .process-time strong{font-size:clamp(11px,1.2vw,17px)}
 }
-/* Keep the scroll reveal while fitting the heading and all four steps on a phone. */
+
 @media(max-width:800px){
   .process-section{height:290svh;min-height:1450px;padding:0!important}
   .process-stick{position:sticky;height:100svh;min-height:0;padding:0;overflow:hidden;align-items:stretch}
@@ -1115,7 +1011,7 @@ footer{background:var(--ink)}
   .process-container{height:auto;padding:0}
   .process-timeline{height:auto;display:flex;gap:24px}
 }
-/* Individual feature cards: clear separation, rounded edges and solid ink shadows. */
+
 :is(#included,#extra-services) .features{
   grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));
   gap:clamp(20px,2vw,28px);
@@ -1147,10 +1043,10 @@ footer{background:var(--ink)}
 }
 @media(prefers-reduced-motion:reduce){:is(#included,#extra-services) .feature{transition:none}}
 @media(max-width:600px){:is(#included,#extra-services) .feature{min-height:220px;padding:28px 25px 30px}:is(#included,#extra-services) .feature .symbol{margin-bottom:27px}}
-/* Keep the header CTA's original color hover, without an underline or shadow. */
+
 .navlinks .pill,.navlinks .pill:hover{box-shadow:none}
 .navlinks .pill:hover{text-decoration:none}
-/* Put the payment term in its own bright, outlined badge beside the price. */
+
 .price-head{display:flex;align-items:center;justify-content:flex-start;gap:34px;margin:10px 0 14px}
 .price-head .price{margin:0;line-height:1}
 .price-one-off{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;padding:9px 14px;border:2px solid var(--ink);border-radius:999px;background:var(--yellow);box-shadow:4px 4px 0 var(--ink);font-size:13px;font-weight:800;line-height:1;letter-spacing:.015em;transform:translateY(3px)}
@@ -1159,7 +1055,7 @@ footer{background:var(--ink)}
 .price-card .hosting-note{margin:18px 0 0;text-align:center;font-size:clamp(6.3px,1.95vw,8.1px);font-weight:700;line-height:1.5;letter-spacing:-.015em;white-space:nowrap;color:#57491c}
 ::selection{background:var(--ink);color:#fff}
 ::-moz-selection{background:var(--ink);color:#fff}
-/* Draw the FAQ marks on a fixed box so their visual centre matches the question. */
+
 .faq summary::after,.faq details[open] summary::after{
   content:"";display:block;flex:0 0 24px;width:24px;height:24px;padding:0;
   align-self:center;line-height:0;
@@ -1167,9 +1063,7 @@ footer{background:var(--ink)}
              linear-gradient(var(--ink),var(--ink)) center/2.5px 18px no-repeat;
 }
 .faq details[open] summary::after{background:linear-gradient(var(--ink),var(--ink)) center/18px 2.5px no-repeat}
-.footer-bottom a{color:inherit;text-decoration:underline;text-underline-offset:3px}
-.footer-bottom a:hover,.footer-bottom a:focus-visible{color:var(--yellow)}
-/* Larger hero headline with room for each complete line. */
+
 .hero .hero-headline-hours::after,.hero h1 em::after{display:none!important}
 @media(min-width:801px){
   .hero-inner{width:min(1600px,calc(100% - 72px));grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,3vw,64px)}
@@ -1179,14 +1073,14 @@ footer{background:var(--ink)}
 @media(max-width:800px){
   .hero h1{font-size:clamp(72px,23vw,120px);line-height:1.02}
 }
-/* Align the header container with the hero at every breakpoint. */
+
 @media(min-width:801px){
   .nav .nav-inner,.nav.is-scrolled .nav-inner{width:min(1600px,calc(100% - 72px))}
 }
 @media(max-width:800px){
   .nav .nav-inner,.nav.is-scrolled .nav-inner{width:min(100% - 40px,560px)}
 }
-/* Give the hero preview, supporting copy and primary action more presence. */
+
 .hero .hero-desc{width:100%;max-width:none;font-size:clamp(16px,1.15vw,19px);line-height:1.75}
 .hero-actions .hero-cta{min-height:68px;padding:20px 34px;font-size:16px;gap:12px}
 .hero-actions .hero-cta-icon{width:23px;height:23px;flex-basis:23px}
@@ -1201,7 +1095,7 @@ footer{background:var(--ink)}
 @media(max-width:380px){
   .hero-actions .hero-cta{padding-inline:18px;font-size:15px;gap:9px}
 }
-/* Larger preview and a wider hero action. */
+
 .hero-actions .hero-cta{padding-inline:52px;min-width:min(100%,390px)}
 @media(min-width:801px){
   .hero-inner{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,2.4vw,48px)}
@@ -1223,7 +1117,7 @@ body:not(.service-page) .hero-actions .hero-cta{min-width:min(100%,430px);paddin
 @media(max-width:800px){body:not(.service-page) .hero h1{font-size:clamp(42px,10.8vw,72px);line-height:1.1;margin-bottom:0}body:not(.service-page) .hero-desc{font-size:16px;line-height:1.75;margin-bottom:25px}body:not(.service-page) .hero-actions .hero-cta{min-width:0;padding-inline:24px}}
 body:not(.service-page) .hero-desc{width:var(--hero-headline-width,100%);max-width:100%}
 body:not(.service-page) .hero-actions .hero-cta{width:var(--hero-headline-width,100%);min-width:0;max-width:100%;padding-inline:20px}
-/* Match the Shopify page's yellow and black on the landing page. */
+
 body:not(.service-page){--yellow:#ffc901;--ink:#000}
 body:not(.service-page) .hero-desc{color:#000}
 body:not(.service-page) .pill,body:not(.service-page) .pill:hover{background:#000;color:#fff}
@@ -1240,13 +1134,13 @@ body:not(.service-page) :is(#included,#extra-services) .feature .symbol{backgrou
 .navlinks .services-menu-list a:hover,.navlinks .services-menu-list a:focus-visible{background:var(--yellow);text-decoration:none}
 .services-menu summary:focus-visible{outline:3px solid var(--ink);outline-offset:5px}
 @media(max-width:800px){.navlinks{gap:14px}.services-menu summary{font-size:12px}.services-menu-list{right:-100px;width:min(250px,calc(100vw - 32px))}}
-/* Make the full FAQ question card clickable and highlight the open answer. */
+
 .faq details{padding:0}
 .faq details[open]{background:#ffc901}
 .faq summary{padding:24px 25px;border-radius:14px}
 .faq details p{margin:0;padding:0 71px 27px 25px}
 @media(max-width:420px){.faq details{padding:0}.faq summary{padding:20px 17px}.faq details p{margin:0;padding:0 29px 23px 17px}}
-/* Keep Services centered independently of the logo and phone button. */
+
 .nav .nav-inner{position:relative}
 .navlinks .services-menu{position:absolute;left:50%;transform:translateX(-50%)}
 .services-menu-list{right:50%;transform:translateX(50%)}
@@ -1255,4 +1149,4 @@ body:not(.service-page) :is(#included,#extra-services) .feature .symbol{backgrou
 @media(max-width:600px){.nav .brand-logo,.nav.is-scrolled .brand-logo{height:28px}}
 @media(max-width:380px){.navlinks .pill span{display:none}.navlinks .pill,.nav.is-scrolled .navlinks .pill{padding:12px}}
 @media(min-width:801px){.navlinks>a.portal-login{display:inline-flex;white-space:nowrap}}
-@media(max-width:800px){.navlinks>a.portal-login,.footer-bottom>.portal-login-footer{display:none}}
+@media(max-width:800px){.navlinks>a.portal-login{display:none}}

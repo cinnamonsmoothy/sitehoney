@@ -1,0 +1,99 @@
+// The single footer implementation for every existing and future SiteHoney page.
+(() => {
+  if (customElements.get('site-footer')) return;
+  const services = [
+    ['/', 'Website Design'],
+    ['/google-business-profile/', 'Google Business Profile'],
+    ['/logo-brand-design/', 'Logo & Brand Design'],
+    ['/seo/', 'SEO'],
+    ['/work-email-setup/', 'Work Email Setup'],
+    ['/ai-chatbots/', 'AI Chatbots'],
+    ['/payment-integration/', 'Shopify Store']
+  ];
+  const sectors = [
+    ['recruitment-agencies', 'Recruitment Agencies', 'recruitment'],
+    ['trades-construction', 'Trades & Construction', 'trades'],
+    ['beauty-wellness', 'Beauty & Wellness', 'beauty & wellness'],
+    ['healthcare-care', 'Healthcare & Care', 'healthcare & care'],
+    ['property-estate-agents', 'Property & Estate Agents', 'property'],
+    ['food-hospitality', 'Food & Hospitality', 'food & hospitality'],
+    ['accountants-bookkeepers', 'Accountants & Bookkeepers', 'accountancy'],
+    ['cleaning-companies', 'Cleaning Companies', 'cleaning'],
+    ['solicitors-law-firms', 'Solicitors & Law Firms', 'legal services'],
+    ['security-companies', 'Security Companies', 'security'],
+    ['transport-logistics', 'Transport & Logistics', 'transport & logistics'],
+    ['consultants-professionals', 'Consultants & Professionals', 'consultancy']
+  ];
+  const escape = text => text.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;');
+  const path = location.pathname.replace(/index\.html$/, '').replace(/\/?$/, '/');
+  const sector = sectors.find(([slug]) => path === `/industries/${slug}/`);
+  const service = services.find(([href]) => href === path && href !== '/');
+  const homepageMessage = "Hi SiteHoney, I'm interested in getting a website built for my business. Can we have a quick 5-minute call to discuss it?";
+  const message = sector
+    ? homepageMessage.replace('a website', `a ${sector[2]} website`)
+    : service
+      ? `Hi SiteHoney, I'm interested in ${service[1]}. Can we have a quick chat?`
+      : homepageMessage;
+  const whatsapp = 'https://wa.me/447544821621?text=' + encodeURIComponent(message);
+  const links = entries => entries.map(([href, label]) => `<a href="${href}"${href === path ? ' aria-current="page"' : ''}>${escape(label)}</a>`).join('');
+
+  class SiteFooter extends HTMLElement {
+    connectedCallback() {
+      if (this.querySelector('footer')) return;
+      this.innerHTML = `<footer class="site-footer" aria-label="SiteHoney footer">
+        <div class="footer-wrap">
+          <div class="footer-cta">
+            <div class="footer-cta-content">
+              <h2>Your next chapter.<br>A sweeter website.</h2>
+              <p>Tell us about your business. We’ll take care of the website.</p>
+            </div>
+            <div class="footer-cta-action">
+              <a class="pill" href="${whatsapp}" target="_blank" rel="noopener noreferrer">Let’s talk about ${sector ? 'your website' : 'your business'}</a>
+              <a class="footer-direct-call" href="tel:+447544821621" aria-label="Call SiteHoney on 07544 821 621">07544 821 621</a>
+            </div>
+          </div>
+          <div class="footer-main">
+            <div class="footer-identity">
+              <a class="brand" href="/" aria-label="SiteHoney home"><img class="brand-logo" src="/assets/logo/sitehoney-brand-footer.svg" alt="SiteHoney" width="2172" height="724"></a>
+              <p>Sweet websites. Built fast.<br>Made for businesses going places.</p>
+            </div>
+            <nav class="footer-navigation" aria-label="Footer navigation">
+              <div class="footer-column footer-explore"><h3>Explore</h3>${links([['/#how', 'How It Works'], ['/#included', 'What’s Included'], ['/#pricing', 'Pricing']])}</div>
+              <div class="footer-column"><h3>Services</h3>${links(services)}</div>
+              <div class="footer-sectors">
+                <div class="footer-column"><h3>Sectors</h3>${links(sectors.filter((_, index) => index % 2 === 0).map(([slug, label]) => [`/industries/${slug}/`, label]))}</div>
+                <div class="footer-column"><h3 class="footer-second-sectors-heading">Sectors</h3>${links(sectors.filter((_, index) => index % 2 === 1).map(([slug, label]) => [`/industries/${slug}/`, label]))}</div>
+              </div>
+              <div class="footer-column footer-contact"><h3>Let’s talk</h3>
+                <a href="tel:+447544821621">07544 821 621</a>
+                <a href="${whatsapp}" target="_blank" rel="noopener noreferrer">Message us on WhatsApp</a>
+                <a href="mailto:hello@sitehoney.co.uk">hello@sitehoney.co.uk</a>
+                <span>UK-based website design</span>
+              </div>
+            </nav>
+          </div>
+          <div class="footer-bottom">
+            <span>© <span id="year">${new Date().getFullYear()}</span> SiteHoney. All rights reserved.</span>
+            <a href="https://app.sitehoney.co.uk">Login</a>
+            ${links([['/terms/', 'Terms & Conditions']])}
+            <span>Made with a little buzz.</span>
+          </div>
+        </div>
+      </footer>`;
+    }
+  }
+  customElements.define('site-footer', SiteFooter);
+  // Pages using the shared navigation automatically get this footer as well.
+  if (!document.querySelector('site-footer')) {
+    const footer = document.createElement('site-footer');
+    const shortcut = document.querySelector('.floating-whatsapp');
+    if (shortcut) shortcut.before(footer);
+    else document.body.append(footer);
+  }
+  if (!document.querySelector('link[href*="/assets/footer.css"]')) {
+    const stylesheet = document.createElement('link');
+    stylesheet.rel = 'stylesheet';
+    stylesheet.href = '/assets/footer.css?v=shared-footer';
+    document.head.append(stylesheet);
+  }
+})();

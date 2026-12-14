@@ -49,7 +49,7 @@ def build_sector(sector, recruitment, render):
     )
     page = render(data)
     page = page.replace('Recruitment Agency Website Design | SiteHoney', escape(sector['name']) + ' Website Design | SiteHoney')
-    message = 'https://wa.me/447544821621?text=' + quote(f"Hi SiteHoney, I'd like help creating my {sector['title'].lower()} website. Can we have a quick chat?")
+    message = 'https://wa.me/447544821621?text=' + quote(f"Hi SiteHoney, I'm interested in getting a {sector['title'].lower()} website built for my business. Can we have a quick 5-minute call to discuss it?")
     page = re.sub(r'https://wa\.me/447544821621\?text=[^"\s]+', lambda _: message, page)
     page = page.replace('Good people.<br>Great connections.', sector['note'])
     page = page.replace('Built for both sides<br>of the conversation.', 'Make the right<br>first impression.')
@@ -79,7 +79,6 @@ def build_sector(sector, recruitment, render):
     page = page.replace('your agency’s', 'your business’s').replace('your agency.', 'your business.').replace('your agency<', 'your business<')
     page = page.replace('Tell us about your agency', 'Tell us about your business').replace('Let’s talk about your agency', 'Let’s talk about your business')
     page = page.replace('How we build your agency website', 'How we build your business website')
-    # The shared footer should return to this page's own sections.
     page = page.replace('/industries/recruitment-agencies/#', f"/industries/{sector['slug']}/#")
     page = page.replace('<a href="/industries/recruitment-agencies/">Recruitment Agencies</a>', f'<a href="/industries/{sector["slug"]}/">{escape(sector["name"])}</a>')
     return page

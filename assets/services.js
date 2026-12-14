@@ -1,5 +1,4 @@
 (() => {
-  document.getElementById('year').textContent=new Date().getFullYear();
   const reduced=matchMedia('(prefers-reduced-motion:reduce)');
   const reveals=document.querySelectorAll('.reveal');
   if('IntersectionObserver' in window && !reduced.matches){

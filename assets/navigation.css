@@ -1,4 +1,4 @@
-/* Shared navigation for the homepage, services and industry pages. */
+
 .nav .nav-menus {
   position: absolute;
   left: 50%;
@@ -20,7 +20,7 @@
 .sector-card-link { text-decoration: none; }
 .sector-card-link:focus-visible { outline: 3px solid var(--ink); outline-offset: -6px; }
 
-/* Two compact rows keep both menus readable alongside the logo and contact link. */
+
 @media (max-width: 700px) {
   .nav .nav-inner, .nav.is-scrolled .nav-inner {
     display: grid;
@@ -61,7 +61,7 @@
   html { scroll-padding-top: 130px; }
 }
 
-/* Share the process fade and restore the menu with the same easing. */
+
 #site-nav { transition: opacity .22s ease, visibility 0s, top .3s ease; }
 #site-nav:is(.is-pricing-hidden, .is-process-hidden) {
   opacity: 0 !important;
@@ -73,34 +73,27 @@
   #site-nav, #site-nav:is(.is-pricing-hidden, .is-process-hidden) { transition: none; }
 }
 
-/* Keep the complete sector list usable on short screens and mobile. */
+
 .nav .industries-menu .services-menu-list { max-height: min(70svh, 560px); overflow-y: auto; overscroll-behavior-y: contain; width: min(330px, calc(100vw - 40px)); }
 
-/* Display the supplied master logo, trimming its transparent canvas in CSS. */
+
 .nav .brand-logo,
-.nav.is-scrolled .brand-logo,
-.footer-identity .brand-logo {
+.nav.is-scrolled .brand-logo{
   width: 180px;
   height: 41px;
   object-fit: cover;
   object-position: center 64%;
 }
 .nav .brand { display: flex; align-items: center; align-self: center; line-height: 0; }
-/* Solid artwork spans y=165–561 in the 724px source canvas. */
+
 .nav .brand-logo, .nav.is-scrolled .brand-logo { object-position: center 50%; }
 .nav.is-scrolled .brand-logo { width: 162px; height: 37px; }
-.footer-identity .brand {
-  background: transparent;
-  padding: 10px 14px;
-}
-.footer-identity .brand-logo { width: 198px; height: 45px; }
 @media (max-width: 700px) {
   .nav .brand-logo,
   .nav.is-scrolled .brand-logo { width: 134px; height: 31px; }
-  .footer-identity .brand-logo { width: 180px; height: 41px; }
 }
 
-/* Canonical WhatsApp shortcut for every page: homepage colours and press effect. */
+
 .floating-whatsapp {
   position: fixed;
   right: 25px;
@@ -131,17 +124,4 @@
 @media (prefers-reduced-motion: reduce) {
   .floating-whatsapp { transition: none; }
   .floating-whatsapp:is(:hover, :active) { transform: none; }
-}
-
-/* Footer links stay clean, including the CTA phone number and legal links. */
-.site-footer a,
-.site-footer a:hover,
-.site-footer a:focus-visible { text-decoration: none; }
-.site-footer .footer-cta-action .footer-direct-call {
-  transition: color .18s ease;
-}
-.site-footer .footer-cta-action .footer-direct-call:hover,
-.site-footer .footer-cta-action .footer-direct-call:focus-visible {
-  color: var(--pink, #f58acb);
-  text-decoration: none;
 }

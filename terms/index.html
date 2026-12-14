@@ -33,8 +33,6 @@
     ul{margin:0;padding-left:22px}
     li+li{margin-top:8px}
     .agreement{border-top:1px solid var(--line);padding-top:28px;font-weight:700}
-    footer{background:#17140f;color:#fffdf6;padding:26px 24px;text-align:center;font-size:13px}
-    footer a{color:inherit;text-underline-offset:3px}
     .terms-flight{position:absolute;top:0;bottom:0;left:calc(100% + 36px);width:clamp(46px,calc(50vw - 416px),240px);pointer-events:none;overflow:visible}
     .terms-flight-track{display:block;width:100%;height:100%;overflow:visible}
     .terms-flight-trail{fill:none;stroke:var(--ink);stroke-width:2.4;stroke-linecap:round;stroke-dasharray:1 10;opacity:.48}
@@ -44,7 +42,8 @@
     @media(max-width:600px){.site-header{padding:18px 24px}.site-header img{width:160px}main{padding:48px 0 72px}section{padding:24px 0 22px}}
     @media(prefers-reduced-motion:reduce){.terms-flight{display:none}}
   </style>
-<link rel="stylesheet" href="../assets/terms-editorial.css"><script src="../assets/clean-urls.js" defer></script><link rel="stylesheet" href="../assets/vendor/lenis.css"><script src="../assets/vendor/lenis.min.js" defer></script><script src="../assets/smooth-scroll.js?v=gentler-glide" defer></script><style>.site-header img{width:180px;height:41px;object-fit:cover;object-position:center 64%;}</style></head>
+<link rel="stylesheet" href="../assets/terms-editorial.css"><script src="../assets/clean-urls.js" defer></script><link rel="stylesheet" href="../assets/vendor/lenis.css"><script src="../assets/vendor/lenis.min.js" defer></script><script src="../assets/smooth-scroll.js?v=gentler-glide" defer></script><style>.site-header img{width:180px;height:41px;object-fit:cover;object-position:center 64%;}</style><link rel="stylesheet" href="/assets/footer.css?v=shared-footer">
+</head>
 <body>
   <header class="site-header"><a href="/" aria-label="SiteHoney home"><img src="../assets/logo/sitehoney-brand.svg" alt="SiteHoney"></a></header>
   <main>
@@ -142,7 +141,8 @@
 
     <p class="agreement">By completing payment, you confirm that you have read and agreed to these Terms &amp; Conditions.</p>
   </main>
-  <footer><a href="/">Back to SiteHoney</a></footer>
+  <site-footer></site-footer>
+<script src="/assets/footer.js?v=shared-footer"></script>
   <script>
     (() => {
       const flight = document.querySelector('.terms-flight');

@@ -1,3 +1,10 @@
+// Every page using shared navigation also receives the global footer.
+if (!document.querySelector('script[src*="/assets/footer.js"]')) {
+  const footerScript = document.createElement('script');
+  footerScript.src = '/assets/footer.js?v=shared-footer';
+  document.body.append(footerScript);
+}
+
 (() => {
   const navigation = document.querySelector('#site-nav');
   if (!navigation) return;

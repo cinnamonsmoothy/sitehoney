@@ -93,7 +93,7 @@ def shared(markup):
 
 def build(industry):
     url = 'https://wa.me/447544821621?text=' + quote(
-        "Hi SiteHoney, I'd like help creating my recruitment website. Can we have a quick chat?"
+        "Hi SiteHoney, I'm interested in getting a recruitment website built for my business. Can we have a quick 5-minute call to discuss it?"
     )
 
     def cta(label, classes='pill'):
@@ -114,12 +114,7 @@ def build(industry):
         for i, (title, copy) in enumerate(industry['steps'])
     )
     process = process[:start] + steps + '\n' + process[end:]
-    footer = shared(SHARED['FOOTER'])
-    footer = footer.replace('href="/#pricing"', 'href="#pricing"')
-    footer = footer.replace('5 minute phone call.<br>Website live tomorrow.', 'Your next chapter.<br>A sweeter website.')
-    footer = footer.replace("It's that simple. What are you waiting for?", 'Tell us about your agency. We’ll take care of the website.')
-    footer = re.sub(r'<a class="pill".*?</a>', lambda _: cta('Let’s talk about your agency'), footer, count=1, flags=re.S)
-    footer = footer.replace('<h3>Explore</h3>', '<h3>Explore</h3><a href="/industries/recruitment-agencies/">Recruitment Agencies</a>')
+    footer = SHARED['FOOTER']
     cards = ''.join(
         f'<div class="feature"><div class="symbol" aria-hidden="true">{SHARED["icon"](icon)}</div>'
         f'<h3>{escape(title)}</h3><p>{escape(copy)}</p></div>'
@@ -194,7 +189,8 @@ def build(industry):
   <link rel="stylesheet" href="/assets/services.css">
   <link rel="stylesheet" href="/assets/home-editorial.css?v=shared-pricing-section">
   <link rel="stylesheet" href="/assets/service-editorial.css">
-  <link rel="stylesheet" href="/assets/navigation.css?v=footer-link-hover">
+  <link rel="stylesheet" href="/assets/footer.css?v=shared-footer">
+  <link rel="stylesheet" href="/assets/navigation.css?v=shared-footer">
   <link rel="stylesheet" href="/assets/industries.css?v=hero-image-loading">
   <script src="/assets/clean-urls.js" defer></script>
   <script src="/assets/navigation.js?v=hover-menus" defer></script><link rel="stylesheet" href="/assets/vendor/lenis.css"><script src="/assets/vendor/lenis.min.js" defer></script><script src="/assets/smooth-scroll.js?v=gentler-glide" defer></script>
