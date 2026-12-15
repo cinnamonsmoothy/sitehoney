@@ -15,41 +15,70 @@ if (!document.querySelector('script[src*="/assets/footer.js"]')) {
   const pricingSections = [...document.querySelectorAll('section.pricing, section#pricing')];
   const stepSections = [...document.querySelectorAll('section.process-section, section:has(.process-timeline)')];
 
+  let visibilityFrame = 0;
+  let mobileStepsHidden = false;
+  let mobileHeaderTop = 0;
+  let mobileHeaderBottom = 84;
+
+  function measureHeader() {
+    // Measure only on layout changes, never on each touch-scroll event.
+    mobileHeaderTop = parseFloat(getComputedStyle(navigation).top) || 0;
+    mobileHeaderBottom = mobileHeaderTop + navigation.offsetHeight;
+  }
+
   function updateVisibility() {
-    let pinned = false;
-    if (sticky) {
-      const style = getComputedStyle(sticky);
-      const bounds = process.getBoundingClientRect();
-      const top = parseFloat(style.top) || 0;
-      pinned = style.position === 'sticky' && bounds.top <= top &&
-        bounds.bottom > top + sticky.getBoundingClientRect().height;
-    }
-    const pricingVisible = pricingSections.some(section => {
-      const bounds = section.getBoundingClientRect();
+    visibilityFrame = 0;
+    let processHidden = false;
+    let pricingHidden = false;
+    if (mobileViewport.matches) {
+      // A small dead band prevents the slide reversing around a boundary.
+      const buffer = mobileStepsHidden ? 16 : 0;
+      const bottomThreshold = mobileHeaderTop + (mobileStepsHidden ? 0 : 16);
+      mobileStepsHidden = stepSections.some(section => {
+        const bounds = section.getBoundingClientRect();
+        return bounds.top <= mobileHeaderBottom + buffer && bounds.bottom > bottomThreshold;
+      });
+      processHidden = mobileStepsHidden;
+    } else {
+      mobileStepsHidden = false;
+      if (sticky) {
+        const style = getComputedStyle(sticky);
+        const bounds = process.getBoundingClientRect();
+        const top = parseFloat(style.top) || 0;
+        processHidden = style.position === 'sticky' && bounds.top <= top &&
+          bounds.bottom > top + sticky.getBoundingClientRect().height;
+      }
       const header = navigation.getBoundingClientRect();
       const line = header.top + header.height / 2;
-      return bounds.top <= line && bounds.bottom > line;
-    });
-    // Use the resting header bounds: animated transforms must not change the trigger.
-    const mobileHeaderTop = parseFloat(getComputedStyle(navigation).top) || 0;
-    const mobileHeaderBottom = mobileHeaderTop + navigation.offsetHeight;
-    const mobileStepsVisible = mobileViewport.matches && stepSections.some(section => {
-      const bounds = section.getBoundingClientRect();
-      return bounds.top <= mobileHeaderBottom && bounds.bottom > mobileHeaderTop;
-    });
-    const processHidden = mobileViewport.matches ? mobileStepsVisible : pinned;
-    const pricingHidden = !mobileViewport.matches && pricingVisible;
+      pricingHidden = pricingSections.some(section => {
+        const bounds = section.getBoundingClientRect();
+        return bounds.top <= line && bounds.bottom > line;
+      });
+    }
     navigation.classList.toggle('is-scrolled', scrollY > 36);
     navigation.classList.toggle('is-process-hidden', processHidden);
     navigation.classList.toggle('is-pricing-hidden', pricingHidden);
-    navigation.inert = processHidden || pricingHidden;
-    if (navigation.inert) closeMenus();
+    const hidden = processHidden || pricingHidden;
+    if (navigation.inert !== hidden) {
+      navigation.inert = hidden;
+      if (hidden) closeMenus();
+    }
   }
-  addEventListener('scroll', updateVisibility, { passive: true });
-  addEventListener('resize', updateVisibility, { passive: true });
-  addEventListener('pageshow', updateVisibility);
-  document.fonts?.ready.then(updateVisibility);
+  function scheduleVisibility() {
+    if (!visibilityFrame) visibilityFrame = requestAnimationFrame(updateVisibility);
+  }
+  function refreshHeader() {
+    measureHeader();
+    scheduleVisibility();
+  }
+  addEventListener('scroll', scheduleVisibility, { passive: true });
+  addEventListener('resize', refreshHeader, { passive: true });
+  addEventListener('pageshow', refreshHeader);
+  document.fonts?.ready.then(refreshHeader);
+  if ('ResizeObserver' in window) new ResizeObserver(refreshHeader).observe(navigation);
+  measureHeader();
   updateVisibility();
+
 
 
   function closeMenus(except) {
@@ -161,6 +190,6 @@ if (!document.querySelector('script[src*="/assets/footer.js"]')) {
   });
   mobileViewport.addEventListener('change', () => {
     if (!mobileViewport.matches) closeMobileMenu();
-    updateVisibility();
+    refreshHeader();
   });
 })();

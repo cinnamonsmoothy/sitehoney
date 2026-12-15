@@ -254,16 +254,19 @@
 /* Mobile masthead leaves upward and returns downward, keeping its opacity. */
 @media (max-width: 800px) {
   #site-nav {
-    transform: translateY(0);
+    transform: translate3d(0, 0, 0);
+    will-change: transform;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
     opacity: 1;
     visibility: visible;
-    transition: transform .28s cubic-bezier(.22,.8,.25,1), visibility 0s;
+    transition: transform .32s cubic-bezier(.2,.7,.2,1), visibility 0s;
   }
   #site-nav:is(.is-pricing-hidden, .is-process-hidden) {
-    transform: translateY(calc(-100% - 12px));
+    transform: translate3d(0, calc(-100% - 12px), 0);
     opacity: 1 !important;
     visibility: hidden !important;
-    transition: transform .28s cubic-bezier(.22,.8,.25,1), visibility 0s .28s;
+    transition: transform .32s cubic-bezier(.2,.7,.2,1), visibility 0s .32s;
   }
 }
 @media (max-width: 800px) and (prefers-reduced-motion: reduce) {
