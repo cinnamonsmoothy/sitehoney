@@ -30,10 +30,12 @@ if (!document.querySelector('script[src*="/assets/footer.js"]')) {
       const line = header.top + header.height / 2;
       return bounds.top <= line && bounds.bottom > line;
     });
-    const header = navigation.getBoundingClientRect();
+    // Use the resting header bounds: animated transforms must not change the trigger.
+    const mobileHeaderTop = parseFloat(getComputedStyle(navigation).top) || 0;
+    const mobileHeaderBottom = mobileHeaderTop + navigation.offsetHeight;
     const mobileStepsVisible = mobileViewport.matches && stepSections.some(section => {
       const bounds = section.getBoundingClientRect();
-      return bounds.top <= header.bottom && bounds.bottom > header.top;
+      return bounds.top <= mobileHeaderBottom && bounds.bottom > mobileHeaderTop;
     });
     const processHidden = mobileViewport.matches ? mobileStepsVisible : pinned;
     const pricingHidden = !mobileViewport.matches && pricingVisible;

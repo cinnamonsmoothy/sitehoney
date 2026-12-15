@@ -250,3 +250,22 @@
     pointer-events: none;
   }
 }
+
+/* Mobile masthead leaves upward and returns downward, keeping its opacity. */
+@media (max-width: 800px) {
+  #site-nav {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+    transition: transform .28s cubic-bezier(.22,.8,.25,1), visibility 0s;
+  }
+  #site-nav:is(.is-pricing-hidden, .is-process-hidden) {
+    transform: translateY(calc(-100% - 12px));
+    opacity: 1 !important;
+    visibility: hidden !important;
+    transition: transform .28s cubic-bezier(.22,.8,.25,1), visibility 0s .28s;
+  }
+}
+@media (max-width: 800px) and (prefers-reduced-motion: reduce) {
+  #site-nav, #site-nav:is(.is-pricing-hidden, .is-process-hidden) { transition: none; }
+}
