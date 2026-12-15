@@ -33,7 +33,8 @@ if (!document.querySelector('script[src*="/assets/footer.js"]')) {
     if (mobileViewport.matches) {
       // A small dead band prevents the slide reversing around a boundary.
       const buffer = mobileStepsHidden ? 16 : 0;
-      const bottomThreshold = mobileHeaderTop + (mobileStepsHidden ? 0 : 16);
+      // Return while the steps still have room below the header, before the next title arrives.
+      const bottomThreshold = mobileHeaderBottom + 64 + (mobileStepsHidden ? 0 : 16);
       mobileStepsHidden = stepSections.some(section => {
         const bounds = section.getBoundingClientRect();
         return bounds.top <= mobileHeaderBottom + buffer && bounds.bottom > bottomThreshold;

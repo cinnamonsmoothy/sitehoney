@@ -1149,7 +1149,7 @@ body:not(.service-page) :is(#included,#extra-services) .feature .symbol{backgrou
 @media(max-width:380px){.navlinks .pill span{display:none}.navlinks .pill,.nav.is-scrolled .navlinks .pill{padding:12px}}
 @media(min-width:801px){.navlinks>a.portal-login{display:inline-flex;white-space:nowrap}}
 @media(max-width:800px){.navlinks>a.portal-login{display:none}}
-</style><link rel="stylesheet" href="assets/home-editorial.css?v=homepage-feature-wave"><script src="assets/clean-urls.js" defer></script><link rel="stylesheet" href="assets/navigation.css?v=touch-header-motion-final"><script src="assets/navigation.js?v=touch-header-motion-final" defer></script><link rel="stylesheet" href="assets/vendor/lenis.css"><script src="assets/vendor/lenis.min.js" defer></script><script src="assets/smooth-scroll.js?v=gentler-glide" defer></script><link rel="stylesheet" href="/assets/footer.css?v=sector-cta-divider">
+</style><link rel="stylesheet" href="assets/home-editorial.css?v=homepage-feature-wave"><script src="assets/clean-urls.js" defer></script><link rel="stylesheet" href="assets/navigation.css?v=touch-header-motion-final"><script src="assets/navigation.js?v=earlier-step-return" defer></script><link rel="stylesheet" href="assets/vendor/lenis.css"><script src="assets/vendor/lenis.min.js" defer></script><script src="assets/smooth-scroll.js?v=gentler-glide" defer></script><link rel="stylesheet" href="/assets/footer.css?v=sector-cta-divider">
 </head><body class="home-page">
 <svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true" focusable="false">
 <symbol id="bee" viewBox="0 0 96 78">
@@ -1902,7 +1902,8 @@ function updateStory(now=performance.now()){
   });
   timelineFill.style.height=(p*100)+'%';
   if(reduceMotion||!pathLength){timelineFlyer.style.opacity='0';return;}
-  const show=bounds.top<innerHeight*.85&&bounds.bottom>innerHeight*.18;
+  // Let the bee leave naturally with the section instead of fading early.
+  const show=bounds.top<innerHeight*.85&&bounds.bottom>0;
   timelineFlyer.style.opacity=show?'1':'0';
   if(!show){dots.forEach(dot=>dot.style.opacity='0');storyFrameTime=0;return;}
   // Stretch the flight over the entire sticky scroll, finishing near the exit.

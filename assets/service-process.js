@@ -84,7 +84,8 @@ function updateStory(now=performance.now()){
   });
   timelineFill.style.height=(p*100)+'%';
   if(reduceMotion||!pathLength){timelineFlyer.style.opacity='0';return;}
-  const show=bounds.top<innerHeight*.85&&bounds.bottom>innerHeight*.18;
+  // Let the bee leave naturally with the section instead of fading early.
+  const show=bounds.top<innerHeight*.85&&bounds.bottom>0;
   timelineFlyer.style.opacity=show?'1':'0';
   if(!show){dots.forEach(dot=>dot.style.opacity='0');storyFrameTime=0;return;}
   // Stretch the flight over the entire sticky scroll, finishing near the exit.
