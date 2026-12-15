@@ -408,3 +408,10 @@ body.home-page #included .feature.benefit-card:hover {
 .refine-pencil .pencil-point {left:0;top:89px;width:20px;height:22px;border:0;background:none;clip-path:none;}
 .refine-pencil .pencil-point::before {inset:0;background:#e9bf86;clip-path:polygon(2px 0,18px 0,10px 17px);}
 .refine-pencil .pencil-point::after {left:0;right:0;bottom:0;height:7px;background:var(--ink);border:0;}
+/* Fine badge rims keep the offset hard shadow visually separate. */
+.feature-illustration :is(.refine-approved,.domain-success) {
+ border:0;box-shadow:3px 3px 0 var(--ink);
+}
+.feature-illustration :is(.refine-approved,.domain-success)::before {
+ inset:1.5px;border:0;
+}
