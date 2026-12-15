@@ -211,7 +211,7 @@
     min-height: 84px;
     padding: 16px 20px;
     border: 0;
-    border-bottom: 1px solid #000;
+    border-bottom: 3px solid #000;
     border-radius: 0;
     background: #fff9ef;
     box-shadow: none;
@@ -231,7 +231,7 @@
     gap: 8px;
   }
   .mobile-menu-toggle span { width: 30px; height: 2px; border-radius: 0; }
-  .mobile-menu-header { min-height: 84px; padding: 16px 20px; border-bottom: 1px solid #000; }
+  .mobile-menu-header { min-height: 84px; padding: 16px 20px; border-bottom: 3px solid #000; }
   .mobile-menu-close { background: transparent; border: 0; border-radius: 0; padding: 6px; }
   .mobile-menu-close svg { width: 30px; height: 30px; }
 }
