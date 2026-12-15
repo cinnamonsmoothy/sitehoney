@@ -342,3 +342,6 @@ body.industry-page .process-liquid-top > path:first-child { fill: var(--cream); 
   .industry-page .industry-blog-section { --industry-wave-from: var(--yellow); padding-top: 110px; }
   .industry-page .process-liquid-bottom { display: none; }
 }
+
+/* The FAQ cutout must match the white related-services section above it. */
+body.industry-page .faq-wave-cutout { fill: #fff; }
