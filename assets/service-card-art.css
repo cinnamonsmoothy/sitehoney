@@ -1,0 +1,153 @@
+/* Hero artwork adapted for cards. Kept in a shadow root to isolate page styles. */
+:host {--ink:#000;--cream:#fff9ef;--yellow:#ffc901;--pink:#f58acb;--teal:#12b4a2;--periwinkle:#98a5f5;display:grid;place-items:center;overflow:hidden;color:var(--ink);font-family:'Plus Jakarta Sans',sans-serif;}
+*,*::before,*::after {box-sizing:border-box;}
+p,figure {margin:0;}
+.scene {width:320px;height:240px;position:relative;display:grid;place-items:center;zoom:var(--scale,.68);}
+.service-art {position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center;isolation:isolate;}
+.art-panel {background:var(--cream);border:2px solid var(--ink);border-radius:12px;box-shadow:4px 4px 0 var(--ink);overflow:hidden;}
+/* Google Business Profile: the same map, business details and contact actions. */
+.local-profile {width:282px;transform:rotate(2deg);}
+.local-map {height:94px;position:relative;overflow:hidden;background:#eee4c9;border-bottom:2px solid var(--ink);}
+.map-road {position:absolute;width:130%;height:18px;left:-15%;top:45%;background:var(--cream);border:2px solid var(--ink);transform:rotate(-25deg);}
+.map-road.two {transform:rotate(65deg);}
+.map-pin {position:absolute;left:50%;top:46%;width:31px;height:31px;background:var(--yellow);border:2px solid var(--ink);border-radius:50% 50% 50% 0;transform:translate(-50%,-50%) rotate(-45deg);animation:card-map-pin 4s ease-in-out var(--delay) infinite;}
+.map-pin::after {content:'';position:absolute;inset:8px;border:2px solid var(--ink);border-radius:50%;}
+.local-details {padding:13px 16px 15px;}
+.local-details strong {display:block;font-size:23px;font-weight:800;letter-spacing:-.045em;line-height:1.2;}
+.local-details p {font-size:12px;line-height:1.5;margin-top:4px;}
+.local-actions {display:flex;gap:8px;margin-top:12px;}
+.local-actions span {display:flex;flex:1;justify-content:center;padding:5px 3px;border:2px solid var(--ink);border-radius:99px;font-size:10px;font-weight:700;}
+.local-actions span:first-child {background:var(--ink);color:var(--cream);}
+@keyframes card-map-pin {0%,25%,65%,100% {transform:translate(-50%,-50%) rotate(-45deg);} 36%,45% {transform:translate(-50%,-90%) rotate(-37deg) scale(1.08);} }
+/* Brand design: the actual nine-logo collage, gently settling into place. */
+.logo-gallery {width:242px;padding:12px 7px 7px 0;}
+.logo-collage {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;}
+.logo-tile {min-width:0;aspect-ratio:1;border:2px solid var(--ink);border-radius:8px;overflow:hidden;box-shadow:3px 3px 0 var(--ink);background:#fff;animation:card-logo-settle 4.8s ease-in-out var(--delay) infinite;}
+.logo-tile:nth-child(3n+2) {--lift:-7px;animation-delay:calc(var(--delay) - 1.5s);}
+.logo-tile:nth-child(3n) {animation-delay:calc(var(--delay) - 3s);}
+.logo-tile img {display:block;width:100%;height:100%;object-fit:contain;}
+@keyframes card-logo-settle {0%,28%,70%,100% {transform:translateY(var(--lift,0px));} 44%,54% {transform:translateY(calc(var(--lift,0px) - 11px)) rotate(-4deg);}}
+/* SEO: the same search query and result, with a quiet result highlight. */
+.search-visual {width:292px;padding:17px 19px 19px;transform:rotate(-2deg);}
+.search-input {display:flex;align-items:center;gap:9px;padding:9px 11px;border:2px solid var(--ink);border-radius:999px;font-size:12px;font-weight:700;white-space:nowrap;}
+.search-input svg {width:17px;height:17px;fill:none;stroke:var(--ink);stroke-width:2;flex:none;}
+.search-result {margin-top:18px;position:relative;}
+.result-address {font-size:11px;}
+.search-result strong {display:block;position:relative;font-size:24px;font-weight:800;letter-spacing:-.045em;line-height:1.15;margin:9px 0;}
+.search-result strong::after {content:'';display:block;width:45px;height:3px;background:var(--teal);margin-top:7px;transform-origin:left;animation:card-search-line 4.32s ease-in-out var(--delay) infinite;}
+.search-result p {font-size:12px;line-height:1.5;}
+@keyframes card-search-line {0%,12%,100% {transform:scaleX(.35);} 35%,78% {transform:scaleX(1);}}
+/* Work email: the same letter and outlined envelope, with a gentle delivery motion. */
+.email-visual {position:relative;width:286px;height:226px;}
+.email-letter {position:absolute;left:6%;width:88%;top:8px;padding:15px 10px 56px;min-height:160px;background:var(--cream);border:2px solid var(--ink);border-radius:12px;text-align:center;animation:card-email-ready 4.96s ease-in-out var(--delay) infinite;}
+.email-tick {display:grid;place-items:center;width:30px;height:30px;border:2px solid var(--ink);border-radius:50%;background:var(--yellow);font-size:20px;margin:0 auto 10px;}
+.email-letter strong {display:block;font-size:16px;font-weight:800;letter-spacing:-.025em;}
+.email-letter p {font-size:12px;margin-top:6px;}
+.email-envelope {position:absolute;left:0;bottom:0;width:100%;height:auto;}
+.email-envelope rect {fill:var(--cream);stroke:var(--ink);}
+.email-envelope path {stroke:var(--ink);}
+@keyframes card-email-ready {0%,15%,100% {transform:translateY(9px);} 38%,75% {transform:translateY(0);}}
+/* Chatbot: existing question and answer, with typing before the reply appears. */
+.chat-visual {width:284px;}
+.chat-bar {display:flex;align-items:center;gap:10px;background:#fff3c5;padding:11px 14px;border-bottom:2px solid var(--ink);font-size:15px;}
+.chat-avatar {display:flex;align-items:center;justify-content:center;gap:5px;width:29px;height:29px;border:2px solid var(--ink);border-radius:9px;background:var(--yellow);}
+.chat-avatar i {width:3px;height:4px;background:var(--ink);border-radius:50%;}
+.chat-viewport {height:164px;overflow:hidden;}
+.chat-track {position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:9px;padding:13px 14px;}
+.chat-question,.chat-answer {padding:8px 11px;border:2px solid var(--ink);border-radius:12px;max-width:94%;font-size:12px;line-height:1.45;}
+.chat-question {background:var(--yellow);align-self:flex-end;border-bottom-right-radius:4px;}
+.chat-answer {background:#fff3c5;border-bottom-left-radius:4px;animation:card-chat-answer 5.44s ease var(--delay) infinite;}
+.card-chat-typing {display:flex;align-items:center;gap:5px;position:absolute;left:14px;top:68px;height:33px;padding:9px 12px;border:2px solid var(--ink);border-radius:12px;background:#fff3c5;animation:card-chat-typing 5.44s ease var(--delay) infinite;}
+.card-chat-typing i {height:4px;width:4px;border-radius:50%;background:var(--ink);}
+@keyframes card-chat-answer {0%,24%,100% {opacity:0;transform:translateY(3px);} 32%,88% {opacity:1;transform:translateY(0);} 96% {opacity:0;}}
+@keyframes card-chat-typing {0%,20%,100% {opacity:1;} 27%,95% {opacity:0;}}
+/* Shopify: the exact phone-in-hand artwork and payment feed from the hero. */
+.payment-scene {display:block;width:152px;height:236px;overflow:hidden;}
+.payment-screen {width:100%;height:100%;padding:80px 23px 28px;color:var(--ink);font-family:'Plus Jakarta Sans',sans-serif;overflow:hidden;}
+.payment-feed-viewport {height:100%;overflow:hidden;}
+.payment-notices {display:flex;flex-direction:column;gap:18px;padding:5px 4px 22px;animation:card-payments 5.92s ease-in-out var(--delay) infinite;}
+.payment-notice {display:flex;align-items:center;gap:14px;padding:20px 17px;border:3px solid var(--ink);border-radius:20px;background:#f9b5dc;flex:none;}
+.payment-notice.is-lilac {background:#c4cdfa;}
+.payment-notice>span {display:grid;place-items:center;width:46px;height:46px;flex:0 0 46px;border:3px solid var(--ink);border-radius:50%;background:#c4cdfa;}
+.payment-notice.is-lilac>span {background:#f9b5dc;}
+.payment-notice>span svg {display:block;width:28px;height:28px;fill:none;stroke:var(--ink);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;}
+.payment-notice strong {display:block;font-size:27px;line-height:1.15;font-weight:700;white-space:nowrap;}
+.payment-notice small {display:block;font-size:40px;font-weight:700;margin-top:5px;}
+@keyframes card-payments {0%,15%,100% {transform:translateY(0);} 40%,78% {transform:translateY(-150px);}}
+/* Every animation pauses off-screen and remains still for reduced motion. */
+.scene *,.scene *::before,.scene *::after {animation-play-state:paused!important;}
+.scene.is-playing *,.scene.is-playing *::before,.scene.is-playing *::after {animation-play-state:running!important;}
+@media(prefers-reduced-motion:reduce) {*,*::before,*::after {animation:none!important;} .chat-answer {opacity:1;transform:none;} .card-chat-typing {display:none;} .logo-tile {transform:translateY(var(--lift,0px));}}
+/* Keep every logo tile within the shared stage, and the email address above the flap. */
+.logo-gallery {width:222px;}
+.email-envelope {width:250px;left:18px;}
+.email-letter p {display:none;}
+.email-letter strong {font-size:15px;}
+.email-letter {top:1px;padding-top:13px;}
+
+/* Keep rotated outlines clear of the stage and add the shared accent colours. */
+.local-map {background:var(--periwinkle);}
+.map-pin {background:var(--pink);}
+.local-actions span:nth-child(2) {background:var(--pink);}
+.local-actions span:last-child {background:var(--yellow);}
+.search-visual {width:274px;padding:16px 17px 18px;}
+.search-input {background:var(--pink);}
+.search-result {margin-top:15px;}
+.search-result strong {font-size:23px;}
+.email-visual {isolation:isolate;}
+.email-envelope-back {z-index:0;}
+.email-envelope-front {z-index:2;}
+.email-letter {z-index:1;left:11%;width:78%;top:7px;height:170px;min-height:0;padding:13px 6px 40px;}
+.email-letter strong {font-size:14px;}
+.email-tick {background:var(--pink);}
+
+/* Reserve space for the rotated border and hard shadow on all four sides. */
+.search-visual {padding:13px 17px 14px;}
+.search-result {margin-top:12px;}
+.search-result strong {margin:7px 0;}
+
+/* A longer inward movement exposes the pink open flap. */
+.email-letter {top:28px;left:15%;width:70%;height:120px;animation:card-letter-delivery 4.96s ease-in-out infinite;}
+.email-letter strong {font-size:12.5px;}
+@keyframes card-letter-delivery {0%,15%,100% {transform:translateY(65px);} 43%,65% {transform:translateY(8px);}}
+
+/* Type, wait for results, then erase into the same empty starting frame. */
+.search-query {white-space:pre;}
+.search-character {animation-duration:7.2s;animation-timing-function:step-end;animation-iteration-count:infinite;}
+.search-result {animation:search-result-cycle 7.2s ease-in-out infinite;}
+@keyframes search-result-cycle {0%,30%,100% {opacity:0;transform:translateY(5px);} 36%,69% {opacity:1;transform:translateY(0);} 75%,99% {opacity:0;transform:translateY(5px);}}
+.search-character-0 {animation-name:search-character-0;}
+@keyframes search-character-0 {0%,6.6667% {opacity:0;} 6.6767%,90.5556% {opacity:1;} 90.5656%,100% {opacity:0;}}
+.search-character-1 {animation-name:search-character-1;}
+@keyframes search-character-1 {0%,7.8889% {opacity:0;} 7.8989%,89.7222% {opacity:1;} 89.7322%,100% {opacity:0;}}
+.search-character-2 {animation-name:search-character-2;}
+@keyframes search-character-2 {0%,9.1111% {opacity:0;} 9.1211%,88.8889% {opacity:1;} 88.8989%,100% {opacity:0;}}
+.search-character-3 {animation-name:search-character-3;}
+@keyframes search-character-3 {0%,10.3333% {opacity:0;} 10.3433%,88.0556% {opacity:1;} 88.0656%,100% {opacity:0;}}
+.search-character-4 {animation-name:search-character-4;}
+@keyframes search-character-4 {0%,11.5556% {opacity:0;} 11.5656%,87.2222% {opacity:1;} 87.2322%,100% {opacity:0;}}
+.search-character-5 {animation-name:search-character-5;}
+@keyframes search-character-5 {0%,12.7778% {opacity:0;} 12.7878%,86.3889% {opacity:1;} 86.3989%,100% {opacity:0;}}
+.search-character-6 {animation-name:search-character-6;}
+@keyframes search-character-6 {0%,14.0000% {opacity:0;} 14.0100%,85.5556% {opacity:1;} 85.5656%,100% {opacity:0;}}
+.search-character-7 {animation-name:search-character-7;}
+@keyframes search-character-7 {0%,15.2222% {opacity:0;} 15.2322%,84.7222% {opacity:1;} 84.7322%,100% {opacity:0;}}
+.search-character-8 {animation-name:search-character-8;}
+@keyframes search-character-8 {0%,16.4444% {opacity:0;} 16.4544%,83.8889% {opacity:1;} 83.8989%,100% {opacity:0;}}
+.search-character-9 {animation-name:search-character-9;}
+@keyframes search-character-9 {0%,17.6667% {opacity:0;} 17.6767%,83.0556% {opacity:1;} 83.0656%,100% {opacity:0;}}
+.search-character-10 {animation-name:search-character-10;}
+@keyframes search-character-10 {0%,18.8889% {opacity:0;} 18.8989%,82.2222% {opacity:1;} 82.2322%,100% {opacity:0;}}
+.search-character-11 {animation-name:search-character-11;}
+@keyframes search-character-11 {0%,20.1111% {opacity:0;} 20.1211%,81.3889% {opacity:1;} 81.3989%,100% {opacity:0;}}
+.search-character-12 {animation-name:search-character-12;}
+@keyframes search-character-12 {0%,21.3333% {opacity:0;} 21.3433%,80.5556% {opacity:1;} 80.5656%,100% {opacity:0;}}
+.search-character-13 {animation-name:search-character-13;}
+@keyframes search-character-13 {0%,22.5556% {opacity:0;} 22.5656%,79.7222% {opacity:1;} 79.7322%,100% {opacity:0;}}
+.search-character-14 {animation-name:search-character-14;}
+@keyframes search-character-14 {0%,23.7778% {opacity:0;} 23.7878%,78.8889% {opacity:1;} 78.8989%,100% {opacity:0;}}
+
+@media(prefers-reduced-motion:reduce) {.search-character,.search-result {animation:none!important;opacity:1;transform:none;}}
+
+/* Leave room above the highest logo throughout its stronger upward motion. */
+.logo-gallery {width:210px;padding-top:20px;}

@@ -1,3 +1,10 @@
+// Any service card on a page receives the shared hero artwork.
+if (!document.querySelector('script[src*="/assets/service-card-art.js"]')) {
+  const illustrations=document.createElement('script');
+  illustrations.src='/assets/service-card-art.js?v=3';
+  illustrations.defer=true;document.head.append(illustrations);
+}
+
 // Every page using shared navigation also receives the global footer.
 if (!document.querySelector('script[src*="/assets/footer.js"]')) {
   const footerScript = document.createElement('script');
@@ -49,13 +56,17 @@ if (!document.querySelector('script[src*="/assets/footer.js"]')) {
         processHidden = style.position === 'sticky' && bounds.top <= top &&
           bounds.bottom > top + sticky.getBoundingClientRect().height;
       }
-      const header = navigation.getBoundingClientRect();
-      const line = header.top + header.height / 2;
-      pricingHidden = pricingSections.some(section => {
-        const bounds = section.getBoundingClientRect();
-        return bounds.top <= line && bounds.bottom > line;
-      });
     }
+    // Hide before the visible yellow wave reaches the header on every screen size.
+    // Use the measured resting header bounds so its exit motion cannot move the trigger.
+    pricingHidden = pricingSections.some(section => {
+      const bounds = section.getBoundingClientRect();
+      let yellowTop = bounds.top;
+      section.querySelectorAll('.pricing-honey-top').forEach(edge => {
+        if (edge.getClientRects().length) yellowTop = Math.min(yellowTop, edge.getBoundingClientRect().top);
+      });
+      return yellowTop <= mobileHeaderBottom + 48 && bounds.bottom > mobileHeaderBottom;
+    });
     navigation.classList.toggle('is-scrolled', scrollY > 36);
     navigation.classList.toggle('is-process-hidden', processHidden);
     navigation.classList.toggle('is-pricing-hidden', pricingHidden);

@@ -66,3 +66,63 @@ html{scroll-padding-top:100px}.skip-link{position:fixed;top:-80px;left:20px;z-in
 .service-payment-integration .yellow-section{background:#ffc901}
 .service-payment-integration .feature .symbol{background:#ffc901}
 .service-payment-integration .flight-path{stroke:#ffc901}
+
+/* Colour and open-envelope composition shared with the service cards. */
+.service-art .local-map {background:var(--periwinkle);}
+.service-art .map-pin {background:var(--pink);}
+.service-art .local-actions span:nth-child(2) {background:var(--pink);}
+.service-art .local-actions span:last-child {background:var(--yellow);}
+.service-art .search-visual {width:90%;transform:rotate(-2deg);}
+.service-art .search-input {background:var(--pink);}
+.service-art .search-result strong::after {content:'';display:block;width:60px;height:4px;background:var(--teal);margin-top:12px;}
+.service-art .email-visual {isolation:isolate;}
+.service-art .email-envelope {height:auto;filter:none;}
+.service-art .email-envelope-back {z-index:0;}
+.service-art .email-envelope-front {z-index:2;}
+.service-art .email-letter {z-index:1;top:0;left:10%;width:80%;min-height:0;height:78%;padding:24px 8px 40px;}
+.service-art .email-tick {background:var(--pink);}
+.service-art .email-letter strong {font-size:clamp(13px,1.35vw,20px);}
+
+.service-art .email-letter {top:10%;left:15%;width:70%;height:55%;animation:hero-letter-delivery 6.2s ease-in-out infinite;}
+.service-art .email-letter strong {font-size:clamp(12px,1.2vw,18px);}
+@keyframes hero-letter-delivery {0%,15%,100% {transform:translateY(48%);} 43%,65% {transform:translateY(5%);}}
+.is-art-paused .search-character,.is-art-paused .search-result {animation-play-state:paused;}
+@media(prefers-reduced-motion:reduce) {.service-art .email-letter {animation:none;transform:translateY(5%);}}
+
+/* Type, wait for results, then erase into the same empty starting frame. */
+.search-query {white-space:pre;}
+.search-character {animation-duration:9s;animation-timing-function:step-end;animation-iteration-count:infinite;}
+.search-result {animation:search-result-cycle 9s ease-in-out infinite;}
+@keyframes search-result-cycle {0%,30%,100% {opacity:0;transform:translateY(5px);} 36%,69% {opacity:1;transform:translateY(0);} 75%,99% {opacity:0;transform:translateY(5px);}}
+.search-character-0 {animation-name:search-character-0;}
+@keyframes search-character-0 {0%,6.6667% {opacity:0;} 6.6767%,90.5556% {opacity:1;} 90.5656%,100% {opacity:0;}}
+.search-character-1 {animation-name:search-character-1;}
+@keyframes search-character-1 {0%,7.8889% {opacity:0;} 7.8989%,89.7222% {opacity:1;} 89.7322%,100% {opacity:0;}}
+.search-character-2 {animation-name:search-character-2;}
+@keyframes search-character-2 {0%,9.1111% {opacity:0;} 9.1211%,88.8889% {opacity:1;} 88.8989%,100% {opacity:0;}}
+.search-character-3 {animation-name:search-character-3;}
+@keyframes search-character-3 {0%,10.3333% {opacity:0;} 10.3433%,88.0556% {opacity:1;} 88.0656%,100% {opacity:0;}}
+.search-character-4 {animation-name:search-character-4;}
+@keyframes search-character-4 {0%,11.5556% {opacity:0;} 11.5656%,87.2222% {opacity:1;} 87.2322%,100% {opacity:0;}}
+.search-character-5 {animation-name:search-character-5;}
+@keyframes search-character-5 {0%,12.7778% {opacity:0;} 12.7878%,86.3889% {opacity:1;} 86.3989%,100% {opacity:0;}}
+.search-character-6 {animation-name:search-character-6;}
+@keyframes search-character-6 {0%,14.0000% {opacity:0;} 14.0100%,85.5556% {opacity:1;} 85.5656%,100% {opacity:0;}}
+.search-character-7 {animation-name:search-character-7;}
+@keyframes search-character-7 {0%,15.2222% {opacity:0;} 15.2322%,84.7222% {opacity:1;} 84.7322%,100% {opacity:0;}}
+.search-character-8 {animation-name:search-character-8;}
+@keyframes search-character-8 {0%,16.4444% {opacity:0;} 16.4544%,83.8889% {opacity:1;} 83.8989%,100% {opacity:0;}}
+.search-character-9 {animation-name:search-character-9;}
+@keyframes search-character-9 {0%,17.6667% {opacity:0;} 17.6767%,83.0556% {opacity:1;} 83.0656%,100% {opacity:0;}}
+.search-character-10 {animation-name:search-character-10;}
+@keyframes search-character-10 {0%,18.8889% {opacity:0;} 18.8989%,82.2222% {opacity:1;} 82.2322%,100% {opacity:0;}}
+.search-character-11 {animation-name:search-character-11;}
+@keyframes search-character-11 {0%,20.1111% {opacity:0;} 20.1211%,81.3889% {opacity:1;} 81.3989%,100% {opacity:0;}}
+.search-character-12 {animation-name:search-character-12;}
+@keyframes search-character-12 {0%,21.3333% {opacity:0;} 21.3433%,80.5556% {opacity:1;} 80.5656%,100% {opacity:0;}}
+.search-character-13 {animation-name:search-character-13;}
+@keyframes search-character-13 {0%,22.5556% {opacity:0;} 22.5656%,79.7222% {opacity:1;} 79.7322%,100% {opacity:0;}}
+.search-character-14 {animation-name:search-character-14;}
+@keyframes search-character-14 {0%,23.7778% {opacity:0;} 23.7878%,78.8889% {opacity:1;} 78.8989%,100% {opacity:0;}}
+
+@media(prefers-reduced-motion:reduce) {.search-character,.search-result {animation:none!important;opacity:1;transform:none;}}
