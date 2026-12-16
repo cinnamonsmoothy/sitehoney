@@ -1,7 +1,7 @@
 // Any service card on a page receives the shared hero artwork.
 if (!document.querySelector('script[src*="/assets/service-card-art.js"]')) {
   const illustrations=document.createElement('script');
-  illustrations.src='/assets/service-card-art.js?v=3';
+  illustrations.src='/assets/service-card-art.js?v=chat-left-aligned';
   illustrations.defer=true;document.head.append(illustrations);
 }
 

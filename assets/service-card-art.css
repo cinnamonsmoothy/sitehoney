@@ -53,7 +53,7 @@ p,figure {margin:0;}
 .chat-avatar {display:flex;align-items:center;justify-content:center;gap:5px;width:29px;height:29px;border:2px solid var(--ink);border-radius:9px;background:var(--yellow);}
 .chat-avatar i {width:3px;height:4px;background:var(--ink);border-radius:50%;}
 .chat-viewport {height:164px;overflow:hidden;}
-.chat-track {position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:9px;padding:13px 14px;}
+.chat-track {text-align:left;position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:9px;padding:13px 14px;}
 .chat-question,.chat-answer {padding:8px 11px;border:2px solid var(--ink);border-radius:12px;max-width:94%;font-size:12px;line-height:1.45;}
 .chat-question {background:var(--yellow);align-self:flex-end;border-bottom-right-radius:4px;}
 .chat-answer {background:#fff3c5;border-bottom-left-radius:4px;animation:card-chat-answer 5.44s ease var(--delay) infinite;}

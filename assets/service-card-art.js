@@ -13,7 +13,7 @@
   const roots = [];
   const resources = Promise.all([
     fetch('/assets/service-card-art.json?v=5').then(r => {if (!r.ok) throw Error('Service artwork unavailable');return r.json();}),
-    fetch('/assets/service-card-art.css?v=8').then(r => {if (!r.ok) throw Error('Service artwork styles unavailable');return r.text();})
+    fetch('/assets/service-card-art.css?v=chat-left-aligned').then(r => {if (!r.ok) throw Error('Service artwork styles unavailable');return r.text();})
   ]);
   function playback() {
     roots.forEach(({host,shadow}) => shadow.querySelector('.scene').classList.toggle('is-playing', visible.has(host) && !document.hidden && !reduced.matches));
