@@ -107,3 +107,7 @@ body.editorial-service {
   .editorial-service .process-timeline { height: auto; gap: 36px; }
   .editorial-service .process-step, .editorial-service .process-step:last-child { min-height: 100px; }
 }
+
+/* Fill each logo square on mobile and desktop, independent of image sizing. */
+.logo-tile {position:relative;}
+.logo-tile img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}

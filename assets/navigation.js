@@ -1,7 +1,7 @@
 // Any service card on a page receives the shared hero artwork.
 if (!document.querySelector('script[src*="/assets/service-card-art.js"]')) {
   const illustrations=document.createElement('script');
-  illustrations.src='/assets/service-card-art.js?v=card-performance';
+  illustrations.src='/assets/service-card-art.js?v=mobile-art-fixes';
   illustrations.defer=true;document.head.append(illustrations);
 }
 

@@ -126,3 +126,9 @@ html{scroll-padding-top:100px}.skip-link{position:fixed;top:-80px;left:20px;z-in
 @keyframes search-character-14 {0%,23.7778% {opacity:0;} 23.7878%,78.8889% {opacity:1;} 78.8989%,100% {opacity:0;}}
 
 @media(prefers-reduced-motion:reduce) {.search-character,.search-result {animation:none!important;opacity:1;transform:none;}}
+
+/* Normal HTML overlay avoids transformed foreignObject rendering on mobile. */
+.payment-scene {position:relative;}
+.payment-hand {position:absolute;left:-13.580247%;top:-11.507937%;width:134.074074%;height:114.920635%;max-width:none;display:block;}
+.payment-screen-frame {position:absolute;left:26.17284%;top:4.920635%;width:53.209877%;height:64.206349%;border-radius:14.385151% / 7.663782%;overflow:hidden;isolation:isolate;}
+.payment-screen {position:absolute;left:0;top:0;width:431px;height:809px;transform:scale(var(--payment-scale,1));transform-origin:top left;box-sizing:border-box;}

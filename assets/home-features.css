@@ -415,3 +415,14 @@ body.home-page #included .feature.benefit-card:hover {
 .feature-illustration :is(.refine-approved,.domain-success)::before {
  inset:1.5px;border:0;
 }
+
+/* Explicit dash geometry is identical across mobile and desktop browsers. */
+.feature-illustration .domain-cable {width:2px;height:42px;border:0;}
+.domain-cable-line {display:block;width:2px;height:42px;overflow:visible;}
+/* Keep every label inside its miniature field, including at fractional scales. */
+.paper-contact {padding:8px 10px;}
+.paper-contact .paper-heading {font-size:16px;line-height:1.1;padding-bottom:6px;}
+.paper-contact :is(.paper-field,.paper-message,.paper-send) {display:flex;align-items:center;font-size:9px;line-height:1.2;padding:0 6px;margin-top:5px;white-space:nowrap;}
+.paper-contact .paper-field {height:20px;}
+.paper-contact .paper-message {height:24px;}
+.paper-contact .paper-send {height:18px;width:86px;justify-content:center;}

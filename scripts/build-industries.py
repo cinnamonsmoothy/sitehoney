@@ -192,12 +192,12 @@ def build(industry):
   <link rel="stylesheet" href="/assets/landing-system.css">
   <link rel="stylesheet" href="/assets/services.css">
   <link rel="stylesheet" href="/assets/home-editorial.css?v=homepage-feature-wave">
-  <link rel="stylesheet" href="/assets/service-editorial.css">
+  <link rel="stylesheet" href="/assets/service-editorial.css?v=mobile-art-fixes">
   <link rel="stylesheet" href="/assets/footer.css?v=sector-cta-divider">
   <link rel="stylesheet" href="/assets/navigation.css?v=touch-header-motion-final">
   <link rel="stylesheet" href="/assets/industries.css?v=faq-cutout-white">
   <script src="/assets/clean-urls.js" defer></script>
-  <script src="/assets/navigation.js?v=yellow-edge-all-screens" defer></script><link rel="stylesheet" href="/assets/vendor/lenis.css"><script src="/assets/vendor/lenis.min.js" defer></script><script src="/assets/smooth-scroll.js?v=gentler-glide" defer></script>
+  <script src="/assets/navigation.js?v=mobile-art-fixes" defer></script><link rel="stylesheet" href="/assets/vendor/lenis.css"><script src="/assets/vendor/lenis.min.js" defer></script><script src="/assets/smooth-scroll.js?v=gentler-glide" defer></script>
   <script src="/assets/services.js" defer></script>
   <script src="/assets/service-process.js?v=bee-visible-until-exit" defer></script>
   <script src="/assets/pricing-headline.js?v=shared-pricing" defer></script>

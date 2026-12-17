@@ -172,13 +172,10 @@ def mockup(slug):
     if slug == 'ai-chatbots':
         return '''<div class="chat-visual art-panel"><div class="chat-bar"><span class="chat-avatar"></span><strong>Your business</strong></div><div class="chat-viewport"><div class="chat-track"><div class="chat-question">Do you work with small gardens?</div><div class="chat-answer">Yes, we do. Tell us about your space and our team can help.</div></div></div></div>'''
     notices = ''.join(f'<div class="payment-notice is-visible{" is-lilac" if i % 2 else ""}"><span><svg viewBox="0 0 32 32"><path d="m7 16 6 6L25 9"/></svg></span><div><strong>Payment received</strong><small>&pound;{amount}</small></div></div>' for i, amount in enumerate(['48.00','125.00','72.50','210.00','36.00']))
-    return f'''<svg class="payment-scene" viewBox="110 145 810 1260" aria-hidden="true">
-      <defs><clipPath id="payment-screen-mask"><rect x="322" y="207" width="431" height="809" rx="62"/></clipPath></defs>
-      <image href="../assets/illustrations/stripe-payment-phone.png" x="0" y="0" width="1086" height="1448"/>
-      <foreignObject x="322" y="207" width="431" height="809" clip-path="url(#payment-screen-mask)">
-        <div xmlns="http://www.w3.org/1999/xhtml" class="payment-screen"><div class="payment-feed-viewport"><div class="payment-notices">{notices}</div></div></div>
-      </foreignObject>
-    </svg>'''
+    return f'''<div class="payment-scene" aria-hidden="true">
+      <img class="payment-hand" src="../assets/illustrations/stripe-payment-phone.png" width="1086" height="1448" alt="" decoding="async">
+      <div class="payment-screen-frame"><div class="payment-screen"><div class="payment-feed-viewport"><div class="payment-notices">{notices}</div></div></div></div>
+    </div>'''
 
 
 def localise(markup):
@@ -193,7 +190,7 @@ def localise(markup):
 def style_shopify(page, contact_url):
     """Keep the Shopify hero and reuse the homepage's editorial components."""
     page = page.replace('class="service-page service-payment-integration"', 'class="service-page service-payment-integration shopify-page"')
-    page = page.replace('<link rel="stylesheet" href="../assets/services.css">', '<link rel="stylesheet" href="../assets/services.css"><link rel="stylesheet" href="../assets/home-editorial.css?v=homepage-feature-wave"><link rel="stylesheet" href="../assets/shopify-colors.css">')
+    page = page.replace('<link rel="stylesheet" href="../assets/services.css?v=mobile-art-fixes">', '<link rel="stylesheet" href="../assets/services.css?v=mobile-art-fixes"><link rel="stylesheet" href="../assets/home-editorial.css?v=homepage-feature-wave"><link rel="stylesheet" href="../assets/shopify-colors.css">')
     page = page.replace('You start selling. $$$</h3>', 'You start selling. <span class="shopify-money" aria-hidden="true">$$$</span></h3>')
     intro = '''<section class="section intro-section" id="first-impression" aria-labelledby="shopify-start-heading">
   <div class="wrap shopify-editorial-row shopify-intro">
@@ -242,7 +239,7 @@ def style_service(page, slug):
     """Apply the reference pages' art direction without expanding the sales copy."""
     artwork, alt = SERVICE_ART[slug]
     page = page.replace(f'class="service-page service-{slug}"', f'class="service-page service-{slug} editorial-service"')
-    page = page.replace('<link rel="stylesheet" href="../assets/services.css">', '<link rel="stylesheet" href="../assets/services.css"><link rel="stylesheet" href="../assets/home-editorial.css?v=homepage-feature-wave"><link rel="stylesheet" href="../assets/service-editorial.css">')
+    page = page.replace('<link rel="stylesheet" href="../assets/services.css?v=mobile-art-fixes">', '<link rel="stylesheet" href="../assets/services.css?v=mobile-art-fixes"><link rel="stylesheet" href="../assets/home-editorial.css?v=homepage-feature-wave"><link rel="stylesheet" href="../assets/service-editorial.css?v=mobile-art-fixes">')
     page = page.replace('content="#ffd23f"', 'content="#ffc901"')
     # The hero contour is inline; the process contours use the shared palette.
     page = page.replace('fill="#ffd23f"', 'fill="#ffc901"')
@@ -289,7 +286,7 @@ def build(s):
 <link rel="icon" href="../assets/logo/sitehoney-square.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../assets/logo/sitehoney-square.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 {display_font}
-<link rel="stylesheet" href="../assets/landing-system.css"><link rel="stylesheet" href="../assets/services.css"><script src="../assets/clean-urls.js" defer></script><script src="../assets/services.js" defer></script><script src="../assets/service-process.js?v=bee-visible-until-exit" defer></script><link rel="stylesheet" href="/assets/footer.css?v=sector-cta-divider"><link rel="stylesheet" href="../assets/navigation.css?v=touch-header-motion-final"><script src="../assets/navigation.js?v=yellow-edge-all-screens" defer></script><link rel="stylesheet" href="../assets/vendor/lenis.css"><script src="../assets/vendor/lenis.min.js" defer></script><script src="../assets/smooth-scroll.js?v=gentler-glide" defer></script></head>
+<link rel="stylesheet" href="../assets/landing-system.css"><link rel="stylesheet" href="../assets/services.css?v=mobile-art-fixes"><script src="../assets/clean-urls.js" defer></script><script src="../assets/services.js?v=mobile-art-fixes" defer></script><script src="../assets/service-process.js?v=bee-visible-until-exit" defer></script><link rel="stylesheet" href="/assets/footer.css?v=sector-cta-divider"><link rel="stylesheet" href="../assets/navigation.css?v=touch-header-motion-final"><script src="../assets/navigation.js?v=mobile-art-fixes" defer></script><link rel="stylesheet" href="../assets/vendor/lenis.css"><script src="../assets/vendor/lenis.min.js" defer></script><script src="../assets/smooth-scroll.js?v=gentler-glide" defer></script></head>
 <body class="service-page service-{slug}"><a class="skip-link" href="#site-main">Skip to content</a>{page_bee}{localise(HEADER)}
 <header class="hero service-hero" id="home"><div class="wrap hero-inner"><div class="hero-copy"><h1>{''.join(f'<span class="service-title-line">{line}</span>' for line in title.split('<br>'))}</h1><p class="hero-desc">{escape(intro)}</p><div class="hero-actions">{cta(button,'pill hero-cta')}</div></div><div class="service-art" role="img" aria-label="{escape(s['name'])} example">{mockup(slug)}</div></div>{page_drips}</header>
 <main id="site-main"><section class="section intro-section" id="first-impression"><div class="wrap intro"><div class="reveal"><h2>{intro_title}</h2><p>{escape(intro_copy)}</p>{email_comparison}</div></div>{bee('outline-bee')}</section>

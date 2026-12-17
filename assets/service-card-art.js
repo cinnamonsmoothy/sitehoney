@@ -13,8 +13,8 @@
   const roots = [];
   const scenes = new WeakMap();
   const resources = Promise.all([
-    fetch('/assets/service-card-art.json?v=5').then(r => {if (!r.ok) throw Error('Service artwork unavailable');return r.json();}),
-    fetch('/assets/service-card-art.css?v=card-performance').then(r => {if (!r.ok) throw Error('Service artwork styles unavailable');return r.text();})
+    fetch('/assets/service-card-art.json?v=mobile-art-fixes').then(r => {if (!r.ok) throw Error('Service artwork unavailable');return r.json();}),
+    fetch('/assets/service-card-art.css?v=mobile-art-fixes').then(r => {if (!r.ok) throw Error('Service artwork styles unavailable');return r.text();})
   ]);
   function playback() {
     roots.forEach(({host,scene}) => scene.classList.toggle('is-playing', visible.has(host) && !document.hidden && !reduced.matches));
@@ -73,7 +73,7 @@
         scene.append(template.content);
         shadow.append(scene);
         if(slug==='ai-chatbots') {
-          const typing=document.createElement('div');typing.className='card-chat-typing';typing.innerHTML='<i></i><i></i><i></i>';
+          const typing=document.createElement('div');typing.className='card-chat-typing';typing.innerHTML='<svg viewBox="0 0 26 6" aria-hidden="true"><circle cx="3" cy="3" r="3"/><circle cx="13" cy="3" r="3"/><circle cx="23" cy="3" r="3"/></svg>' ;
           shadow.querySelector('.chat-track').append(typing);
         }
         scenes.set(host,scene);

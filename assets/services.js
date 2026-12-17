@@ -18,6 +18,13 @@
   fitTitle();document.fonts?.ready.then(fitTitle);addEventListener('resize',fitTitle,{passive:true});
   const stage=document.querySelector('.service-art');
   const payments=stage.querySelector('.payment-notices');
+  const paymentFrame=stage.querySelector('.payment-screen-frame');
+  if(paymentFrame){
+    const fitPayment=width=>paymentFrame.style.setProperty('--payment-scale',(width/431).toFixed(6));
+    fitPayment(paymentFrame.clientWidth);
+    new ResizeObserver(entries=>entries.forEach(({contentRect})=>fitPayment(contentRect.width))).observe(paymentFrame);
+  }
+
   const swarm=stage.querySelector('.brand-swarm');
   const chat=stage.querySelector('.chat-track');
   let active=true,frame=0,last=0,time=0;
