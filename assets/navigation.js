@@ -8,13 +8,29 @@ if (!document.querySelector('script[src*="/assets/service-card-art.js"]')) {
 // Every page using shared navigation also receives the global footer.
 if (!document.querySelector('script[src*="/assets/footer.js"]')) {
   const footerScript = document.createElement('script');
-  footerScript.src = '/assets/footer.js?v=generic-sector-cta';
+  footerScript.src = '/assets/footer.js?v=portfolio-clean';
   document.body.append(footerScript);
 }
 
 (() => {
   const navigation = document.querySelector('#site-nav');
   if (!navigation) return;
+  // Top-level links live here so existing and future pages share the same menu.
+  const primaryLinks = [['/portfolio/', 'Portfolio']];
+  const menuContainer = navigation.querySelector('.nav-menus');
+  primaryLinks.forEach(([href, label]) => {
+    let link = menuContainer?.querySelector(`a[href="${href}"]`);
+    if (!link && menuContainer) {
+      link = document.createElement('a');
+      link.href = href;
+      link.className = 'nav-portfolio';
+      link.textContent = label;
+      menuContainer.append(link);
+    }
+    if (link && location.pathname.replace(/index\.html$/, '').replace(/\/?$/, '/') === href) {
+      link.setAttribute('aria-current', 'page');
+    }
+  });
   const menus = [...navigation.querySelectorAll('.services-menu')];
   const mobileViewport = matchMedia('(max-width: 800px)');
   const process = document.querySelector('#how');
@@ -175,6 +191,13 @@ if (!document.querySelector('script[src*="/assets/footer.js"]')) {
     links.className = 'mobile-menu-links';
     group.append(summary, links);
     content.append(group);
+  });
+  primaryLinks.forEach(([href, label]) => {
+    const link = document.createElement('a');
+    link.href = href;
+    link.className = 'mobile-menu-home mobile-menu-portfolio';
+    link.textContent = label;
+    content.append(link);
   });
   dialog.append(header, content);
   document.body.append(dialog);

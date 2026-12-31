@@ -1149,8 +1149,8 @@ body:not(.service-page) :is(#included,#extra-services) .feature .symbol{backgrou
 @media(max-width:380px){.navlinks .pill span{display:none}.navlinks .pill,.nav.is-scrolled .navlinks .pill{padding:12px}}
 @media(min-width:801px){.navlinks>a.portal-login{display:inline-flex;white-space:nowrap}}
 @media(max-width:800px){.navlinks>a.portal-login{display:none}}
-</style><link rel="stylesheet" href="assets/home-editorial.css?v=homepage-feature-wave"><script src="assets/clean-urls.js" defer></script><link rel="stylesheet" href="assets/navigation.css?v=touch-header-motion-final"><script src="assets/navigation.js?v=mobile-art-fixes" defer></script><link rel="stylesheet" href="assets/vendor/lenis.css"><script src="assets/vendor/lenis.min.js" defer></script><script src="assets/smooth-scroll.js?v=gentler-glide" defer></script><link rel="stylesheet" href="/assets/footer.css?v=sector-cta-divider">
-<link rel="stylesheet" href="/assets/home-features.css?v=mobile-art-fixes"><script src="/assets/home-features.js?v=illustrated-features" defer></script></head><body class="home-page">
+</style><link rel="stylesheet" href="assets/home-editorial.css?v=portfolio-process"><script src="assets/clean-urls.js" defer></script><link rel="stylesheet" href="assets/navigation.css?v=portfolio-plain"><script src="assets/navigation.js?v=portfolio-plain" defer></script><link rel="stylesheet" href="assets/vendor/lenis.css"><script src="assets/vendor/lenis.min.js" defer></script><script src="assets/smooth-scroll.js?v=gentler-glide" defer></script><link rel="stylesheet" href="/assets/footer.css?v=sector-cta-divider">
+<link rel="stylesheet" href="/assets/home-features.css?v=cta-spacing"><script src="/assets/home-features.js?v=illustrated-features" defer></script></head><body class="home-page">
 <svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true" focusable="false">
 <symbol id="bee" viewBox="0 0 96 78">
   <g fill="#fffdf6" stroke="currentColor" stroke-width="2.7">
@@ -1649,7 +1649,7 @@ body:not(.service-page) :is(#included,#extra-services) .feature .symbol{backgrou
 </div>
 </main>
 <site-footer></site-footer>
-<script src="/assets/footer.js?v=generic-sector-cta"></script>
+<script src="/assets/footer.js?v=portfolio-clean"></script>
 <a class="floating-whatsapp" href="https://wa.me/447544821621?text=Hi%20SiteHoney%2C%20I%27m%20interested%20in%20getting%20a%20website%20built%20for%20my%20business.%20Can%20we%20have%20a%20quick%205-minute%20call%20to%20discuss%20it%3F" target="_blank" rel="noopener noreferrer" aria-label="Chat with SiteHoney on WhatsApp" title="Chat with us on WhatsApp">
   <svg viewBox="0 0 32 32" aria-hidden="true" fill="currentColor"><path d="M16.05 3.2A12.65 12.65 0 0 0 5.1 22.17L3.3 28.8l6.78-1.78a12.65 12.65 0 1 0 5.97-23.82Zm0 22.98a10.3 10.3 0 0 1-5.25-1.43l-.38-.23-4.03 1.06 1.08-3.93-.25-.4A10.31 10.31 0 1 1 16.05 26.2Zm5.65-7.76c-.31-.16-1.83-.91-2.11-1.01-.29-.1-.5-.16-.7.15-.21.31-.8 1.01-.98 1.22-.18.21-.36.24-.67.08-.31-.16-1.31-.48-2.5-1.54-.92-.82-1.55-1.83-1.73-2.14-.18-.31-.02-.48.14-.64.14-.14.31-.37.47-.55.16-.18.21-.31.31-.52.1-.21.05-.39-.03-.55-.08-.16-.7-1.69-.96-2.31-.25-.61-.5-.53-.69-.54l-.59-.01c-.21 0-.55.08-.83.39-.28.31-1.07 1.04-1.07 2.54 0 1.5 1.09 2.94 1.25 3.15.15.2 2.15 3.29 5.22 4.61.73.32 1.3.51 1.74.66.73.23 1.39.2 1.92.12.58-.09 1.83-.75 2.09-1.48.26-.73.26-1.35.18-1.48-.07-.13-.28-.21-.59-.37Z"/></svg>
 </a>
@@ -1886,122 +1886,6 @@ if(reduceMotion){
   workers.forEach(w=>w.node.style.display='none');
 }else{requestAnimationFrame(animateConstruction);}
 
-/* Sticky, cumulative four-step scroll story. The timeline and bee share one
-   scroll progress value. Earlier steps NEVER disappear when later steps arrive. */
-const processSection=document.getElementById('how');
-const processTimeline=document.getElementById('process-timeline');
-const processSteps=[...document.querySelectorAll('[data-process-step]')];
-const timelineFill=document.getElementById('timeline-line-fill');
-const timelineLine=document.querySelector('.timeline-line');
-const timelineSVG=document.getElementById('timeline-flight');
-const timelinePath=document.getElementById('timeline-flight-path');
-const timelineDots=document.getElementById('timeline-flight-dots');
-const timelineFlyer=document.getElementById('timeline-flyer');
-const dotCount=38;
-const dots=Array.from({length:dotCount},(_,i)=>{
-  const node=document.createElementNS('http://www.w3.org/2000/svg','circle');
-  node.setAttribute('r',String(Math.max(.95,2.5-i*.033)));
-  node.setAttribute('fill','#201c13');
-  node.style.opacity='0';
-  timelineDots.append(node);
-  return node;
-});
-let pathLength=0,flightTickPending=false,storyCurrent=0,storyFrameTime=0;
-function layoutStoryBee(){
-  const bounds=processTimeline.getBoundingClientRect();
-  const w=bounds.width,h=bounds.height;
-  if(!w||!h)return;
-  timelineSVG.setAttribute('viewBox',`0 0 ${w} ${h}`);
-  // Offset positions ignore the entrance transform, so the flight stays on the badges.
-  const centres=processSteps.map(step=>{
-    const number=step.querySelector('.process-number');
-    return step.offsetTop+number.offsetTop+number.offsetHeight*.5;
-  });
-  if(timelineLine && centres.length){
-    const firstStep=processSteps[0],firstNumber=firstStep.querySelector('.process-number');
-    timelineLine.style.left=(firstStep.offsetLeft+firstNumber.offsetLeft+firstNumber.offsetWidth/2)+'px';
-    timelineLine.style.top=centres[0]+'px';
-    timelineLine.style.height=(centres[centres.length-1]-centres[0])+'px';
-    timelineLine.style.bottom='auto';
-  }
-  // Match the terms page's rounded loops and tangent-aligned joins.
-  const mobile=innerWidth<800;
-  const left=mobile?9:14, right=mobile?48:84;
-  const usable=right-left;
-  const x=fraction=>left+usable*fraction;
-  const start=centres[0], finish=centres[centres.length-1]+40;
-  const span=finish-start, y=fraction=>start+span*fraction;
-  const segments=[`M ${x(.68)} ${start}`];
-  let cursor={x:x(.68),y:start}, tangent={x:0,y:1};
-  function connect(point,direction){
-    const reach=Math.min(span*.065,Math.hypot(point.x-cursor.x,point.y-cursor.y)*.36);
-    segments.push(`C ${cursor.x+tangent.x*reach} ${cursor.y+tangent.y*reach} ${point.x-direction.x*reach} ${point.y-direction.y*reach} ${point.x} ${point.y}`);
-    cursor=point; tangent=direction;
-  }
-  function circle(cx,cy,radius,angle,direction){
-    const at=a=>({x:cx+radius*Math.cos(a),y:cy+radius*Math.sin(a)});
-    const along=a=>({x:-Math.sin(a)*direction,y:Math.cos(a)*direction});
-    connect(at(angle),along(angle));
-    for(let step=1;step<=2;step++){
-      const nextAngle=angle+direction*(Math.PI*11/6)*step/2;
-      cursor=at(nextAngle); tangent=along(nextAngle);
-      segments.push(`A ${radius} ${radius} 0 0 ${direction>0?1:0} ${cursor.x} ${cursor.y}`);
-    }
-  }
-  circle(x(.50),y(.29),usable*.46,Math.PI,-1);
-  connect({x:x(.48),y:y(.48)},{x:.55,y:.835});
-  circle(x(.53),y(.67),usable*.39,0,1);
-  connect({x:x(.20),y:y(.87)},{x:-.35,y:.937});
-  connect({x:x(.65),y:finish},{x:.4,y:.9165});
-  const path=segments.join(' ');
-  timelinePath.setAttribute('d',path);
-  pathLength=timelinePath.getTotalLength();
-}
-function updateStory(now=performance.now()){
-  flightTickPending=false;
-  const bounds=processSection.getBoundingClientRect();
-  const travel=processSection.offsetHeight-innerHeight;
-  const p=clamp(-bounds.top/Math.max(1,travel),0,1);
-  // Four steps arrive in order and stay visible as the story progresses.
-  const thresholds=[.055,.275,.50,.735];
-  processSteps.forEach((step,i)=>{
-    const active=p>=thresholds[i];
-    step.classList.toggle('is-revealed',active);
-    step.classList.toggle('is-passed',active);
-  });
-  timelineFill.style.height=(p*100)+'%';
-  if(reduceMotion||!pathLength){timelineFlyer.style.opacity='0';return;}
-  // Let the bee leave naturally with the section instead of fading early.
-  const show=bounds.top<innerHeight*.85&&bounds.bottom>0;
-  timelineFlyer.style.opacity=show?'1':'0';
-  if(!show){dots.forEach(dot=>dot.style.opacity='0');storyFrameTime=0;return;}
-  // Stretch the flight over the entire sticky scroll, finishing near the exit.
-  const target=clamp((p-.015)/.90,0,1);
-  const elapsed=storyFrameTime?Math.min(64,now-storyFrameTime):16.67;
-  storyFrameTime=now;
-  storyCurrent+=(target-storyCurrent)*(1-Math.exp(-elapsed/130));
-  if(Math.abs(target-storyCurrent)<.0005){storyCurrent=target;storyFrameTime=0;}
-  else queueStory();
-  const distance=storyCurrent*pathLength;
-  const pt=timelinePath.getPointAtLength(distance);
-  const a=timelinePath.getPointAtLength(Math.max(0,distance-9));
-  const b=timelinePath.getPointAtLength(Math.min(pathLength,distance+9));
-  const bank=clamp((b.x-a.x)*.7,-25,25);
-  timelineFlyer.style.transform=`translate3d(${pt.x}px,${pt.y}px,0) translate(-50%,-50%) rotate(${bank.toFixed(1)}deg)`;
-  dots.forEach((dot,i)=>{
-    const prev=distance-(i+1)*9;
-    if(prev<=0){dot.style.opacity='0';return;}
-    const pos=timelinePath.getPointAtLength(prev);
-    dot.setAttribute('cx',pos.x.toFixed(2));
-    dot.setAttribute('cy',pos.y.toFixed(2));
-    dot.style.opacity=String(.55*(1-i/dotCount));
-  });
-}
-function queueStory(){if(!flightTickPending){flightTickPending=true;requestAnimationFrame(updateStory)}}
-layoutStoryBee();updateStory();
-addEventListener('scroll',queueStory,{passive:true});
-addEventListener('resize',()=>{layoutStoryBee();queueStory()},{passive:true});
-if(document.fonts?.ready)document.fonts.ready.then(()=>{layoutStoryBee();queueStory()});
 </script><!-- Match the width of the three hero headline lines. -->
 <script>
 (() => {
@@ -2055,33 +1939,14 @@ if(document.fonts?.ready)document.fonts.ready.then(()=>{layoutStoryBee();queueSt
   if ('ResizeObserver' in window) new ResizeObserver(scheduleEqualise).observe(copy);
 })();
 </script>
-<script>
-// Reuse each fill's exact curve so the outline stays on top of the liquid edge.
-document.querySelectorAll('.hero-honey-drip, .pricing-honey-bottom, .pricing-honey-top, .process-liquid-edge').forEach(svg => {
-  const fill = svg.querySelector('path');
-  const shape = fill?.getAttribute('d');
-  if (!shape) return;
-  let contour;
-  if (svg.classList.contains('pricing-honey-top') || (svg.classList.contains('process-liquid-bottom') && !svg.classList.contains('process-liquid-bottom--mobile'))) {
-    contour = shape.match(/^(M[\s\S]*?)\s+V100\b/)?.[1];
-  } else {
-    const match = shape.match(/H\s*([\d.]+)\s+V\s*([\d.]+)\s+(C[\s\S]*?)\s*Z\s*$/i);
-    if (match) contour = `M${match[1]} ${match[2]} ${match[3]}`;
-  }
-  if (!contour) return;
-  const outline = document.createElementNS('http://www.w3.org/2000/svg', 'path');
-  outline.setAttribute('class', 'honey-contour');
-  outline.setAttribute('d', contour);
-  if (fill.hasAttribute('transform')) outline.setAttribute('transform', fill.getAttribute('transform'));
-  svg.append(outline);
-});
-</script>
+
 <script>
 const faqItems=[...document.querySelectorAll('.faq details')];
 faqItems.forEach(item=>item.addEventListener('toggle',()=>{
   if(item.open) faqItems.forEach(other=>{if(other!==item) other.open=false});
 }));
 </script>
+<script src="/assets/website-process.js?v=1" defer></script>
 <script src="assets/sectors.js"></script>
 <script src="assets/pricing-headline.js"></script>
 </body></html>

@@ -29,7 +29,9 @@
   const sector = sectors.find(([slug]) => path === `/industries/${slug}/`);
   const service = services.find(([href]) => href === path && href !== '/');
   const homepageMessage = "Hi SiteHoney, I'm interested in getting a website built for my business. Can we have a quick 5-minute call to discuss it?";
-  const message = sector
+  const message = path === '/portfolio/'
+    ? "Hi SiteHoney, I've been looking at your portfolio and would like a website for my business. Can we have a quick chat?"
+    : sector
     ? homepageMessage.replace('a website', `a ${sector[2]} website`)
     : service
       ? `Hi SiteHoney, I'm interested in ${service[1]}. Can we have a quick chat?`
@@ -83,7 +85,7 @@
             </div>
             <nav class="footer-navigation" aria-label="Footer navigation">
               <div class="footer-quick-links">
-              <div class="footer-column footer-explore"><h3>Explore</h3>${links([['/#how', 'How It Works'], ['/#included', 'What’s Included'], ['/#pricing', 'Pricing']])}</div>
+              <div class="footer-column footer-explore"><h3>Explore</h3>${links([['/portfolio/', 'Portfolio'], ['/#how', 'How It Works'], ['/#included', 'What’s Included'], ['/#pricing', 'Pricing']])}</div>
               <div class="footer-column footer-contact"><h3>Let’s talk</h3>
                 <a href="tel:+447544821621">07544 821 621</a>
                 <a href="${whatsapp}" target="_blank" rel="noopener noreferrer">Message us on WhatsApp</a>
