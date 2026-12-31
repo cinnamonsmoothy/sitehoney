@@ -570,3 +570,37 @@ body:is(.home-page, .portfolio-page) .process-liquid-bottom { display: none; }
 .home-included-wave-fill { fill: var(--yellow); }
 .home-included-wave-outline { fill: none; stroke: #000; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 @media (max-width: 800px) { .home-included-wave { height: 65px; } }
+
+/* One CTA sits below the copy on desktop and below the portrait on mobile. */
+body.home-page #first-impression .intro--portfolio-link {
+ grid-template-areas:"copy portrait" "cta portrait";
+ grid-template-rows:auto auto;
+ row-gap:36px;
+}
+body.home-page #first-impression .intro--portfolio-link .intro-copy { grid-area:copy; align-self:end; }
+body.home-page #first-impression .intro--portfolio-link .intro-portrait { grid-area:portrait; align-self:center; }
+body.home-page #first-impression .intro-portfolio-cta {
+ grid-area:cta; align-self:start; justify-self:start;
+ min-height:62px; padding:20px 32px; font-size:16px;
+}
+@media(max-width:800px) {
+ body.home-page #first-impression .intro--portfolio-link {
+  grid-template-areas:"copy" "portrait" "cta";
+  grid-template-rows:auto auto auto;
+  row-gap:42px;
+ }
+ body.home-page #first-impression .intro-portfolio-cta {
+  justify-self:center; margin-top:14px;
+  max-width:100%; padding:20px 28px;
+ }
+}
+
+/* Match the sector price heading on the homepage and portfolio. */
+body.home-page .price-card .price-head:has(.price-from) { display:grid; grid-template-columns:auto auto; justify-content:start; justify-items:start; align-items:center; column-gap:14px; row-gap:5px; }
+body.home-page .price-head .price-from { grid-column:1 / -1; grid-row:1; display:block; padding:0; border:0; border-radius:0; background:none; font-size:14px; font-weight:700; line-height:1.2; transform:translateY(7px); }
+body.home-page .price-head:has(.price-from) .price { grid-column:1; grid-row:2; }
+body.home-page .price-head:has(.price-from) .price-one-off { grid-column:2; grid-row:2; }
+@media(max-width:800px) {
+ body.home-page .price-card .price-head:has(.price-from) { justify-content:center; }
+ body.home-page .price-head .price-from { justify-self:start; text-align:left; font-size:13px; transform:translateY(6px); }
+}

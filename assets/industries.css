@@ -331,7 +331,7 @@ body.industry-page .process-liquid-top > path:first-child { fill: var(--cream); 
 
 @media (max-width: 800px) {
   .industry-page .price-card .price-head { justify-content: center; }
-  .industry-page .price-head .price-from { justify-self: center; text-align: center; }
+  .industry-page .price-head .price-from { justify-self: start; text-align: left; }
   .industry-page .price-head .price { text-align: center; }
 }
 

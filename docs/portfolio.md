@@ -13,3 +13,13 @@ The closing section reuses the homepage four-step process, with the same heading
 Project cards and sector filters are alphabetical in both the HTML and the filter script; All Websites stays first. Use title case for sector labels. When updating previews, change the image version in both `src` and `srcset` to avoid stale browser screenshots.
 
 The page uses the homepage layout and all sections from the four-step process onwards. After editing the homepage continuation, run `python3 scripts/sync-portfolio.py` to update the portfolio. It preserves the homepage process heading and corrects asset paths. The existing home feature, sector, pricing and service-card scripts are reused. Filter colours repeat the FAQ palette on hover only. Unselected tags are plain; the selected tag uses the original black fill.
+
+The monthly plan note is one shared component in `assets/site-plan-note.js` and `assets/site-plan-note.css`. To use the same wording, style and interaction on another page, load `/assets/site-plan-note.js?v=24-7-support` with `defer` and add `<site-plan-note></site-plan-note>` inside its pricing card. The component loads its own scoped stylesheet. Edit these two shared assets to update every instance; do not copy its rendered HTML. The portfolio sync script preserves the component.
+
+All website pricing cards now use `<site-plan-note>` (homepage, portfolio and sector pages). Each loads the same component asset. Sector page generation inherits the component from homepage pricing and includes its script. Homepage and portfolio prices also share the sector-style “From” label.
+
+Sector pages also use the homepage delivery heading, all four timestamped steps, and `assets/website-process.js`. `assets/website-process.css` adapts the shared timeline to sector layouts while retaining each page's existing section boundaries. Sector generation sources the process markup from the homepage.
+
+Sector process titles and descriptions live in `scripts/sector-process-content.py`. They are applied within the homepage's shared heading, four timestamped steps and animation so each sector retains relevant copy.
+
+The timed process uses `data-timed-process` and shared normal-flow text spacing in `assets/website-process.css` on home, portfolio and every sector. Timestamps, headings and descriptions reserve their own space. Short viewports use a naturally scrolling section instead of squeezing or clipping the steps.

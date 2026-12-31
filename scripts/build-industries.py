@@ -17,6 +17,7 @@ import runpy
 
 ROOT = Path(__file__).resolve().parents[1]
 SHARED = runpy.run_path(str(ROOT / 'scripts' / 'build-services.py'))
+TAILOR_PROCESS = runpy.run_path(str(ROOT / 'scripts' / 'sector-process-content.py'))['tailor_process']
 
 # Enable once the sector portfolio is ready to show again.
 SHOW_SECTOR_WORK = False
@@ -105,18 +106,8 @@ def build(industry):
             content = '<svg class="hero-cta-icon" viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="currentColor"><path d="M13.5 2 4.75 13h6.35l-.6 9 8.75-11h-6.35L13.5 2Z"/></svg><span>' + content + '</span>'
         return f'<a class="{classes}" href="{url}" target="_blank" rel="noopener noreferrer">{content}</a>'
 
-    process = SHARED['PROCESS']
-    process = re.sub(r'<div class="process-heading">.*?</div>', '', process, count=1, flags=re.S)
-    process = process.replace('aria-labelledby="process-heading"', 'aria-label="How we build your agency website"')
-    process = process.replace('Our four-step website process', 'Our three-step website process')
-    start = process.index('        <div class="process-step"')
-    end = process.index('        <svg class="timeline-flight"', start)
-    steps = ''.join(
-        f'<div class="process-step" data-process-step="{i}"><div class="process-number" aria-hidden="true">{i + 1}</div>'
-        f'<div class="process-step-copy"><h3>{escape(title)}</h3><p>{escape(copy)}</p></div></div>'
-        for i, (title, copy) in enumerate(industry['steps'])
-    )
-    process = process[:start] + steps + '\n' + process[end:]
+    # Shared structure and timestamps, with sector-specific titles and copy.
+    process = TAILOR_PROCESS(SHARED['PROCESS'], industry['slug'])
     footer = SHARED['FOOTER']
     cards = ''.join(
         f'<div class="feature"><div class="symbol" aria-hidden="true">{SHARED["icon"](icon)}</div>'
@@ -153,7 +144,8 @@ def build(industry):
     ]
     pricing_section = re.sub(r'<ul>.*?</ul>', '<ul>' + ''.join(f'<li>{escape(item)}</li>' for item in included_features) + '</ul>', pricing_section, count=1, flags=re.S)
     pricing_section = pricing_section.replace('Professional website design & build', 'Recruitment website design & build')
-    pricing_section = pricing_section.replace('<div class="price">£99</div>', '<span class="price-from">From</span><div class="price">£99</div>')
+    if 'class="price-from"' not in pricing_section:
+        pricing_section = pricing_section.replace('<div class="price">£99</div>', '<span class="price-from">From</span><div class="price">£99</div>')
 
     # Match the reference service page's liquid contour, without a pink rim.
     top_edge = re.search(r'<svg class="process-liquid-edge process-liquid-top".*?</svg>', SHARED['PROCESS'], re.S).group(0)
@@ -195,12 +187,14 @@ def build(industry):
   <link rel="stylesheet" href="/assets/service-editorial.css?v=mobile-art-fixes">
   <link rel="stylesheet" href="/assets/footer.css?v=sector-cta-divider">
   <link rel="stylesheet" href="/assets/navigation.css?v=portfolio-divider">
-  <link rel="stylesheet" href="/assets/industries.css?v=faq-cutout-white">
+  <link rel="stylesheet" href="/assets/industries.css?v=mobile-from-left">
   <script src="/assets/clean-urls.js" defer></script>
   <script src="/assets/navigation.js?v=portfolio-plain" defer></script><link rel="stylesheet" href="/assets/vendor/lenis.css"><script src="/assets/vendor/lenis.min.js" defer></script><script src="/assets/smooth-scroll.js?v=gentler-glide" defer></script>
   <script src="/assets/services.js" defer></script>
-  <script src="/assets/service-process.js?v=bee-visible-until-exit" defer></script>
+  <script src="/assets/website-process.js?v=content-spacing" defer></script>
+  <link rel="stylesheet" href="/assets/website-process.css?v=flow-spacing">
   <script src="/assets/pricing-headline.js?v=shared-pricing" defer></script>
+  <script src="/assets/site-plan-note.js?v=24-7-support" defer></script>
   <script src="/assets/industries.js?v=roomier-sector-titles" defer></script>
 </head>
 <body class="service-page editorial-service industry-page industry-{industry['slug']}">

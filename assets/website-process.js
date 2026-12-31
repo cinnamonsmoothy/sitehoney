@@ -1,4 +1,4 @@
-// Shared four-step website process for the homepage and portfolio.
+// Shared four-step website process for the homepage, portfolio, and sector pages.
 (() => {
 const reduceMotion=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const clamp=(value,min,max)=>Math.max(min,Math.min(max,value));
@@ -6,6 +6,22 @@ if (!document.querySelector('#how #process-timeline')) return;
 /* Sticky, cumulative four-step scroll story. The timeline and bee share one
    scroll progress value. Earlier steps NEVER disappear when later steps arrive. */
 const processSection=document.getElementById('how');
+// Use normal page flow whenever this page's actual text cannot fit the sticky panel.
+function fitStoryToViewport(){
+  if(!processSection.hasAttribute('data-timed-process'))return;
+  processSection.classList.remove('process-needs-flow');
+  const stick=processSection.querySelector('.process-stick');
+  if(getComputedStyle(stick).position!=='sticky')return;
+  const container=processSection.querySelector('.process-container');
+  const timeline=processSection.querySelector('.process-timeline');
+  const rows=[...timeline.querySelectorAll('.process-step')];
+  const last=rows[rows.length-1];
+  const availableBottom=stick.getBoundingClientRect().bottom-parseFloat(getComputedStyle(container).paddingBottom);
+  const contentOverflows=last.offsetTop+last.offsetHeight>timeline.clientHeight+1;
+  const panelOverflows=timeline.getBoundingClientRect().bottom>availableBottom+1;
+  processSection.classList.toggle('process-needs-flow',contentOverflows||panelOverflows);
+}
+
 const processTimeline=document.getElementById('process-timeline');
 const processSteps=[...document.querySelectorAll('[data-process-step]')];
 const timelineFill=document.getElementById('timeline-line-fill');
@@ -115,10 +131,10 @@ function updateStory(now=performance.now()){
   });
 }
 function queueStory(){if(!flightTickPending){flightTickPending=true;requestAnimationFrame(updateStory)}}
-layoutStoryBee();updateStory();
+fitStoryToViewport();layoutStoryBee();updateStory();
 addEventListener('scroll',queueStory,{passive:true});
-addEventListener('resize',()=>{layoutStoryBee();queueStory()},{passive:true});
-if(document.fonts?.ready)document.fonts.ready.then(()=>{layoutStoryBee();queueStory()});
+addEventListener('resize',()=>{fitStoryToViewport();layoutStoryBee();queueStory()},{passive:true});
+if(document.fonts?.ready)document.fonts.ready.then(()=>{fitStoryToViewport();layoutStoryBee();queueStory()});
 
 // Reuse each fill's exact curve so the outline stays on top of the liquid edge.
 document.querySelectorAll('.hero-honey-drip, .pricing-honey-bottom, .pricing-honey-top, .process-liquid-edge').forEach(svg => {
