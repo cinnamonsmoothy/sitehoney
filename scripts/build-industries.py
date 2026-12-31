@@ -194,7 +194,7 @@ def build(industry):
   <link rel="stylesheet" href="/assets/home-editorial.css?v=portfolio-process">
   <link rel="stylesheet" href="/assets/service-editorial.css?v=mobile-art-fixes">
   <link rel="stylesheet" href="/assets/footer.css?v=sector-cta-divider">
-  <link rel="stylesheet" href="/assets/navigation.css?v=portfolio-plain">
+  <link rel="stylesheet" href="/assets/navigation.css?v=portfolio-divider">
   <link rel="stylesheet" href="/assets/industries.css?v=faq-cutout-white">
   <script src="/assets/clean-urls.js" defer></script>
   <script src="/assets/navigation.js?v=portfolio-plain" defer></script><link rel="stylesheet" href="/assets/vendor/lenis.css"><script src="/assets/vendor/lenis.min.js" defer></script><script src="/assets/smooth-scroll.js?v=gentler-glide" defer></script>

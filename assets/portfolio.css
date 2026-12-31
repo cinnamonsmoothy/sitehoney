@@ -6,9 +6,9 @@
 .portfolio-page .skip-link:focus { top:14px; }
 .portfolio-page :is(a,button):focus-visible { outline:3px solid var(--ink); outline-offset:5px; }
 .portfolio-hero { position:relative; background:var(--yellow); padding:154px 0 78px; text-align:center; }
-.portfolio-hero h1 { max-width:950px; margin:0 auto 24px; font-size:clamp(52px,6.6vw,88px); line-height:1.08; }
+.portfolio-hero h1 { max-width:950px; margin:0 auto 44px; font-size:clamp(52px,6.6vw,88px); line-height:1.08; }
 .portfolio-hero h1 span { position:relative; isolation:isolate; }
-.portfolio-hero h1 span::before { content:''; position:absolute; left:-1.5%; right:-1.5%; height:24%; bottom:4%; z-index:-1; background:var(--pink); border-radius:45% 20% 40% 25%; transform:rotate(-1.4deg); }
+.portfolio-hero h1 span::before { content:''; position:absolute; left:-1.8%; right:-1.8%; height:28%; bottom:-2%; z-index:-1; background:url("/assets/portfolio-marker.svg") center / 100% 100% no-repeat; transform:rotate(-.7deg); }
 .portfolio-hero p { font-size:17px; line-height:1.75; margin:0 auto 28px; }
 .portfolio-actions { display:flex; align-items:center; justify-content:center; }
 .portfolio-page .portfolio-primary { display:inline-flex; align-items:center; justify-content:center; min-height:56px; padding:16px 28px; background:var(--ink); color:var(--cream); border:2px solid var(--ink); font-size:14px; font-weight:800; text-align:center; line-height:1.5; transition:transform .18s ease,box-shadow .18s ease; }

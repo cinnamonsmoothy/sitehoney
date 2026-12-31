@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 38" preserveAspectRatio="none">
+<defs><clipPath id="ink"><path d="M5 20 L11 10 Q91 7 160 10 T303 9 T456 8 Q577 5 691 7 L681 25 Q588 24 490 27 T301 27 T148 28 Q65 26 8 29 Z"/></clipPath></defs>
+<path d="M5 20 L11 10 Q91 7 160 10 T303 9 T456 8 Q577 5 691 7 L681 25 Q588 24 490 27 T301 27 T148 28 Q65 26 8 29 Z" fill="#f58acb"/>
+<g clip-path="url(#ink)" fill="none" stroke-linecap="round">
+<path d="M89 8.00 Q180 9.70 340 7.40 T662 6.00" stroke="#fff9ef" stroke-opacity=".22" stroke-width="0.63"/>
+<path d="M31 9.05 Q180 10.75 340 8.45 T558 7.05" stroke="#fff9ef" stroke-opacity=".12" stroke-width="0.35"/>
+<path d="M75 10.10 Q180 11.80 340 9.50 T625 8.10" stroke="#fff9ef" stroke-opacity=".22" stroke-width="0.40"/>
+<path d="M57 11.15 Q180 12.85 340 10.55 T586 9.15" stroke="#fff9ef" stroke-opacity=".18" stroke-width="0.61"/>
+<path d="M68 12.20 Q180 13.90 340 11.60 T558 10.20" stroke="#fff9ef" stroke-opacity=".12" stroke-width="0.49"/>
+<path d="M60 13.25 Q180 14.95 340 12.65 T646 11.25" stroke="#fff9ef" stroke-opacity=".12" stroke-width="0.51"/>
+<path d="M50 14.30 Q180 16.00 340 13.70 T543 12.30" stroke="#fff9ef" stroke-opacity=".28" stroke-width="0.35"/>
+<path d="M84 15.35 Q180 17.05 340 14.75 T626 13.35" stroke="#fff9ef" stroke-opacity=".18" stroke-width="0.53"/>
+<path d="M73 16.40 Q180 18.10 340 15.80 T576 14.40" stroke="#fff9ef" stroke-opacity=".12" stroke-width="0.64"/>
+<path d="M44 17.45 Q180 19.15 340 16.85 T549 15.45" stroke="#fff9ef" stroke-opacity=".12" stroke-width="0.32"/>
+<path d="M25 18.50 Q180 20.20 340 17.90 T607 16.50" stroke="#fff9ef" stroke-opacity=".12" stroke-width="0.32"/>
+<path d="M89 19.55 Q180 21.25 340 18.95 T543 17.55" stroke="#fff9ef" stroke-opacity=".28" stroke-width="0.56"/>
+<path d="M50 20.60 Q180 22.30 340 20.00 T686 18.60" stroke="#fff9ef" stroke-opacity=".28" stroke-width="0.28"/>
+<path d="M62 21.65 Q180 23.35 340 21.05 T659 19.65" stroke="#fff9ef" stroke-opacity=".22" stroke-width="0.26"/>
+<path d="M26 22.70 Q180 24.40 340 22.10 T607 20.70" stroke="#fff9ef" stroke-opacity=".18" stroke-width="0.44"/>
+<path d="M72 23.75 Q180 25.45 340 23.15 T555 21.75" stroke="#fff9ef" stroke-opacity=".18" stroke-width="0.32"/>
+<path d="M68 24.80 Q180 26.50 340 24.20 T682 22.80" stroke="#fff9ef" stroke-opacity=".12" stroke-width="0.38"/>
+<path d="M13 25.85 Q180 27.55 340 25.25 T640 23.85" stroke="#fff9ef" stroke-opacity=".22" stroke-width="0.50"/>
+<path d="M44 26.90 Q180 28.60 340 26.30 T605 24.90" stroke="#fff9ef" stroke-opacity=".12" stroke-width="0.37"/>
+<path d="M65 27.95 Q180 29.65 340 27.35 T612 25.95" stroke="#fff9ef" stroke-opacity=".12" stroke-width="0.48"/>
+<path d="M9 23 Q168 25 324 22 T686 19" stroke="#d954a9" stroke-opacity=".18" stroke-width="3"/>
+</g></svg>
