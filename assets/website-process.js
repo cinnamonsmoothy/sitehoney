@@ -6,6 +6,20 @@ if (!document.querySelector('#how #process-timeline')) return;
 /* Sticky, cumulative four-step scroll story. The timeline and bee share one
    scroll progress value. Earlier steps NEVER disappear when later steps arrive. */
 const processSection=document.getElementById('how');
+const processStick=processSection.querySelector('.process-stick');
+const sceneThemes=[...document.querySelectorAll('meta[name="theme-color"]')].map(node=>({node,original:node.getAttribute('content')}));
+let stickyTop=0,sceneActive=false;
+function setProcessScene(active){
+  if(active===sceneActive)return;
+  sceneActive=active;
+  document.documentElement.classList.toggle('is-process-scene',active);
+  sceneThemes.forEach(({node,original})=>{
+    if(active)node.setAttribute('content','#ffc901');
+    else if(original===null)node.removeAttribute('content');
+    else node.setAttribute('content',original);
+  });
+}
+addEventListener('pagehide',()=>setProcessScene(false));
 const processTimeline=document.getElementById('process-timeline');
 const processSteps=[...document.querySelectorAll('[data-process-step]')];
 const timelineFill=document.getElementById('timeline-line-fill');
@@ -25,6 +39,7 @@ const dots=Array.from({length:dotCount},(_,i)=>{
 });
 let pathLength=0,flightTickPending=false,storyCurrent=0,storyFrameTime=0;
 function layoutStoryBee(){
+  stickyTop=parseFloat(getComputedStyle(processStick).top)||0;
   const bounds=processTimeline.getBoundingClientRect();
   const w=bounds.width,h=bounds.height;
   if(!w||!h)return;
@@ -79,8 +94,10 @@ function updateStory(now=performance.now()){
   const bounds=processSection.getBoundingClientRect();
   // Use the same stable viewport as the sticky panel. Safari changes innerHeight
   // as its address bar moves, which must not change the reveal/exit points.
-  const travel=processSection.offsetHeight-processSection.querySelector('.process-stick').offsetHeight;
-  const p=clamp(-bounds.top/Math.max(1,travel),0,1);
+  const panelHeight=processStick.offsetHeight;
+  const travel=processSection.offsetHeight-panelHeight;
+  const p=clamp((stickyTop-bounds.top)/Math.max(1,travel),0,1);
+  setProcessScene(!reduceMotion&&bounds.top<=stickyTop+.5&&bounds.bottom>=panelHeight+stickyTop-.5);
   // Four steps arrive in order and stay visible as the story progresses.
   const thresholds=[.055,.275,.50,.735];
   processSteps.forEach((step,i)=>{

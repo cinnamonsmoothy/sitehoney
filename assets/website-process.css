@@ -89,3 +89,23 @@ body .process-section[data-timed-process] .process-timeline {
 @media(max-width:800px) {
  body .process-section[data-timed-process] .process-container { padding-top:100px; }
 }
+
+/* Balance the existing 100px top padding without squeezing the timeline. */
+@media(max-width:800px) and (prefers-reduced-motion:no-preference) {
+ body .process-section[data-timed-process] { --process-extra-bottom:76px; }
+ body .process-section[data-timed-process] .process-stick {
+  top:calc(var(--process-extra-bottom) * -.5);
+  height:calc(100svh + var(--process-extra-bottom));
+ }
+ body .process-section[data-timed-process] .process-container { padding-bottom:100px; }
+}
+@media(max-width:800px) and (max-height:700px) {
+ body .process-section[data-timed-process] { --process-extra-bottom:82px; }
+}
+@media(max-width:800px) and (max-height:620px) {
+ body .process-section[data-timed-process] { --process-extra-bottom:88px; }
+}
+/* Colour the page canvas and safe areas while the sticky scene fills the screen. */
+html.is-process-scene,
+html.is-process-scene body { background:#ffc901!important; }
+html.is-process-scene .process-section[data-timed-process] .process-liquid-edge { visibility:hidden; }
