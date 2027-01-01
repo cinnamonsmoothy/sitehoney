@@ -72,7 +72,7 @@
 }
 @media(max-width:680px) {
  .portfolio-grid > .portfolio-card,.portfolio-grid:is([data-visible-count="1"],[data-visible-count="2"]) > .portfolio-card { flex-basis:100%; }
- .portfolio-hero h1 { font-size:clamp(44px,12vw,72px); letter-spacing:-.065em; }
+ .portfolio-hero h1 { font-size:clamp(36px,9.6vw,60px); letter-spacing:-.065em; }
  .portfolio-hero p { max-width:340px; }
  .desktop-break { display:none; }
  .portfolio-gallery-heading h2 { max-width:320px; font-size:32px; }
