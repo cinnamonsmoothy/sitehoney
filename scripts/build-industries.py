@@ -19,8 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SHARED = runpy.run_path(str(ROOT / 'scripts' / 'build-services.py'))
 TAILOR_PROCESS = runpy.run_path(str(ROOT / 'scripts' / 'sector-process-content.py'))['tailor_process']
 
-# Enable once the sector portfolio is ready to show again.
-SHOW_SECTOR_WORK = False
+# Client case studies are reserved for Our Work, never sector pages.
 
 INDUSTRIES = [dict(
     slug='recruitment-agencies',
@@ -186,16 +185,16 @@ def build(industry):
   <link rel="stylesheet" href="/assets/home-editorial.css?v=portfolio-process">
   <link rel="stylesheet" href="/assets/service-editorial.css?v=mobile-art-fixes">
   <link rel="stylesheet" href="/assets/footer.css?v=sector-cta-divider">
-  <link rel="stylesheet" href="/assets/navigation.css?v=portfolio-divider">
-  <link rel="stylesheet" href="/assets/industries.css?v=mobile-from-left">
+  <link rel="stylesheet" href="/assets/navigation.css?v=sector-columns">
+  <link rel="stylesheet" href="/assets/industries.css?v=even-heading-gaps">
   <script src="/assets/clean-urls.js" defer></script>
-  <script src="/assets/navigation.js?v=portfolio-plain" defer></script><link rel="stylesheet" href="/assets/vendor/lenis.css"><script src="/assets/vendor/lenis.min.js" defer></script><script src="/assets/smooth-scroll.js?v=gentler-glide" defer></script>
+  <script src="/assets/navigation.js?v=garages-mechanics" defer></script><link rel="stylesheet" href="/assets/vendor/lenis.css"><script src="/assets/vendor/lenis.min.js" defer></script><script src="/assets/smooth-scroll.js?v=gentler-glide" defer></script>
   <script src="/assets/services.js" defer></script>
   <script src="/assets/website-process.js?v=original-bee-restored" defer></script>
   <link rel="stylesheet" href="/assets/website-process.css?v=original-bee-restored">
   <script src="/assets/pricing-headline.js?v=shared-pricing" defer></script>
   <script src="/assets/site-plan-note.js?v=24-7-support" defer></script>
-  <script src="/assets/industries.js?v=roomier-sector-titles" defer></script>
+  <script src="/assets/industries.js?v=even-heading-gaps" defer></script>
 </head>
 <body class="service-page editorial-service industry-page industry-{industry['slug']}">
 <a class="skip-link" href="#site-main">Skip to content</a>
@@ -308,8 +307,7 @@ Describe the work they’ll do, the skills that matter and what makes the opport
 </html>
 '''
 
-    if not SHOW_SECTOR_WORK:
-        page = re.sub(r'\s*<section\b[^>]*\bid="our-work"[^>]*>.*?</section>', '', page, flags=re.S)
+    page = re.sub(r'\s*<section\b[^>]*\bid="our-work"[^>]*>.*?</section>', '', page, flags=re.S)
     return re.sub(r'https://wa\.me/447544821621\?text=[^"\s]+', lambda _: url, page)
 
 

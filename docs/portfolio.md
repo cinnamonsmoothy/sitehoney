@@ -1,12 +1,12 @@
-# Portfolio
+# Our Work
 
-`portfolio/index.html` owns the eight project cards and their live links. Each card opens its website in a new tab. Keep the project list in the JSON-LD at the top of the page in sync when adding or removing cards.
+`our-work/index.html` owns the eight project cards and their live links. Each card opens its website in a new tab. Keep the project list in the JSON-LD at the top of the page in sync when adding or removing cards.
 
 `assets/portfolio.css` owns the page layout (three columns on wide desktops, two on smaller screens, one on mobile; the gallery fills the page width with side padding and centres incomplete rows. Filters with only one or two projects retain the original card sizes). `assets/portfolio.js` owns the sector filter. To hide the filter without removing it, set `data-sector-filters="false"` on the `portfolio-work` section in the page. All websites remain visible.
 
 Project previews are local WebP files in `assets/portfolio/`, in 640 and 1280 pixel widths. They are static snapshots of the live homepages. Refresh both sizes when a client website changes. Cards use lazy loading below the first row and do not load live websites or animations.
 
-The Portfolio entry in desktop and mobile menus lives in the shared `assets/navigation.js`. The footer link and closing CTA live in `assets/footer.js`. These update across all existing pages.
+The Our Work entry in desktop and mobile menus lives in the shared `assets/navigation.js`. The footer link and closing CTA live in `assets/footer.js`. These update across all existing pages.
 
 The closing section reuses the homepage four-step process, with the same heading, and the same London workspace illustration and global footer. `assets/website-process.js` is the shared animation for the homepage and portfolio. Preview images have their captured scrollbar gutters cropped off before both WebP sizes are generated.
 
@@ -27,3 +27,5 @@ The timed process uses `data-timed-process` and shared text spacing on desktop. 
 The gallery initially shows three websites on mobile (up to 680px) and 12 on larger screens. The centred “Show me more” button reveals another batch of the same size and hides when all matching results are visible. Changing sectors or crossing the mobile breakpoint resets the batch. With JavaScript unavailable all cards remain accessible.
 
 The shared bee animation is restored from release 4855469. It uses the original sticky scroll progress, flight path, smoothing and step reveal timing. Mobile does not switch to a different scrolling animation.
+
+The public page is `/our-work/`. The former `/portfolio/` URL redirects visitors to the new page. Keep asset names such as `portfolio.css` and the `portfolio/` preview image folder as internal implementation names.

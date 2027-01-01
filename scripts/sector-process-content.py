@@ -78,6 +78,24 @@ SECTOR_STEPS = {
 }
 
 
+SECTOR_STEPS.update({'garages-mechanics': [('Tell us about your services',
+  'Share the repairs and servicing you offer, your workshop or service area and how drivers contact you.'),
+ ('We put your services online',
+  'We build clear service pages, coverage information and direct routes for vehicle enquiries.'),
+ ('Review every workshop detail',
+  'Check your services, photos, coverage and contact routes, then request your revisions.'),
+ ('Ready for your next customer', 'Once approved, we connect your domain and launch your mechanic website.')],
+ 'news-media': [('Tell us about your publication',
+  'Share your editorial focus, topics, audience and the content your newsroom publishes.'),
+ ('We build your newsroom online',
+  'We organise your stories, topic pages and contact routes around the publishing setup you agree.'),
+ ('Review your publication’s website',
+  'Check article layouts, categories, branding and editorial contact details, then request your '
+  'revisions.'),
+ ('Bring your reporting online',
+  'Once approved, we connect your domain and launch your news and media website.')]})
+
+
 def tailor_process(markup, slug):
     steps = iter(SECTOR_STEPS[slug])
     def replace_step(match):

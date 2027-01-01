@@ -345,3 +345,6 @@ body.industry-page .process-liquid-top > path:first-child { fill: var(--cream); 
 
 /* The FAQ cutout must match the white related-services section above it. */
 body.industry-page .faq-wave-cutout { fill: #fff; }
+
+/* One responsive visible gap between every H1 line on every sector page. */
+.industry-page .hero h1 { display:flex; flex-direction:column; align-items:flex-start; column-gap:0; row-gap:clamp(16px,1.8vw,26px); }

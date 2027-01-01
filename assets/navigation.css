@@ -33,7 +33,23 @@
 }
 
 
-.nav .industries-menu .services-menu-list { max-height: min(70svh, 560px); overflow-y: auto; overscroll-behavior-y: contain; width: min(330px, calc(100vw - 40px)); }
+/* Sector links fill one column downwards, then the next, in equal halves. */
+.nav .industries-menu .services-menu-list {
+  --sector-menu-rows:7;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  grid-template-rows:repeat(var(--sector-menu-rows),auto);
+  grid-auto-flow:column;
+  column-gap:12px;
+  width:min(610px,calc(100vw - 40px));
+  max-height:none;
+  overflow:visible;
+}
+.nav .industries-menu .services-menu-list a { white-space:normal; }
+@media(min-width:801px) and (max-height:600px) {
+ .nav .industries-menu .services-menu-list { row-gap:2px; }
+ .nav .industries-menu .services-menu-list a { padding-block:6px; }
+}
 
 
 .nav .brand-logo,

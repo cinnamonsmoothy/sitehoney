@@ -78,3 +78,8 @@ SECTORS = [
  demo_title='Turn Interest Into A Useful Conversation.', demo_copy='Help visitors understand who your services are for and what to tell you when they enquire. A focused introduction gives both sides a stronger starting point.', demo_items=['The challenge they want help with', 'Their organisation and priorities', 'The next conversation with you'],
  blog='Share your perspective, explain a service or publish practical articles that show how you think.', article='A clearer starting point for your next project', article_copy='Before a project begins, define the challenge you want to work on and the outcome you hope to achieve. A short brief gives everyone a useful starting point.\n\nShare your priorities, the people involved and the questions you want to explore.')
 ]
+
+# Additional sectors use the same page renderer and shared components.
+from pathlib import Path
+import runpy
+SECTORS.extend(runpy.run_path(str(Path(__file__).with_name("sector-additions.py")))["SECTORS"])

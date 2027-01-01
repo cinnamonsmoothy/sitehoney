@@ -22,15 +22,17 @@
     ['solicitors-law-firms', 'Solicitors & Law Firms', 'legal services'],
     ['security-companies', 'Security Companies', 'security'],
     ['transport-logistics', 'Transport & Logistics', 'transport & logistics'],
-    ['consultants-professionals', 'Consultants & Professionals', 'consultancy']
-  ];
+    ['consultants-professionals', 'Consultants & Professionals', 'consultancy'],
+    ['garages-mechanics', 'Garages & Mechanics', 'mechanic'],
+    ['news-media', 'News & Media', 'news and media']
+  ].sort((a, b) => a[1].localeCompare(b[1], 'en-GB'));
   const escape = text => text.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;');
   const path = location.pathname.replace(/index\.html$/, '').replace(/\/?$/, '/');
   const sector = sectors.find(([slug]) => path === `/industries/${slug}/`);
   const service = services.find(([href]) => href === path && href !== '/');
   const homepageMessage = "Hi SiteHoney, I'm interested in getting a website built for my business. Can we have a quick 5-minute call to discuss it?";
-  const message = path === '/portfolio/'
-    ? "Hi SiteHoney, I've been looking at your portfolio and would like a website for my business. Can we have a quick chat?"
+  const message = path === '/our-work/'
+    ? "Hi SiteHoney, I've been looking at your work and would like a website for my business. Can we have a quick chat?"
     : sector
     ? homepageMessage.replace('a website', `a ${sector[2]} website`)
     : service
@@ -85,7 +87,7 @@
             </div>
             <nav class="footer-navigation" aria-label="Footer navigation">
               <div class="footer-quick-links">
-              <div class="footer-column footer-explore"><h3>Explore</h3>${links([['/portfolio/', 'Portfolio'], ['/#how', 'How It Works'], ['/#included', 'What’s Included'], ['/#pricing', 'Pricing']])}</div>
+              <div class="footer-column footer-explore"><h3>Explore</h3>${links([['/our-work/', 'Our Work'], ['/#how', 'How It Works'], ['/#included', 'What’s Included'], ['/#pricing', 'Pricing']])}</div>
               <div class="footer-column footer-contact"><h3>Let’s talk</h3>
                 <a href="tel:+447544821621">07544 821 621</a>
                 <a href="${whatsapp}" target="_blank" rel="noopener noreferrer">Message us on WhatsApp</a>
@@ -95,8 +97,8 @@
               </div>
               <div class="footer-column"><h3>Services</h3>${links(services)}</div>
               <div class="footer-sectors">
-                <div class="footer-column"><h3>Sectors</h3>${links(sectors.filter((_, index) => index % 2 === 0).map(([slug, label]) => [`/industries/${slug}/`, label]))}</div>
-                <div class="footer-column"><h3 class="footer-second-sectors-heading">Sectors</h3>${links(sectors.filter((_, index) => index % 2 === 1).map(([slug, label]) => [`/industries/${slug}/`, label]))}</div>
+                <div class="footer-column"><h3>Sectors</h3>${links(sectors.slice(0, Math.ceil(sectors.length / 2)).map(([slug, label]) => [`/industries/${slug}/`, label]))}</div>
+                <div class="footer-column"><h3 class="footer-second-sectors-heading">Sectors</h3>${links(sectors.slice(Math.ceil(sectors.length / 2)).map(([slug, label]) => [`/industries/${slug}/`, label]))}</div>
               </div>
 
             </nav>

@@ -159,10 +159,32 @@
     }
     return width;
   }
+  // One visible gap between every line, independent of font size or descenders.
+  const spacingContext = document.createElement('canvas').getContext('2d');
+  function inkBounds(line) {
+    const style = getComputedStyle(line);
+    spacingContext.font = `${style.fontStyle} ${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
+    const metrics = spacingContext.measureText(line.textContent.trim());
+    if (!Number.isFinite(metrics.fontBoundingBoxAscent) || !Number.isFinite(metrics.fontBoundingBoxDescent)) return null;
+    const rect = line.getBoundingClientRect();
+    const baseline = rect.top + (rect.height - metrics.fontBoundingBoxAscent - metrics.fontBoundingBoxDescent) / 2 + metrics.fontBoundingBoxAscent;
+    return { top: baseline - metrics.actualBoundingBoxAscent, bottom: baseline + metrics.actualBoundingBoxDescent };
+  }
+  function matchHeadingLineSpacing() {
+    if (!spacingContext || lines.length < 2) return;
+    const actualInk = lines.map(inkBounds);
+    if (actualInk.some(value => !value)) return;
+    const desired = parseFloat(getComputedStyle(heading).rowGap) || 0;
+    lines.slice(1).forEach((line, offset) => {
+      const i = offset + 1;
+      const current = actualInk[i].top - actualInk[i - 1].bottom;
+      line.style.marginTop = `${desired - current}px`;
+    });
+  }
   function measure() {
     if (ctaLabel) ctaLabel.textContent = matchMedia('(max-width: 600px)').matches ? 'Launch Your Website – £99' : fullCtaLabel;
     heading.style.fontSize = '';
-    lines.forEach(line => { line.style.fontSize = ''; });
+    lines.forEach(line => { line.style.fontSize = ''; line.style.marginTop = ''; });
     const available = Math.max(100, copy.clientWidth - 3);
     let widths = lines.map(renderedWidth);
     const widest = Math.max(0, ...widths);
@@ -190,6 +212,7 @@
       }
     });
     copy.style.setProperty('--hero-headline-width', `${target}px`);
+    matchHeadingLineSpacing();
     if (ctaLabel) {
       const labelWidth = renderedWidth(ctaLabel);
       const availableLabel = Math.max(1, target - buttonSpace - 2);

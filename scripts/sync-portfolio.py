@@ -3,7 +3,7 @@ from pathlib import Path
 import re
 ROOT = Path(__file__).resolve().parents[1]
 home = (ROOT / 'index.html').read_text()
-page = ROOT / 'portfolio/index.html'
+page = ROOT / 'our-work/index.html'
 html = page.read_text()
 tail = home[home.index('<section class="process-section"'):home.index('</main>')]
 # The portfolio introduction is periwinkle and uses an outlined process boundary.

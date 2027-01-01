@@ -47,6 +47,10 @@ def build_sector(sector, recruitment, render):
             ('What does hosting and maintenance include?', 'Hosting, maintenance and one hour of development time each month for website changes. Larger additions are scoped and quoted separately.'),
         ],
     )
+    # Optional sector-specific details use the same page structure.
+    for key in ('description', 'artwork_alt', 'faqs'):
+        if key in sector:
+            data[key] = sector[key]
     page = render(data)
     page = page.replace('Recruitment Agency Website Design | SiteHoney', escape(sector['name']) + ' Website Design | SiteHoney')
     message = 'https://wa.me/447544821621?text=' + quote(f"Hi SiteHoney, I'm interested in getting a {sector['title'].lower()} website built for my business. Can we have a quick 5-minute call to discuss it?")
@@ -65,11 +69,11 @@ def build_sector(sector, recruitment, render):
     page = page.replace(tools, replacement)
     page = page.replace('You know what hiring managers and candidates want to understand. Give that knowledge a home on your website.', 'You know the questions your customers ask. Give that knowledge a home on your website.')
     page = page.replace('Share interview advice, explain a sector you recruit in or introduce a new member of the team.', escape(sector['blog']))
+    if sector.get('blog_heading'):
+        page = page.replace('Write a blog.<br><span class="industry-blog-title-line">Share your expertise.</span>', escape(sector['blog_heading']) + '<br><span class="industry-blog-title-line">' + escape(sector['blog_heading_ending']) + '</span>')
+        page = page.replace('You know the questions your customers ask. Give that knowledge a home on your website.', escape(sector['blog_intro']))
     page = page.replace('What makes a great hiring brief?', escape(sector['article']))
     page = re.sub(r'<p data-article-typing>.*?</p>', lambda _: '<p data-article-typing>' + escape(sector['article_copy']) + '</p>', page, flags=re.S)
-    # The only verified portfolio example is accurately identified as recruitment.
-    page = page.replace('See how we bring specialist sectors, searchable jobs and clear client and candidate journeys together in a recruitment website.', 'Explore a real SiteHoney project: Tikpan’s recruitment website. A look at our design and approach in another sector.')
-    page = page.replace('aria-label="Our recruitment website work"', 'aria-label="A SiteHoney website project"')
     price = re.search(r'<section class="section pricing.*?</section>', page, re.S).group(0)
     included = ['Custom design, made for every screen', sector['services'][0][0], sector['services'][1][0], 'Clear phone, email & WhatsApp contact links', 'Two rounds of revisions & launch support']
     new_price = re.sub(r'<ul>.*?</ul>', '<ul>' + ''.join(f'<li>{escape(item)}</li>' for item in included) + '</ul>', price, count=1, flags=re.S)
@@ -84,8 +88,34 @@ def build_sector(sector, recruitment, render):
     return page
 
 
+def sync_sector_banners(page):
+    """Keep every moving banner in sync with sectors that supply banner copy."""
+    if 'sectors-marquee' not in page:
+        return page
+    def update_group(match):
+        cards = match[2]
+        for sector in SECTORS:
+            if not sector.get('banner_copy'):
+                continue
+            href = '/industries/' + sector['slug'] + '/'
+            art = '/assets/illustrations/neobrutalist-people/sectors/' + sector['art']
+            card = (f'<a class="sector-card sector-card-link" href="{href}">'
+                f'<div class="sector-card-art"><img src="{art}-800.webp" srcset="{art}-480.webp 480w, {art}-800.webp 800w" '
+                'sizes="(max-width: 600px) 205px, (max-width: 1174px) 216px, (max-width: 1467px) 18.4vw, 270px" '
+                'width="800" height="800" alt="" loading="lazy" decoding="async"></div>'
+                f'<div class="sector-card-copy"><h3>{escape(sector["name"])}</h3><p>{escape(sector["banner_copy"])}</p></div></a>')
+            pattern = r'<a class="sector-card sector-card-link" href="' + re.escape(href) + r'">.*?</a>'
+            if re.search(pattern, cards, re.S):
+                cards = re.sub(pattern, lambda _: card, cards, flags=re.S)
+            else:
+                cards += '\n' + card + '\n'
+        return match[1] + cards + match[3]
+    page = re.sub(r'(<div class="sector-group">)(.*?)(</div>\s*</div>\s*</div>)', update_group, page, flags=re.S)
+    return re.sub(r'Business sectors\. Scroll to explore all \d+ sectors\.', f'Business sectors. Scroll to explore all {len(SECTORS) + 1} sectors.', page)
+
+
 def connect_sectors():
-    entries = [('recruitment-agencies', 'Recruitment Agencies')] + [(s['slug'], s['name']) for s in SECTORS]
+    entries = sorted([('recruitment-agencies', 'Recruitment Agencies')] + [(s['slug'], s['name']) for s in SECTORS], key=lambda item: item[1].casefold())
     links = ''.join(f'<a href="/industries/{slug}/">{escape(name)}</a>' for slug, name in entries)
     # All production pages, including the homepage source used by build-services.
     for path in [ROOT / 'index.html', *ROOT.glob('*/index.html'), *ROOT.glob('industries/*/index.html')]:
@@ -97,6 +127,7 @@ def connect_sectors():
             for sector in SECTORS:
                 pattern = r'<article class="sector-card">(?:(?!</article>).)*' + re.escape(sector['art']) + r'(?:(?!</article>).)*</article>'
                 page = re.sub(pattern, lambda m: m[0].replace('<article class="sector-card">', f'<a class="sector-card sector-card-link" href="/industries/{sector["slug"]}/">', 1).removesuffix('</article>') + '</a>', page, flags=re.S)
+        page = sync_sector_banners(page)
         path.write_text(page)
 
 

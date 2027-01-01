@@ -8,7 +8,7 @@ if (!document.querySelector('script[src*="/assets/service-card-art.js"]')) {
 // Every page using shared navigation also receives the global footer.
 if (!document.querySelector('script[src*="/assets/footer.js"]')) {
   const footerScript = document.createElement('script');
-  footerScript.src = '/assets/footer.js?v=portfolio-clean';
+  footerScript.src = '/assets/footer.js?v=garages-mechanics';
   document.body.append(footerScript);
 }
 
@@ -16,7 +16,7 @@ if (!document.querySelector('script[src*="/assets/footer.js"]')) {
   const navigation = document.querySelector('#site-nav');
   if (!navigation) return;
   // Top-level links live here so existing and future pages share the same menu.
-  const primaryLinks = [['/portfolio/', 'Portfolio']];
+  const primaryLinks = [['/our-work/', 'Our Work']];
   const menuContainer = navigation.querySelector('.nav-menus');
   primaryLinks.forEach(([href, label]) => {
     let link = menuContainer?.querySelector(`a[href="${href}"]`);
@@ -31,6 +31,14 @@ if (!document.querySelector('script[src*="/assets/footer.js"]')) {
       link.setAttribute('aria-current', 'page');
     }
   });
+  // Sort the source list before creating the mobile copy, so both menus match.
+  const sectorMenu = navigation.querySelector('.industries-menu .services-menu-list');
+  if (sectorMenu) {
+    [...sectorMenu.querySelectorAll('a')]
+      .sort((a, b) => a.textContent.localeCompare(b.textContent, 'en-GB'))
+      .forEach(link => sectorMenu.append(link));
+    sectorMenu.style.setProperty('--sector-menu-rows', Math.ceil(sectorMenu.children.length / 2));
+  }
   const menus = [...navigation.querySelectorAll('.services-menu')];
   const mobileViewport = matchMedia('(max-width: 800px)');
   const process = document.querySelector('#how');
