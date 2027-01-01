@@ -312,3 +312,18 @@
 /* Shared text selection, including the pricing component. */
 ::selection { background:#000; color:#fff; }
 ::-moz-selection { background:#000; color:#fff; }
+
+/* The close X stays unboxed in every mobile browser state, including focus and tap. */
+@media(max-width:800px) {
+ .mobile-site-menu .mobile-menu-header .mobile-menu-close,
+ .mobile-site-menu .mobile-menu-header .mobile-menu-close:hover,
+ .mobile-site-menu .mobile-menu-header .mobile-menu-close:active,
+ .mobile-site-menu .mobile-menu-header .mobile-menu-close:focus,
+ .mobile-site-menu .mobile-menu-header .mobile-menu-close:focus-visible {
+  appearance:none!important; -webkit-appearance:none!important;
+  outline:0!important; box-shadow:none!important;
+  border:0!important; border-radius:0!important;
+  background:transparent!important;
+  -webkit-tap-highlight-color:transparent!important;
+ }
+}
