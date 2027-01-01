@@ -22,8 +22,8 @@ Sector pages also use the homepage delivery heading, all four timestamped steps,
 
 Sector process titles and descriptions live in `scripts/sector-process-content.py`. They are applied within the homepage's shared heading, four timestamped steps and animation so each sector retains relevant copy.
 
-The timed process uses `data-timed-process` and shared normal-flow text spacing in `assets/website-process.css` on home, portfolio and every sector. Timestamps, headings and descriptions reserve their own space. Short viewports use a naturally scrolling section instead of squeezing or clipping the steps.
+The timed process uses `data-timed-process` and shared text spacing on desktop. Mobile retains the original sticky timeline layout and scroll animation.
 
 The gallery initially shows three websites on mobile (up to 680px) and 12 on larger screens. The centred “Show me more” button reveals another batch of the same size and hides when all matching results are visible. Changing sectors or crossing the mobile breakpoint resets the batch. With JavaScript unavailable all cards remain accessible.
 
-The shared timeline keeps its bee and dotted flight trail in natural scrolling layouts on shorter screens. Flight progress follows the badge positions through the viewport; the reduced motion preference still disables the bee.
+The shared bee animation is restored from release 4855469. It uses the original sticky scroll progress, flight path, smoothing and step reveal timing. Mobile does not switch to a different scrolling animation.

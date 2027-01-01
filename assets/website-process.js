@@ -1,4 +1,4 @@
-// Shared four-step website process for the homepage, portfolio, and sector pages.
+// Shared four-step website process for the homepage and portfolio.
 (() => {
 const reduceMotion=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const clamp=(value,min,max)=>Math.max(min,Math.min(max,value));
@@ -6,22 +6,6 @@ if (!document.querySelector('#how #process-timeline')) return;
 /* Sticky, cumulative four-step scroll story. The timeline and bee share one
    scroll progress value. Earlier steps NEVER disappear when later steps arrive. */
 const processSection=document.getElementById('how');
-// Use normal page flow whenever this page's actual text cannot fit the sticky panel.
-function fitStoryToViewport(){
-  if(!processSection.hasAttribute('data-timed-process'))return;
-  processSection.classList.remove('process-needs-flow');
-  const stick=processSection.querySelector('.process-stick');
-  if(getComputedStyle(stick).position!=='sticky')return;
-  const container=processSection.querySelector('.process-container');
-  const timeline=processSection.querySelector('.process-timeline');
-  const rows=[...timeline.querySelectorAll('.process-step')];
-  const last=rows[rows.length-1];
-  const availableBottom=stick.getBoundingClientRect().bottom-parseFloat(getComputedStyle(container).paddingBottom);
-  const contentOverflows=last.offsetTop+last.offsetHeight>timeline.clientHeight+1;
-  const panelOverflows=timeline.getBoundingClientRect().bottom>availableBottom+1;
-  processSection.classList.toggle('process-needs-flow',contentOverflows||panelOverflows);
-}
-
 const processTimeline=document.getElementById('process-timeline');
 const processSteps=[...document.querySelectorAll('[data-process-step]')];
 const timelineFill=document.getElementById('timeline-line-fill');
@@ -40,11 +24,9 @@ const dots=Array.from({length:dotCount},(_,i)=>{
   return node;
 });
 let pathLength=0,flightTickPending=false,storyCurrent=0,storyFrameTime=0;
-let flowingStory=false,flightStart=0,flightEnd=1;
 function layoutStoryBee(){
   const bounds=processTimeline.getBoundingClientRect();
   const w=bounds.width,h=bounds.height;
-  flowingStory=getComputedStyle(processSection.querySelector('.process-stick')).position!=='sticky';
   if(!w||!h)return;
   timelineSVG.setAttribute('viewBox',`0 0 ${w} ${h}`);
   // Offset positions ignore the entrance transform, so the flight stays on the badges.
@@ -65,7 +47,6 @@ function layoutStoryBee(){
   const usable=right-left;
   const x=fraction=>left+usable*fraction;
   const start=centres[0], finish=centres[centres.length-1]+40;
-  flightStart=start; flightEnd=finish;
   const span=finish-start, y=fraction=>start+span*fraction;
   const segments=[`M ${x(.68)} ${start}`];
   let cursor={x:x(.68),y:start}, tangent={x:0,y:1};
@@ -97,29 +78,22 @@ function updateStory(now=performance.now()){
   flightTickPending=false;
   const bounds=processSection.getBoundingClientRect();
   const travel=processSection.offsetHeight-innerHeight;
-  const timelineBounds=processTimeline.getBoundingClientRect();
-  // Natural-flow panels follow the badges through the viewport instead of
-  // dividing by the sticky section's scroll distance (which can be zero).
-  const p=flowingStory
-    ?clamp((innerHeight*.60-timelineBounds.top-flightStart)/Math.max(1,flightEnd-flightStart),0,1)
-    :clamp(-bounds.top/Math.max(1,travel),0,1);
+  const p=clamp(-bounds.top/Math.max(1,travel),0,1);
   // Four steps arrive in order and stay visible as the story progresses.
   const thresholds=[.055,.275,.50,.735];
   processSteps.forEach((step,i)=>{
-    const active=flowingStory||p>=thresholds[i];
+    const active=p>=thresholds[i];
     step.classList.toggle('is-revealed',active);
     step.classList.toggle('is-passed',active);
   });
   timelineFill.style.height=(p*100)+'%';
   if(reduceMotion||!pathLength){timelineFlyer.style.opacity='0';return;}
   // Let the bee leave naturally with the section instead of fading early.
-  const show=flowingStory
-    ?timelineBounds.top<innerHeight&&timelineBounds.bottom>0
-    :bounds.top<innerHeight*.85&&bounds.bottom>0;
+  const show=bounds.top<innerHeight*.85&&bounds.bottom>0;
   timelineFlyer.style.opacity=show?'1':'0';
   if(!show){dots.forEach(dot=>dot.style.opacity='0');storyFrameTime=0;return;}
   // Stretch the flight over the entire sticky scroll, finishing near the exit.
-  const target=flowingStory?p:clamp((p-.015)/.90,0,1);
+  const target=clamp((p-.015)/.90,0,1);
   const elapsed=storyFrameTime?Math.min(64,now-storyFrameTime):16.67;
   storyFrameTime=now;
   storyCurrent+=(target-storyCurrent)*(1-Math.exp(-elapsed/130));
@@ -141,10 +115,10 @@ function updateStory(now=performance.now()){
   });
 }
 function queueStory(){if(!flightTickPending){flightTickPending=true;requestAnimationFrame(updateStory)}}
-fitStoryToViewport();layoutStoryBee();updateStory();
+layoutStoryBee();updateStory();
 addEventListener('scroll',queueStory,{passive:true});
-addEventListener('resize',()=>{fitStoryToViewport();layoutStoryBee();queueStory()},{passive:true});
-if(document.fonts?.ready)document.fonts.ready.then(()=>{fitStoryToViewport();layoutStoryBee();queueStory()});
+addEventListener('resize',()=>{layoutStoryBee();queueStory()},{passive:true});
+if(document.fonts?.ready)document.fonts.ready.then(()=>{layoutStoryBee();queueStory()});
 
 // Reuse each fill's exact curve so the outline stays on top of the liquid edge.
 document.querySelectorAll('.hero-honey-drip, .pricing-honey-bottom, .pricing-honey-top, .process-liquid-edge').forEach(svg => {
