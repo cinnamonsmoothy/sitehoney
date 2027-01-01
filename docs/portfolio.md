@@ -25,3 +25,5 @@ Sector process titles and descriptions live in `scripts/sector-process-content.p
 The timed process uses `data-timed-process` and shared normal-flow text spacing in `assets/website-process.css` on home, portfolio and every sector. Timestamps, headings and descriptions reserve their own space. Short viewports use a naturally scrolling section instead of squeezing or clipping the steps.
 
 The gallery initially shows three websites on mobile (up to 680px) and 12 on larger screens. The centred “Show me more” button reveals another batch of the same size and hides when all matching results are visible. Changing sectors or crossing the mobile breakpoint resets the batch. With JavaScript unavailable all cards remain accessible.
+
+The shared timeline keeps its bee and dotted flight trail in natural scrolling layouts on shorter screens. Flight progress follows the badge positions through the viewport; the reduced motion preference still disables the bee.

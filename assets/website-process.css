@@ -149,8 +149,6 @@ body .process-section[data-timed-process] .process-timeline {
  body .process-section[data-timed-process] .process-container { height:auto; padding:0; gap:48px; }
  body .process-section[data-timed-process] .process-timeline { height:auto; grid-template-rows:repeat(4,auto); row-gap:32px; }
  body .process-section[data-timed-process] .process-step { opacity:1; transform:none; filter:none; }
- body .process-section[data-timed-process] .timeline-flyer,
- body .process-section[data-timed-process] .timeline-flight { display:none; }
 }
 
 /* Content measurements also cover unusual screen shapes and longer sector copy. */
@@ -159,5 +157,9 @@ body .process-section[data-timed-process].process-needs-flow .process-stick { po
 body .process-section[data-timed-process].process-needs-flow .process-container { height:auto; padding:0; gap:48px; }
 body .process-section[data-timed-process].process-needs-flow .process-timeline { height:auto; grid-template-rows:repeat(4,auto); row-gap:32px; }
 body .process-section[data-timed-process].process-needs-flow .process-step { opacity:1; transform:none; filter:none; }
-body .process-section[data-timed-process].process-needs-flow .timeline-flyer,
-body .process-section[data-timed-process].process-needs-flow .timeline-flight { display:none; }
+
+/* Scrolling layouts keep the bee; only a reduced-motion preference hides it. */
+@media(prefers-reduced-motion:reduce) {
+ body .process-section[data-timed-process] .timeline-flyer,
+ body .process-section[data-timed-process] .timeline-flight { display:none; }
+}

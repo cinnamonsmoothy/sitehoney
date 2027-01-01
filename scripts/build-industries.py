@@ -191,8 +191,8 @@ def build(industry):
   <script src="/assets/clean-urls.js" defer></script>
   <script src="/assets/navigation.js?v=portfolio-plain" defer></script><link rel="stylesheet" href="/assets/vendor/lenis.css"><script src="/assets/vendor/lenis.min.js" defer></script><script src="/assets/smooth-scroll.js?v=gentler-glide" defer></script>
   <script src="/assets/services.js" defer></script>
-  <script src="/assets/website-process.js?v=content-spacing" defer></script>
-  <link rel="stylesheet" href="/assets/website-process.css?v=flow-spacing">
+  <script src="/assets/website-process.js?v=mobile-bee-flow" defer></script>
+  <link rel="stylesheet" href="/assets/website-process.css?v=mobile-bee-flow">
   <script src="/assets/pricing-headline.js?v=shared-pricing" defer></script>
   <script src="/assets/site-plan-note.js?v=24-7-support" defer></script>
   <script src="/assets/industries.js?v=roomier-sector-titles" defer></script>
