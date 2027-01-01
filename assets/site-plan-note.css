@@ -6,3 +6,7 @@ button:focus-visible { outline:3px solid var(--pink,#f58acb); outline-offset:3px
 .plan-popup { position:fixed; inset:auto; margin:0; max-width:none; max-height:none; padding:14px 16px; border:2px solid var(--ink,#000); border-radius:12px; background:var(--cream,#fff9ef); color:var(--ink,#000); box-shadow:4px 4px 0 var(--ink,#000); font-family:inherit; font-size:12px; font-weight:500; letter-spacing:normal; line-height:1.55; text-align:left; overflow:visible; }
 .plan-popup p { margin:0; }
 .plan-popup p + p { margin-top:12px; }
+
+/* Shared text selection, including the pricing component. */
+::selection { background:#000; color:#fff; }
+::-moz-selection { background:#000; color:#fff; }

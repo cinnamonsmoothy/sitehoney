@@ -1,4 +1,4 @@
-// Shared four-step website process for the homepage and portfolio.
+// Shared four-step website process for the homepage, Our Work and industry pages.
 (() => {
 const reduceMotion=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const clamp=(value,min,max)=>Math.max(min,Math.min(max,value));
@@ -77,7 +77,9 @@ function layoutStoryBee(){
 function updateStory(now=performance.now()){
   flightTickPending=false;
   const bounds=processSection.getBoundingClientRect();
-  const travel=processSection.offsetHeight-innerHeight;
+  // Use the same stable viewport as the sticky panel. Safari changes innerHeight
+  // as its address bar moves, which must not change the reveal/exit points.
+  const travel=processSection.offsetHeight-processSection.querySelector('.process-stick').offsetHeight;
   const p=clamp(-bounds.top/Math.max(1,travel),0,1);
   // Four steps arrive in order and stay visible as the story progresses.
   const thresholds=[.055,.275,.50,.735];

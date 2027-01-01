@@ -25,3 +25,5 @@ News & Media now targets independent publishers, local newsrooms and broadcaster
 Moving banners are kept in sync by `sync_sector_banners` in `scripts/build-sector-pages.py`, using each additional sector's `banner_copy` and artwork fields. Both the homepage and Our Work contain 14 unique cards, including Garage and News & Media. `assets/sectors.js` initialises each banner independently and reuses the existing looping and visibility behaviour.
 
 The Garage sector is now Garages & Mechanics at `/industries/garages-mechanics/`, with a Mechanic H1 and broader repairs, servicing and mobile mechanic copy. `/industries/garage/` redirects there. Menus, the footer and moving banner labels are generated from the new sector name.
+
+The four-step process uses the homepage markup, website-process.css and website-process.js. Service-only timeline selectors exclude industry pages. Industry copy lives in sector-process-content.py; never add separate sector timing, positioning or spacing rules. Scroll progress uses the stable sticky panel height rather than Safari’s changing innerHeight.

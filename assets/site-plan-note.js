@@ -6,7 +6,7 @@
       if (this.shadowRoot) return;
       const root = this.attachShadow({ mode: 'open' });
       root.innerHTML = `
-        <link rel="stylesheet" href="/assets/site-plan-note.css?v=2">
+        <link rel="stylesheet" href="/assets/site-plan-note.css?v=black-selection">
         <div class="plan-note">
           <div class="plan-first">Hosting, maintenance, 24/7 support and SiteHoney Portal access</div>
           <div class="plan-price"><span>£19/month. Cancel anytime.</span><button type="button" aria-label="What is included in the monthly plan?" aria-expanded="false" aria-controls="plan-details">?</button></div>

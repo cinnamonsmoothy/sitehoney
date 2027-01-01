@@ -12,7 +12,7 @@ The closing section reuses the homepage four-step process, with the same heading
 
 Project cards and sector filters are alphabetical in both the HTML and the filter script; All Websites stays first. Use title case for sector labels. When updating previews, change the image version in both `src` and `srcset` to avoid stale browser screenshots.
 
-The page uses the homepage layout and all sections from the four-step process onwards. After editing the homepage continuation, run `python3 scripts/sync-portfolio.py` to update the portfolio. It preserves the homepage process heading and corrects asset paths. The existing home feature, sector, pricing and service-card scripts are reused. Filter colours repeat the FAQ palette on hover only. Unselected tags are plain; the selected tag uses the original black fill.
+The page uses the homepage layout and all sections from the four-step process onwards. After editing the homepage continuation, run `python3 scripts/sync-portfolio.py` to update the portfolio. It preserves the homepage process heading and corrects asset paths. The existing home feature, sector, pricing and service-card scripts are reused. Filter colours repeat the same fixed five-colour palette as the website cards on hover only. Unselected tags are plain; the selected tag uses the original black fill.
 
 The monthly plan note is one shared component in `assets/site-plan-note.js` and `assets/site-plan-note.css`. To use the same wording, style and interaction on another page, load `/assets/site-plan-note.js?v=24-7-support` with `defer` and add `<site-plan-note></site-plan-note>` inside its pricing card. The component loads its own scoped stylesheet. Edit these two shared assets to update every instance; do not copy its rendered HTML. The portfolio sync script preserves the component.
 
@@ -22,10 +22,12 @@ Sector pages also use the homepage delivery heading, all four timestamped steps,
 
 Sector process titles and descriptions live in `scripts/sector-process-content.py`. They are applied within the homepage's shared heading, four timestamped steps and animation so each sector retains relevant copy.
 
-The timed process uses `data-timed-process` and shared text spacing on desktop. Mobile retains the original sticky timeline layout and scroll animation.
+The timed process uses `data-timed-process` and one shared layout on homepage, Our Work and sector pages. Mobile captions stay in normal flow inside the sticky panel, so industry copy can wrap without overlap.
 
 The gallery initially shows three websites on mobile (up to 680px) and 12 on larger screens. The centred “Show me more” button reveals another batch of the same size and hides when all matching results are visible. Changing sectors or crossing the mobile breakpoint resets the batch. With JavaScript unavailable all cards remain accessible.
 
-The shared bee animation is restored from release 4855469. It uses the original sticky scroll progress, flight path, smoothing and step reveal timing. Mobile does not switch to a different scrolling animation.
+The shared bee flight path, smoothing and four reveal thresholds come from release 4855469. Scroll progress uses the sticky panel height, matching its stable svh layout while Safari’s address bar moves. All pages use this same asset.
 
 The public page is `/our-work/`. The former `/portfolio/` URL redirects visitors to the new page. Keep asset names such as `portfolio.css` and the `portfolio/` preview image folder as internal implementation names.
+
+Website card browser bars repeat only this fixed five-colour palette: yellow `#ffc901`, pink `#f58acb`, periwinkle `#98a5f5`, teal `#12b4a2`, and coral `#ff7051`. These match the delivery section background and its four numbered steps. Keep future cards and filter hover colours on this same five-colour cycle.

@@ -1,5 +1,5 @@
 /* Portfolio uses the shared navigation, footer, colours, and typography. */
-.portfolio-page { --yellow:#ffc901; --ink:#000; --pink:#f58acb; --periwinkle:#98a5f5; --teal:#12b4a2; --cream:#fff9ef; background:var(--cream); color:var(--ink); }
+.portfolio-page { --yellow:#ffc901; --ink:#000; --pink:#f58acb; --periwinkle:#98a5f5; --teal:#12b4a2; --coral:#ff7051; --cream:#fff9ef; background:var(--cream); color:var(--ink); }
 .portfolio-page .portfolio-wrap { width:min(1160px,calc(100% - 72px)); margin-inline:auto; }
 .portfolio-hero h1,.portfolio-gallery-heading h2,.portfolio-card h3 { color:var(--ink); font-weight:700; letter-spacing:-.06em; }
 .portfolio-page .skip-link { position:fixed; top:-100px; left:20px; z-index:300; background:var(--cream); border:2px solid var(--ink); border-radius:12px; padding:12px 18px; }
@@ -20,11 +20,12 @@
 .portfolio-filters { display:flex; justify-content:center; flex-wrap:wrap; gap:10px; padding-block:24px; margin-bottom:30px; }
 .portfolio-page [hidden] { display:none !important; }
 .portfolio-filters button { cursor:pointer; background:transparent; color:var(--ink); border:2px solid var(--ink); border-radius:999px; min-height:44px; padding:10px 16px; font-size:12px; font-weight:700; line-height:1.4; transition:background .15s ease; -webkit-tap-highlight-color:transparent; }
-/* Match the four FAQ accents on hover only. */
-.portfolio-filters button:nth-child(4n + 1) { --filter-accent:var(--periwinkle); }
-.portfolio-filters button:nth-child(4n + 2) { --filter-accent:var(--pink); }
-.portfolio-filters button:nth-child(4n + 3) { --filter-accent:var(--yellow); }
-.portfolio-filters button:nth-child(4n + 4) { --filter-accent:var(--teal); }
+/* Repeat the same fixed five-colour card palette on tag hover only. */
+.portfolio-filters button:nth-child(5n + 1) { --filter-accent:var(--yellow); }
+.portfolio-filters button:nth-child(5n + 2) { --filter-accent:var(--pink); }
+.portfolio-filters button:nth-child(5n + 3) { --filter-accent:var(--periwinkle); }
+.portfolio-filters button:nth-child(5n + 4) { --filter-accent:var(--teal); }
+.portfolio-filters button:nth-child(5n + 5) { --filter-accent:var(--coral); }
 .portfolio-filters button[aria-pressed="true"] { background:var(--ink); color:var(--cream); }
 /* Fixed card widths keep incomplete rows centred without stretching them. */
 .portfolio-more { display:flex; justify-content:center; margin-top:44px; }
@@ -38,10 +39,12 @@
  .portfolio-grid > .portfolio-card { flex-basis:calc((100% - 28px)/2); }
 }
 .portfolio-card { display:block; min-width:0; background:var(--cream); color:var(--ink); border:2px solid var(--ink); border-radius:14px; box-shadow:6px 6px 0 var(--ink); overflow:hidden; transition:transform .18s ease,box-shadow .18s ease; -webkit-tap-highlight-color:transparent; }
-.portfolio-browser { display:grid; grid-template-columns:30px minmax(0,1fr) 30px; align-items:center; gap:14px; min-height:36px; padding:8px 14px; background:var(--periwinkle); border-bottom:2px solid var(--ink); font-size:10px; font-weight:600; }
-.portfolio-card:nth-of-type(4n + 2) .portfolio-browser { background:var(--pink); }
-.portfolio-card:nth-of-type(4n + 3) .portfolio-browser { background:var(--yellow); }
-.portfolio-card:nth-of-type(4n + 4) .portfolio-browser { background:var(--teal); }
+.portfolio-browser { display:grid; grid-template-columns:30px minmax(0,1fr) 30px; align-items:center; gap:14px; min-height:36px; padding:8px 14px; background:var(--yellow); border-bottom:2px solid var(--ink); font-size:10px; font-weight:600; }
+/* Fixed five-colour card palette: yellow and the four numbered process accents. */
+.portfolio-card:nth-of-type(5n + 2) .portfolio-browser { background:var(--pink); }
+.portfolio-card:nth-of-type(5n + 3) .portfolio-browser { background:var(--periwinkle); }
+.portfolio-card:nth-of-type(5n + 4) .portfolio-browser { background:var(--teal); }
+.portfolio-card:nth-of-type(5n + 5) .portfolio-browser { background:var(--coral); }
 .portfolio-browser > span:nth-child(2) { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; text-align:center; }
 .portfolio-browser-dots { display:flex; gap:4px; }
 .portfolio-browser-dots i { width:6px; height:6px; border:1px solid var(--ink); border-radius:50%; background:var(--cream); }

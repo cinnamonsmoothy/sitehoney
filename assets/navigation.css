@@ -308,3 +308,7 @@
 @media (max-width:800px) {
   .mobile-site-menu .mobile-menu-portfolio { border-top:1px solid #0003; }
 }
+
+/* Shared text selection, including the pricing component. */
+::selection { background:#000; color:#fff; }
+::-moz-selection { background:#000; color:#fff; }
