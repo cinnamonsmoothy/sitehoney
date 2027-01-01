@@ -84,3 +84,8 @@ body .process-section[data-timed-process] .process-timeline {
  body .process-section[data-timed-process] .process-time { padding:3px 8px; }
  body .process-section[data-timed-process] .process-time strong { font-size:10px; }
 }
+
+/* Give the delivery heading more space below the mobile wave. */
+@media(max-width:800px) {
+ body .process-section[data-timed-process] .process-container { padding-top:100px; }
+}
